@@ -138,12 +138,3 @@ python benchmarks/funthor_qa/funthor_functional_qa.py score
 ```
 
 
-## Citation
-
-```bibtex
-@unpublished{tian_atlasfungraph,
-  title  = {AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction},
-  author = {Tian, Jun and Liao, Zhichao and Ou, Yangqianyun and Zhong, Yuanhong},
-  note   = {Manuscript}
-}
-```

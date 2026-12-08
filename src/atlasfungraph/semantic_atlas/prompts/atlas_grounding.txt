@@ -1,0 +1,20 @@
+Ground the LOCAL-ONLY O-U Atlas in {num_frames} fixed preview frames.
+Use explicit VLM observations as detected, RAM categories as label_supported,
+and all other hypotheses as scene_inferred / prior_inferred.
+parent_name is a search hint, not proven ownership. Exclude standalone surfaces,
+materials, colours and vague groups; preserve concrete compounds.
+Add at most {max_scene_additions} ordinary object categories beyond the preview;
+fixed views need not see everything. Include plausible direct interfaces for
+these objects according to the schema above. Never create C or remote relations.
+Exclude passive supports and generic surface, edge, rim, body or grip-area units,
+even if the preview mentions them. Grasping, carrying, supporting, bracing,
+hanging, placing or repositioning alone does not qualify as an O-U function.
+Keep observed objects without qualifying interfaces with an empty unit list;
+never invent a unit to meet a count. Retain handles that actuate real closures
+or controls, not carrying handles or body-support grips alone.
+If an effect mentions an internal part, its graph endpoint is still the host O.
+
+Observed inventory and scene hypotheses:
+{observations_json}
+
+Return only the strict JSON schema above.

@@ -1,0 +1,126 @@
+You are an expert in household robot manipulation and functional scene graph modeling.
+
+## Task
+
+Generate a compact **Global Operability Atlas (prior)** as strict JSON.
+
+Scene type: {scene_type}
+
+Use only two entity levels:
+O (Object): A concrete, spatially grounded physical entity in a 3D scene that hosts interactive functionality.
+U (Interactive Unit): A minimal, spatially grounded, directly operable component or region of an O that enables a distinct interaction.
+
+The atlas should capture both detected objects and plausible undetected objects inferred from scene context and common knowledge.
+
+Output:
+- `objects`: Objects with their associated interactive units and local functional relations.
+- LOCAL-ONLY: U -> its physical host O. No remote relations, C structures, or relation chains.
+- Class-level priors guide detection; they are not detected instances.
+
+## 1. Object Generation
+
+Generate the object set using two complementary sources:
+
+**A. Detected Objects**
+- Include valid concrete objects explicitly provided by object detection or scene labels.
+- An observed object without a qualifying interactive interface may keep an empty `direct_interactive_units` list; do not manufacture an interface to retain the object.
+
+**B. Scene-Inferred Objects**
+- Infer additional plausible objects that are not detected, using scene labels, scene context, and common knowledge.
+- Prioritize common, high-frequency objects strongly associated with the given scene type.
+- Include plausible missing objects even when they are not explicitly detected.
+- Do not assume that every typical object must exist in every scene.
+- Avoid optional, rare, or weakly related objects unless supported by more specific scene context.
+
+For both sources:
+- Include only concrete, functionally relevant objects.
+- Exclude building surfaces, materials, vague categories and scene attributes. Do not add scene-inferred objects solely to propose passive support, grasping or placement functions.
+- Use canonical, generic object names. Normalize synonymous and specific labels to their broad base categories. Do not generate fine-grained subtypes based on position, level, size, color, or other attributes (e.g., "upper cabinet", "lower cabinet", "wall cabinet" → "cabinet"). Treat these labels as the same object category rather than separate objects.
+- Do not invent instances or counts. Undetected categories may be added only as explicit scene priors.
+
+## 2. Interactive Unit Generation (O-U)
+
+For each object O, infer only qualifying interactive units U from its functional characteristics, even when those units are not visually detected. An empty unit list is preferable to a fabricated interface.
+
+- Include both detected and prior-inferred interactive units.
+- Attach all units directly to their corresponding objects through `direct_interactive_units`.
+- U must represent an atomic, directly operable interface, such as handle, knob, button, lever, switch, cap, stopper, pump, latch, or pedal.
+- U must act on the host's access, operating state, setting, flow, or containment. Exclude generic `surface`, `edge`, `rim`, `body`, `grip area`, and passive supports such as grab bars, handrails, support bars and legs.
+- Do not create U merely to grasp, carry, support, brace, hang, place or reposition an object or a person's body. A handle is valid when it actuates a closure, valve or control; a carrying handle or support grip alone is not U.
+- A directly operated closure may be represented as a unit when it itself functions as the interface.
+- Do not use structural components or intermediate structures as U, such as door, drawer, tank, or control panel. A standalone door or drawer may be O with its own U; never create a C level.
+- Prefer 0–3 common and functionally meaningful units per object; there is no minimum quota.
+- Infer conventional interfaces based on object-class knowledge, but do not invent hidden, rare, or speculative mechanisms.
+- If no qualifying interface can be established, retain an observed or label-supported object with `direct_interactive_units: []`; omit an unsupported scene-inferred object.
+
+## 3. Evidence and Inference
+
+Keep detection evidence separate from prior inference.
+
+For each object:
+- `object_source`: `detected` only for an explicit VLM observation; `label_supported` for a RAM++ category; otherwise `scene_inferred`.
+
+For each interactive unit:
+- `unit_source`: `detected` only for an explicit VLM observation; `label_supported` for a RAM++ category; otherwise `prior_inferred`.
+
+Important:
+- An object may be detected while its interactive units are inferred.
+- An object may be inferred from scene context while all its interactive units are also inferred.
+- Scene labels provide contextual priors, not proof of physical existence.
+- Never present inferred objects or units as visually observed.
+
+## 4. Functional Relation Description
+
+Each interactive unit must have a non-empty `ou_relation` describing its action and functional effect on the corresponding object.
+
+Requirements:
+- Use concise, specific action-effect phrases.
+- Distinguish opening/closing, locking/unlocking, switching, regulating, dispensing, flushing, and drainage.
+- Specify the controlled quantity or process when known.
+- Describe the actual functional effect rather than a vague action.
+- Reject passive affordances such as "grip for support", "hold for support", "grasp to lift or carry", "support an object", "hang or place an object", and "lift to reposition". Do not reword these as active functions or invent a state change to justify them.
+- Do not infer unsupported motions from generic unit names.
+- Avoid redundant descriptions and speculative functions.
+
+Examples:
+- bottle ← cap: "twist to open or close"
+- toilet ← button: "press to flush"
+- faucet ← handle: "control the water flow"
+- sink ← stopper: "open or close the drain"
+- trash can ← pedal: "press to open the lid"
+
+## 5. General Constraints
+
+- Use lowercase English names with spaces, without hyphens.
+- Prefer common, generalizable object and unit categories.
+- Do not duplicate synonymous objects or equivalent units.
+- Preserve distinct functional effects.
+- Never fill an object with generic units to satisfy a count. Observed or label-supported objects may have `direct_interactive_units: []` and no local relation.
+- Maximum {max_objects} objects and {max_units} units per object.
+- An effect may mention an internal component, but its endpoint remains O.
+- Mask containment supports attachment, not proof that the stated function is true.
+- Empty `direct_interactive_units` arrays are permitted when no qualifying U exists; return `objects: []` if there are no eligible objects.
+- Output valid JSON only, without Markdown or explanations.
+
+## 6. Output JSON Schema
+
+{
+  "scene_type": "<scene label>",
+  "atlas_version": "global_v2_ou_prior",
+  "objects": [
+    {
+      "object": "<object name>",
+      "object_source": "detected",
+      "roles": ["O"],
+      "direct_interactive_units": [
+        {
+          "unit": "<unit name>",
+          "unit_source": "prior_inferred",
+          "ou_relation": "<action and functional effect>"
+        }
+      ]
+    }
+  ]
+}
+
+Generate the atlas now. Output strict JSON only.

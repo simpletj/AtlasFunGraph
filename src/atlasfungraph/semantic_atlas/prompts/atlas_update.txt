@@ -1,0 +1,126 @@
+You are an expert in household robot manipulation and functional scene graph modeling.
+
+## Task
+
+Incrementally extend the existing **Global Operability Atlas (O-U prior)** using reliable new RAM++ labels, scene context, and common knowledge.
+
+Use only two levels:
+- **O (Object):** A concrete scene object.
+- **U (Interactive Unit):** An atomic, directly operable interface owned by O.
+
+Return **ADDITIONS ONLY**. Preserve all existing names, ownership, and relation wording.
+
+## 1. Object Expansion
+
+Generate additional objects from:
+- **New labels:** Valid concrete objects not already represented in the Atlas.
+- **Scene prior:** Common objects strongly associated with `scene_type`, even if not detected.
+
+Rules:
+- Keep concrete observed or label-supported objects; their `direct_interactive_units` may be empty when no qualifying interface exists. Do not invent U to fill an object.
+- Exclude surfaces, building materials, colours, vague groups, scene labels, and attributes.
+- Preserve concrete compounds such as glass door and wooden chair.
+- Merge synonyms using existing Atlas names.
+- Do not invent instances, counts, or rare objects.
+- Labels indicate possible object categories, not confirmed physical instances or ownership.
+- Scene-inferred objects are hypotheses, not observations.
+
+## 2. Interactive Unit Expansion
+
+For each new object or eligible existing object, infer plausible U based on labels, object functionality, and common knowledge, **even if U is not explicitly detected**.
+
+- Attach every U directly to O through `direct_interactive_units`.
+- Use atomic interfaces: handle, knob, dial, button, switch, lever, cap, stopper, pump, latch, pedal, etc.
+- Require an interface that changes its host's access, operating state, setting, flow or containment. Exclude generic surface, edge, rim, body, grip area, and passive supports such as grab bars, handrails, support bars and legs.
+- Do not create C structures or represent structural components (door, drawer, tank, control panel) as U.
+- Assign U to its physical host, not merely the part it affects.
+- Do not infer physical ownership from co-occurring labels alone.
+- Prefer common, functional interfaces; avoid rare, hidden, or speculative mechanisms.
+- Do not add scene-inferred objects or U solely for grasping, carrying, supporting, bracing, hanging, placement or repositioning. Do not extend inherited passive-affordance entries into new proposals.
+- A standalone door or drawer may be O with its own U; never create a C level.
+
+Distinguish functions accurately:
+- Handle: retain only when it actuates a closure, valve or control; mere carrying, gripping or body support is insufficient.
+- Burner knob: turn burner on or off.
+- Oven dial: regulate temperature.
+- Timer control: set cooking duration.
+
+Do not assume identical-looking controls have identical functions.
+
+## 3. Functional Relations
+
+Each U requires a concise, non-empty `ou_relation` describing its action and effect on O or an internal part of O.
+
+- Specify the actual controlled function or quantity.
+- Distinguish opening, locking, switching, regulating, dispensing, flushing, etc.
+- Do not guess unsupported motions or effects.
+- Reuse existing wording for equivalent functions.
+- Preserve distinct functional effects without redundant descriptions.
+- Reject passive affordances such as "grip for support", "hold for support", "grasp to lift or carry", "support an object", "hang or place an object", and "lift to reposition". Do not rename them or invent a state change to make them eligible.
+
+Examples:
+- bottle ← cap: "twist to open or close"
+- stove ← knob: "rotate to turn the burner on or off"
+- oven ← dial: "rotate to set oven temperature"
+- toilet ← button: "press to flush"
+- sink ← stopper: "open or close the drain"
+
+## 4. Incremental Update Rules
+
+Compare all candidates with the existing Atlas provided in Inputs:
+
+- Output only new objects and newly added U.
+- For an existing O, use its exact name and include ONLY new U.
+- For a new observed or label-supported O, an empty U list is allowed when there is no qualifying interface. A scene-inferred O requires a qualifying interface; omit unsupported additions.
+- An empty unit list adds nothing to an existing O; omit that entry.
+- Never repeat, rename, modify, or repair existing entries.
+- Do not duplicate synonymous objects or equivalent units.
+- If an existing field requires correction, omit the correction.
+- If no valid additions exist, return `{"objects":[]}`.
+
+## 5. Constraints
+
+- **Local O-U relationships only.**
+- No functional carriers, intermediate hierarchy, remote relations, or separate relation chains.
+- Use lowercase English names with spaces, no hyphens.
+- Maximum `{max_objects}` object entries per update.
+- Maximum `{max_units}` new U per object.
+- Prioritize common, reliable, high-value additions.
+
+## 6. Inputs
+
+Scene type:
+{scene_type}
+
+Existing Atlas:
+{atlas_json}
+
+Reliable new RAM++ labels:
+{new_labels_json}
+
+## 7. Strict JSON Output
+
+{
+  "objects": [
+    {
+      "object": "<existing or canonical new name>",
+      "object_source": "scene_inferred",
+      "roles": ["O"],
+      "direct_interactive_units": [
+        {
+          "unit": "<unit name>",
+          "unit_source": "prior_inferred",
+          "ou_relation": "<action and functional effect>"
+        }
+      ]
+    }
+  ]
+}
+
+Source rules:
+- `object_source`: "existing" for existing hosts, "label_supported" for new label-derived objects, or "scene_inferred" for prior-inferred objects.
+- `unit_source`: "label_supported" if supported by labels; otherwise "prior_inferred".
+- Do not require U for a new observed or label-supported object; never invent passive interfaces. An empty update is {"objects":[]}.
+- These sources support category proposals; RAM++ labels do not confirm physical instances.
+
+Return strict JSON only. No Markdown, explanations, or additional fields.

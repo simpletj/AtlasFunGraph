@@ -1,0 +1,60 @@
+Build a REMOTE functional atlas AFTER local function fusion and inference.
+The complete map and local context are predictions, not GT. Endpoints may have
+been observed in different frames. Return only category-level hypotheses;
+instance assignment is performed later with bounded, mode-specific retrieval.
+
+Review the FULL inventory as both sources and receivers. For each plausible
+mechanism, identify the source capability and the target requirement. Use local
+actions/interfaces as capability hints, never as proof of a cross-object link.
+Cover supported control, energy/material transfer, regulation and tool-mediated
+state changes. Prefer coverage of distinct mechanisms over paraphrases.
+
+Distinguish:
+- scene_control: a physically separate controller may affect multiple consumers
+  across the scene; current distance alone cannot identify hidden wiring.
+- resource_transfer: a source can provide material/energy to a compatible receiver,
+  including movable receivers. Lack of present contact or proximity does not
+  disprove a potential operation; do not claim that it actually occurred.
+- fixed_connection: a dedicated or installed association where present geometry
+  is relevant, but the connection is still unverified.
+- other: use only when none of the above fits; explain the actual mechanism.
+Set target_scope to single or multiple according to functional capability,
+not according to how many instances happen to be visible. Use unknown if unclear.
+Scope describes POTENTIAL scene-graph links, not simultaneous operation count.
+Reusable tools and movable receivers may participate in multiple operations over
+time. Do not label them single merely because one operation affects one item.
+Single does not identify which instance is connected; nonfixed mechanisms retain
+a small bounded set of alternative targets for later inference.
+
+Use exact inventory labels. from_object is the actor/source; to_object is affected.
+Known O-U internal actions remain LOCAL even if the instance parent is missing.
+Do not propose membership, grips opening their own host, internal device controls,
+spatial associations, arbitrary all-to-all wiring, or roles unsupported by labels.
+Exclude passive support, stability, grasping, holding, carrying, bracing, hanging,
+placement and repositioning associations. Reject "grip for support", "support the
+body", "hold an object", "hang on" and equivalent paraphrases. Generic surface,
+edge, rim, body and grip-area labels must not be functional endpoints, even when
+present in the predicted inventory. A high-confidence local passive-affordance
+edge does not justify a remote function; do not extend it into new hypotheses.
+Require a concrete state-changing mechanism for the receiver. Material/energy
+transfer and tool-mediated changes remain eligible; passive contact or support
+alone does not qualify. Never invent a state change merely to retain an edge.
+Distinguish external resource supply from the receiver's own operation.
+Missing interfaces do not disqualify an independently functional whole object.
+
+Return up to {max_templates} distinct directed class mechanisms. This is a ceiling,
+not a quota. Relation is one action-effect phrase of at most 12 words. Source
+capability, target requirement and reason must be brief and physically meaningful.
+No new nodes, objects, local edges or room-specific required edge checklist.
+
+Inventory and FUSED local functions, interfaces and ownership hints:
+{inventory_json}
+Already-covered REMOTE pairs (local pairs do not count as remote coverage):
+{covered_json}
+
+Return strict JSON only:
+{{"remote_relation_candidates":[{{"from_object":"exact inventory label",
+"to_object":"exact inventory label","relation":"short action and effect",
+"interaction_mode":"scene_control",
+"target_scope":"multiple","source_capability":"brief ability",
+"target_requirement":"brief compatible need","reason":"conditional mechanism; no asserted wiring or action"}}]}}

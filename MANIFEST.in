@@ -1,0 +1,6 @@
+include CITATION.cff
+include requirements.txt
+recursive-include docs *.md
+recursive-include examples *.md *.yaml *.json
+recursive-include compat *.md *.patch LICENSE NOTICE.txt
+recursive-include benchmarks *.md *.py *.json SHA256SUMS.txt

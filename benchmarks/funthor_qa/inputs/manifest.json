@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "model": "deepseek-flash",
+    "reasoning_effort": "low",
+    "temperature": 0,
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "arm_names": [
+    "without_edges",
+    "full"
+  ],
+  "prompt": {
+    "base": "Use the scene inventory to choose the specific object or part for each operation. The nodes have world coordinates in meters. Choose IDs only from the inventory, and use functional relations when available. Every relation is [source node ID, predicate, target node ID]. Return a JSON object only.",
+    "single": " Choose the one node that the user should operate. The answer must be {\"node_id\":\"<ID>\"} or {\"node_id\":null} if the node cannot be identified.",
+    "multi": " Return {\"steps\":[{\"node_id\":\"<ID>\",\"action\":\"<value>\"}]} with the necessary operations in a feasible order. Use one step for each operation. Use only these action values: open, turn_on, turn_off, close_covering, open_covering, start_brewing, start_toasting, set_time_and_start, start_water, stop_water, fill_with_water, start_filling, slice, flush, water_plant, unclog. Use open_covering or close_covering for blinds and curtains. Include only the requested operations. Return {\"steps\":[]} if you cannot identify a plan.",
+    "wait": " Include a separate {\"wait_for\":\"short phrase from the question\"} at each necessary wait or trigger in the plan. Keep the trigger wording close to the question. If the same physical object must be used again, use the same node ID. Do not include estimated times or coordinates in the JSON."
+  },
+  "graph_sha256": {
+    "FloorPlan1_physics/without_edges": "255a76618073a77fdb597640501cf44b2fdd6d11b75a4f5425567bf972c3ac72",
+    "FloorPlan1_physics/full": "320798b06809e6d17866b142115ea5ba77b312724fac2f696f6dd49ab8787ec5",
+    "FloorPlan202_physics/without_edges": "7038ae039d0d135a3d9db12f216af9d795342943e16ac8b0635582b0d2e4b96f",
+    "FloorPlan202_physics/full": "58632a28f73ae256a1e8c2ded1d4fdfde324c865d2d6ea6c2a888d2e0ed8ec88",
+    "FloorPlan205_physics/without_edges": "48ef80d1577e4fefe4549e2b419ba92a49b2b4c5e01e00109362057570053fcd",
+    "FloorPlan205_physics/full": "3ed7528e1452598cedd87a2e7bab6768f77bd44b80cba37794d6ed27cb207243",
+    "FloorPlan206_physics/without_edges": "3f2c7c4f5157a8b2933c2978e78436def40531e9026586a6319ccf9459da2eca",
+    "FloorPlan206_physics/full": "9daad7b2b7b9b7560e87eebeaaa4070a21a1fc7c28563180d6fa86dc98d5c30a",
+    "FloorPlan311_physics/without_edges": "ddf86e456f5ed7083796ad0e4f52f6550d91c7cc3f370b6b422da7d10869dbb1",
+    "FloorPlan311_physics/full": "e5f79b25978e07bc0a091d531df70f46d8ab1ddddb678c386da867d96a3be730",
+    "FloorPlan313_physics/without_edges": "996f25c5f39745fce6dabfb64e77998e4b461399b8e26c9224cf021977a5cc53",
+    "FloorPlan313_physics/full": "4cdebbf8b02fc90fbf156d1d8e32f8786fe2d1da68f98518bf5c4c7ac8171fff",
+    "FloorPlan321_physics/without_edges": "e465ae8f2678d5502b2b5dd4771dbcf76db06ed64fcfd12637096c285b470eb7",
+    "FloorPlan321_physics/full": "989ca3e564c3a00df30056f1fccdf7697ca659f7618f5900bdb3cbdf79f613fc",
+    "FloorPlan401_physics/without_edges": "908fe47a91a841b1f19fd31b2126649f7b5436c8a94489bd82146e73c886678b",
+    "FloorPlan401_physics/full": "0d805d169bc52d16c9bb957640fbf9e78e9d8e6e38ab9852a72ea003358b57d5",
+    "FloorPlan422_physics/without_edges": "da32ff68a97bd682e1dd5bac250e514fa5981d49eff60e37a77d93bcfaa2d473",
+    "FloorPlan422_physics/full": "2051b012a1324c2e7d43e1848c99f889048a11914f3e718af8674e4035a10446",
+    "FloorPlan5_physics/without_edges": "ca784545a62989e0895406e625c74053b8c5a0b1d6255ab1eeb2454bca1f7c9b",
+    "FloorPlan5_physics/full": "4702a1030b6038a065b80a670863346c7706793ca45f73ef648a182be8b30790"
+  }
+}

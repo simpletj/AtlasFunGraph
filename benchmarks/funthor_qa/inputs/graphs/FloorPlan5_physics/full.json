@@ -1,0 +1,3522 @@
+{
+  "nodes": [
+    {
+      "id": "N000001",
+      "label": "door",
+      "xyz_m": [
+        -0.999,
+        -2.024,
+        1.368
+      ]
+    },
+    {
+      "id": "N000002",
+      "label": "door",
+      "xyz_m": [
+        -3.424,
+        -0.958,
+        1.034
+      ]
+    },
+    {
+      "id": "N000003",
+      "label": "door frame",
+      "xyz_m": [
+        -1.428,
+        -1.982,
+        1.248
+      ]
+    },
+    {
+      "id": "N000004",
+      "label": "door frame",
+      "xyz_m": [
+        -3.376,
+        -1.427,
+        1.115
+      ]
+    },
+    {
+      "id": "N000005",
+      "label": "door handle",
+      "xyz_m": [
+        -1.386,
+        -2.022,
+        0.902
+      ]
+    },
+    {
+      "id": "N000006",
+      "label": "door frame",
+      "xyz_m": [
+        -3.376,
+        -0.608,
+        1.298
+      ]
+    },
+    {
+      "id": "N000007",
+      "label": "door frame",
+      "xyz_m": [
+        -0.971,
+        -1.991,
+        1.303
+      ]
+    },
+    {
+      "id": "N000008",
+      "label": "ceiling light",
+      "xyz_m": [
+        -0.867,
+        -1.013,
+        2.495
+      ]
+    },
+    {
+      "id": "N000009",
+      "label": "ceiling light",
+      "xyz_m": [
+        -2.478,
+        -1.013,
+        2.495
+      ]
+    },
+    {
+      "id": "N000010",
+      "label": "light switch",
+      "xyz_m": [
+        -0.407,
+        -1.988,
+        1.299
+      ]
+    },
+    {
+      "id": "N000011",
+      "label": "trash can",
+      "xyz_m": [
+        -2.041,
+        -0.249,
+        0.485
+      ]
+    },
+    {
+      "id": "N000012",
+      "label": "shelf",
+      "xyz_m": [
+        -2.719,
+        -0.184,
+        0.882
+      ]
+    },
+    {
+      "id": "N000014",
+      "label": "shelf",
+      "xyz_m": [
+        -2.741,
+        -0.191,
+        0.553
+      ]
+    },
+    {
+      "id": "N000015",
+      "label": "handle",
+      "xyz_m": [
+        -1.382,
+        -2.001,
+        0.914
+      ]
+    },
+    {
+      "id": "N000016",
+      "label": "refrigerator",
+      "xyz_m": [
+        -1.812,
+        0.119,
+        1.058
+      ]
+    },
+    {
+      "id": "N000017",
+      "label": "handle",
+      "xyz_m": [
+        -3.391,
+        -0.614,
+        0.915
+      ]
+    },
+    {
+      "id": "N000018",
+      "label": "switch",
+      "xyz_m": [
+        -0.406,
+        -1.987,
+        1.298
+      ]
+    },
+    {
+      "id": "N000019",
+      "label": "light switch",
+      "xyz_m": [
+        -0.402,
+        -1.979,
+        1.303
+      ]
+    },
+    {
+      "id": "N000020",
+      "label": "handle",
+      "xyz_m": [
+        -1.525,
+        0.871,
+        1.057
+      ]
+    },
+    {
+      "id": "N000021",
+      "label": "countertop",
+      "xyz_m": [
+        -1.264,
+        1.703,
+        0.902
+      ]
+    },
+    {
+      "id": "N000022",
+      "label": "shelf",
+      "xyz_m": [
+        -2.604,
+        -0.057,
+        0.172
+      ]
+    },
+    {
+      "id": "N000023",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.208,
+        1.675,
+        0.489
+      ]
+    },
+    {
+      "id": "N000024",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.666,
+        1.687,
+        0.533
+      ]
+    },
+    {
+      "id": "N000025",
+      "label": "microwave",
+      "xyz_m": [
+        -1.704,
+        1.449,
+        1.247
+      ]
+    },
+    {
+      "id": "N000026",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.452,
+        1.989,
+        2.048
+      ]
+    },
+    {
+      "id": "N000027",
+      "label": "dish soap bottle",
+      "xyz_m": [
+        -1.242,
+        2.293,
+        0.903
+      ]
+    },
+    {
+      "id": "N000028",
+      "label": "toaster",
+      "xyz_m": [
+        -0.802,
+        1.943,
+        1.04
+      ]
+    },
+    {
+      "id": "N000029",
+      "label": "handle",
+      "xyz_m": [
+        -1.37,
+        1.558,
+        0.75
+      ]
+    },
+    {
+      "id": "N000030",
+      "label": "door",
+      "xyz_m": [
+        -0.913,
+        1.989,
+        2.033
+      ]
+    },
+    {
+      "id": "N000031",
+      "label": "door",
+      "xyz_m": [
+        -1.212,
+        1.675,
+        0.488
+      ]
+    },
+    {
+      "id": "N000032",
+      "label": "handle",
+      "xyz_m": [
+        -1.724,
+        1.321,
+        1.754
+      ]
+    },
+    {
+      "id": "N000033",
+      "label": "handle",
+      "xyz_m": [
+        -1.098,
+        1.658,
+        0.758
+      ]
+    },
+    {
+      "id": "N000034",
+      "label": "handle",
+      "xyz_m": [
+        -1.729,
+        1.898,
+        1.751
+      ]
+    },
+    {
+      "id": "N000035",
+      "label": "door",
+      "xyz_m": [
+        -1.741,
+        1.699,
+        2.044
+      ]
+    },
+    {
+      "id": "N000036",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.853,
+        1.99,
+        2.028
+      ]
+    },
+    {
+      "id": "N000037",
+      "label": "door",
+      "xyz_m": [
+        -1.398,
+        1.988,
+        2.043
+      ]
+    },
+    {
+      "id": "N000038",
+      "label": "door handle",
+      "xyz_m": [
+        -3.422,
+        -0.618,
+        0.892
+      ]
+    },
+    {
+      "id": "N000039",
+      "label": "cabinet",
+      "xyz_m": [
+        -2.6,
+        -0.196,
+        0.556
+      ]
+    },
+    {
+      "id": "N000040",
+      "label": "door",
+      "xyz_m": [
+        -1.741,
+        1.188,
+        2.041
+      ]
+    },
+    {
+      "id": "N000041",
+      "label": "ceiling light",
+      "xyz_m": [
+        0.209,
+        0.616,
+        2.431
+      ]
+    },
+    {
+      "id": "N000042",
+      "label": "plant",
+      "xyz_m": [
+        1.495,
+        -0.567,
+        1.489
+      ]
+    },
+    {
+      "id": "N000043",
+      "label": "knife",
+      "xyz_m": [
+        -0.078,
+        -0.142,
+        0.909
+      ]
+    },
+    {
+      "id": "N000044",
+      "label": "oven door handle",
+      "xyz_m": [
+        0.797,
+        0.85,
+        0.805
+      ]
+    },
+    {
+      "id": "N000045",
+      "label": "cabinet",
+      "xyz_m": [
+        0.828,
+        1.512,
+        0.498
+      ]
+    },
+    {
+      "id": "N000047",
+      "label": "knob",
+      "xyz_m": [
+        0.858,
+        1.119,
+        0.915
+      ]
+    },
+    {
+      "id": "N000048",
+      "label": "knob",
+      "xyz_m": [
+        0.857,
+        0.674,
+        0.915
+      ]
+    },
+    {
+      "id": "N000049",
+      "label": "ceiling light",
+      "xyz_m": [
+        0.512,
+        -1.014,
+        2.496
+      ]
+    },
+    {
+      "id": "N000050",
+      "label": "cabinet",
+      "xyz_m": [
+        1.139,
+        0.373,
+        2.029
+      ]
+    },
+    {
+      "id": "N000052",
+      "label": "knob",
+      "xyz_m": [
+        0.858,
+        0.825,
+        0.915
+      ]
+    },
+    {
+      "id": "N000053",
+      "label": "cabinet",
+      "xyz_m": [
+        0.615,
+        1.68,
+        0.432
+      ]
+    },
+    {
+      "id": "N000054",
+      "label": "knob",
+      "xyz_m": [
+        0.859,
+        0.962,
+        0.917
+      ]
+    },
+    {
+      "id": "N000055",
+      "label": "button",
+      "xyz_m": [
+        0.861,
+        1.119,
+        0.918
+      ]
+    },
+    {
+      "id": "N000056",
+      "label": "cabinet",
+      "xyz_m": [
+        0.308,
+        1.681,
+        0.503
+      ]
+    },
+    {
+      "id": "N000057",
+      "label": "handle",
+      "xyz_m": [
+        0.662,
+        1.678,
+        0.801
+      ]
+    },
+    {
+      "id": "N000058",
+      "label": "button",
+      "xyz_m": [
+        0.86,
+        0.826,
+        0.916
+      ]
+    },
+    {
+      "id": "N000059",
+      "label": "cabinet",
+      "xyz_m": [
+        1.14,
+        1.147,
+        2.283
+      ]
+    },
+    {
+      "id": "N000060",
+      "label": "kitchen counter",
+      "xyz_m": [
+        0.473,
+        -0.399,
+        1.079
+      ]
+    },
+    {
+      "id": "N000061",
+      "label": "handle",
+      "xyz_m": [
+        0.733,
+        0.042,
+        0.573
+      ]
+    },
+    {
+      "id": "N000062",
+      "label": "dial",
+      "xyz_m": [
+        0.861,
+        0.678,
+        0.915
+      ]
+    },
+    {
+      "id": "N000063",
+      "label": "dial",
+      "xyz_m": [
+        0.859,
+        0.962,
+        0.917
+      ]
+    },
+    {
+      "id": "N000064",
+      "label": "handle",
+      "xyz_m": [
+        0.795,
+        0.869,
+        0.806
+      ]
+    },
+    {
+      "id": "N000065",
+      "label": "handle",
+      "xyz_m": [
+        0.536,
+        1.677,
+        0.57
+      ]
+    },
+    {
+      "id": "N000066",
+      "label": "handle",
+      "xyz_m": [
+        0.121,
+        0.038,
+        0.802
+      ]
+    },
+    {
+      "id": "N000067",
+      "label": "cabinet",
+      "xyz_m": [
+        1.138,
+        1.633,
+        2.008
+      ]
+    },
+    {
+      "id": "N000068",
+      "label": "sink",
+      "xyz_m": [
+        0.474,
+        2.026,
+        0.908
+      ]
+    },
+    {
+      "id": "N000069",
+      "label": "cabinet",
+      "xyz_m": [
+        0.807,
+        1.991,
+        2.023
+      ]
+    },
+    {
+      "id": "N000070",
+      "label": "handle",
+      "xyz_m": [
+        0.823,
+        0.399,
+        0.77
+      ]
+    },
+    {
+      "id": "N000071",
+      "label": "handle",
+      "xyz_m": [
+        0.068,
+        0.042,
+        0.578
+      ]
+    },
+    {
+      "id": "N000072",
+      "label": "handle",
+      "xyz_m": [
+        0.167,
+        0.041,
+        0.577
+      ]
+    },
+    {
+      "id": "N000073",
+      "label": "countertop",
+      "xyz_m": [
+        0.449,
+        -0.399,
+        0.993
+      ]
+    },
+    {
+      "id": "N000075",
+      "label": "counter top",
+      "xyz_m": [
+        0.182,
+        -0.523,
+        1.111
+      ]
+    },
+    {
+      "id": "N000076",
+      "label": "handle",
+      "xyz_m": [
+        0.826,
+        1.387,
+        0.769
+      ]
+    },
+    {
+      "id": "N000078",
+      "label": "door",
+      "xyz_m": [
+        0.822,
+        1.66,
+        0.478
+      ]
+    },
+    {
+      "id": "N000079",
+      "label": "oven",
+      "xyz_m": [
+        0.826,
+        0.956,
+        0.579
+      ]
+    },
+    {
+      "id": "N000080",
+      "label": "stove",
+      "xyz_m": [
+        1.087,
+        0.897,
+        0.947
+      ]
+    },
+    {
+      "id": "N000081",
+      "label": "handle",
+      "xyz_m": [
+        1.135,
+        1.159,
+        2.206
+      ]
+    },
+    {
+      "id": "N000082",
+      "label": "handle",
+      "xyz_m": [
+        0.57,
+        1.986,
+        1.754
+      ]
+    },
+    {
+      "id": "N000083",
+      "label": "handle",
+      "xyz_m": [
+        0.626,
+        0.028,
+        0.799
+      ]
+    },
+    {
+      "id": "N000084",
+      "label": "bowl",
+      "xyz_m": [
+        1.017,
+        -0.192,
+        1.007
+      ]
+    },
+    {
+      "id": "N000085",
+      "label": "handle",
+      "xyz_m": [
+        1.134,
+        1.52,
+        1.755
+      ]
+    },
+    {
+      "id": "N000086",
+      "label": "door",
+      "xyz_m": [
+        1.138,
+        1.727,
+        2.042
+      ]
+    },
+    {
+      "id": "N000087",
+      "label": "cabinet",
+      "xyz_m": [
+        0.548,
+        0.021,
+        0.668
+      ]
+    },
+    {
+      "id": "N000088",
+      "label": "handle",
+      "xyz_m": [
+        1.123,
+        1.119,
+        2.205
+      ]
+    },
+    {
+      "id": "N000089",
+      "label": "oven",
+      "xyz_m": [
+        0.826,
+        0.918,
+        0.583
+      ]
+    },
+    {
+      "id": "N000090",
+      "label": "door",
+      "xyz_m": [
+        0.614,
+        0.021,
+        0.402
+      ]
+    },
+    {
+      "id": "N000091",
+      "label": "door",
+      "xyz_m": [
+        1.138,
+        1.308,
+        2.286
+      ]
+    },
+    {
+      "id": "N000092",
+      "label": "handle",
+      "xyz_m": [
+        1.318,
+        2.34,
+        0.992
+      ]
+    },
+    {
+      "id": "N000093",
+      "label": "door",
+      "xyz_m": [
+        1.138,
+        0.986,
+        2.273
+      ]
+    },
+    {
+      "id": "N000094",
+      "label": "handle",
+      "xyz_m": [
+        -0.019,
+        -0.225,
+        0.911
+      ]
+    },
+    {
+      "id": "N000095",
+      "label": "door handle",
+      "xyz_m": [
+        0.537,
+        1.672,
+        0.568
+      ]
+    },
+    {
+      "id": "N000096",
+      "label": "handle",
+      "xyz_m": [
+        1.125,
+        0.149,
+        1.754
+      ]
+    },
+    {
+      "id": "N000097",
+      "label": "stove",
+      "xyz_m": [
+        0.847,
+        0.917,
+        0.739
+      ]
+    },
+    {
+      "id": "N000099",
+      "label": "handle",
+      "xyz_m": [
+        1.126,
+        0.252,
+        1.754
+      ]
+    },
+    {
+      "id": "N000102",
+      "label": "door",
+      "xyz_m": [
+        0.285,
+        0.021,
+        0.455
+      ]
+    },
+    {
+      "id": "N000104",
+      "label": "kitchen counter",
+      "xyz_m": [
+        0.608,
+        -0.089,
+        0.902
+      ]
+    },
+    {
+      "id": "N000105",
+      "label": "drawer",
+      "xyz_m": [
+        0.112,
+        0.021,
+        0.758
+      ]
+    },
+    {
+      "id": "N000106",
+      "label": "cabinet",
+      "xyz_m": [
+        1.139,
+        0.488,
+        2.018
+      ]
+    },
+    {
+      "id": "N000107",
+      "label": "handle",
+      "xyz_m": [
+        1.137,
+        1.096,
+        2.203
+      ]
+    },
+    {
+      "id": "N000108",
+      "label": "vase",
+      "xyz_m": [
+        1.18,
+        -0.604,
+        1.217
+      ]
+    },
+    {
+      "id": "N000109",
+      "label": "cabinet",
+      "xyz_m": [
+        0.652,
+        1.681,
+        0.483
+      ]
+    },
+    {
+      "id": "N000110",
+      "label": "kitchen counter",
+      "xyz_m": [
+        -0.298,
+        1.827,
+        0.902
+      ]
+    },
+    {
+      "id": "N000111",
+      "label": "trash can",
+      "xyz_m": [
+        -1.797,
+        -0.192,
+        0.357
+      ]
+    },
+    {
+      "id": "N000112",
+      "label": "sink",
+      "xyz_m": [
+        0.137,
+        2.159,
+        0.843
+      ]
+    },
+    {
+      "id": "N000113",
+      "label": "door handle",
+      "xyz_m": [
+        0.806,
+        1.378,
+        0.776
+      ]
+    },
+    {
+      "id": "N000115",
+      "label": "pot",
+      "xyz_m": [
+        1.215,
+        -0.664,
+        1.219
+      ]
+    },
+    {
+      "id": "N000116",
+      "label": "dish soap bottle",
+      "xyz_m": [
+        0.6,
+        2.134,
+        1.003
+      ]
+    },
+    {
+      "id": "N000117",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.742,
+        1.447,
+        2.061
+      ]
+    },
+    {
+      "id": "N000118",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.54,
+        1.99,
+        2.033
+      ]
+    },
+    {
+      "id": "N000119",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.037,
+        1.68,
+        0.489
+      ]
+    },
+    {
+      "id": "N000120",
+      "label": "bowl",
+      "xyz_m": [
+        0.507,
+        -0.477,
+        1.122
+      ]
+    },
+    {
+      "id": "N000121",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.418,
+        1.99,
+        2.023
+      ]
+    },
+    {
+      "id": "N000122",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.696,
+        1.687,
+        0.603
+      ]
+    },
+    {
+      "id": "N000123",
+      "label": "kettle",
+      "xyz_m": [
+        1.017,
+        2.042,
+        0.974
+      ]
+    },
+    {
+      "id": "N000124",
+      "label": "door",
+      "xyz_m": [
+        1.138,
+        -0.072,
+        2.049
+      ]
+    },
+    {
+      "id": "N000125",
+      "label": "door",
+      "xyz_m": [
+        -0.015,
+        1.678,
+        0.513
+      ]
+    },
+    {
+      "id": "N000126",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.381,
+        1.274,
+        0.539
+      ]
+    },
+    {
+      "id": "N000127",
+      "label": "cabinet",
+      "xyz_m": [
+        1.14,
+        0.259,
+        2.099
+      ]
+    },
+    {
+      "id": "N000128",
+      "label": "plate",
+      "xyz_m": [
+        1.092,
+        1.634,
+        0.913
+      ]
+    },
+    {
+      "id": "N000129",
+      "label": "door",
+      "xyz_m": [
+        -1.381,
+        1.383,
+        0.549
+      ]
+    },
+    {
+      "id": "N000130",
+      "label": "cabinet",
+      "xyz_m": [
+        0.174,
+        1.991,
+        2.292
+      ]
+    },
+    {
+      "id": "N000131",
+      "label": "cabinet",
+      "xyz_m": [
+        1.14,
+        -0.063,
+        2.033
+      ]
+    },
+    {
+      "id": "N000132",
+      "label": "door",
+      "xyz_m": [
+        0.807,
+        1.991,
+        2.028
+      ]
+    },
+    {
+      "id": "N000134",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.467,
+        0.999,
+        0.452
+      ]
+    },
+    {
+      "id": "N000135",
+      "label": "door",
+      "xyz_m": [
+        -0.61,
+        1.688,
+        0.473
+      ]
+    },
+    {
+      "id": "N000136",
+      "label": "handle",
+      "xyz_m": [
+        -0.075,
+        -0.565,
+        1.186
+      ]
+    },
+    {
+      "id": "N000137",
+      "label": "cabinet",
+      "xyz_m": [
+        0.274,
+        1.991,
+        2.283
+      ]
+    },
+    {
+      "id": "N000138",
+      "label": "lid",
+      "xyz_m": [
+        1.034,
+        2.019,
+        0.967
+      ]
+    },
+    {
+      "id": "N000139",
+      "label": "door",
+      "xyz_m": [
+        -0.367,
+        1.989,
+        2.093
+      ]
+    },
+    {
+      "id": "N000140",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.741,
+        1.699,
+        2.048
+      ]
+    },
+    {
+      "id": "N000141",
+      "label": "stool",
+      "xyz_m": [
+        0.756,
+        -0.955,
+        0.763
+      ]
+    },
+    {
+      "id": "N000142",
+      "label": "ceiling light",
+      "xyz_m": [
+        -0.598,
+        0.573,
+        2.43
+      ]
+    },
+    {
+      "id": "N000143",
+      "label": "vase",
+      "xyz_m": [
+        -2.582,
+        -0.079,
+        0.553
+      ]
+    },
+    {
+      "id": "N000144",
+      "label": "vase",
+      "xyz_m": [
+        -2.655,
+        -0.199,
+        1.008
+      ]
+    },
+    {
+      "id": "N000145",
+      "label": "cabinet",
+      "xyz_m": [
+        1.138,
+        1.185,
+        2.29
+      ]
+    },
+    {
+      "id": "N000146",
+      "label": "cabinet",
+      "xyz_m": [
+        1.138,
+        0.982,
+        2.266
+      ]
+    },
+    {
+      "id": "N000147",
+      "label": "door",
+      "xyz_m": [
+        0.308,
+        1.681,
+        0.498
+      ]
+    },
+    {
+      "id": "N000148",
+      "label": "countertop",
+      "xyz_m": [
+        0.869,
+        1.699,
+        0.902
+      ]
+    },
+    {
+      "id": "N000149",
+      "label": "bread",
+      "xyz_m": [
+        1.089,
+        0.208,
+        0.995
+      ]
+    },
+    {
+      "id": "N000150",
+      "label": "refrigerator",
+      "xyz_m": [
+        -1.546,
+        0.558,
+        1.094
+      ]
+    },
+    {
+      "id": "N000152",
+      "label": "door",
+      "xyz_m": [
+        -1.54,
+        0.637,
+        1.308
+      ]
+    },
+    {
+      "id": "N000153",
+      "label": "water tank lid",
+      "xyz_m": [
+        -2.059,
+        0.207,
+        1.619
+      ]
+    },
+    {
+      "id": "N000156",
+      "label": "coffee machine",
+      "xyz_m": [
+        -0.508,
+        1.973,
+        1.119
+      ]
+    },
+    {
+      "id": "N000157",
+      "label": "faucet",
+      "xyz_m": [
+        0.112,
+        2.246,
+        1.044
+      ]
+    },
+    {
+      "id": "N000158",
+      "label": "handle",
+      "xyz_m": [
+        -0.642,
+        1.678,
+        0.766
+      ]
+    },
+    {
+      "id": "N000159",
+      "label": "lid",
+      "xyz_m": [
+        0.606,
+        2.142,
+        1.094
+      ]
+    },
+    {
+      "id": "N000160",
+      "label": "cabinet",
+      "xyz_m": [
+        -0.023,
+        1.68,
+        0.669
+      ]
+    },
+    {
+      "id": "N000161",
+      "label": "cap",
+      "xyz_m": [
+        0.606,
+        2.142,
+        1.097
+      ]
+    },
+    {
+      "id": "N000162",
+      "label": "handle",
+      "xyz_m": [
+        0.138,
+        1.987,
+        2.205
+      ]
+    },
+    {
+      "id": "N000163",
+      "label": "handle",
+      "xyz_m": [
+        0.203,
+        1.984,
+        2.206
+      ]
+    },
+    {
+      "id": "N000164",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.741,
+        1.203,
+        2.008
+      ]
+    },
+    {
+      "id": "N000165",
+      "label": "handle",
+      "xyz_m": [
+        -0.751,
+        1.986,
+        1.753
+      ]
+    },
+    {
+      "id": "N000166",
+      "label": "handle",
+      "xyz_m": [
+        -1.242,
+        1.988,
+        1.754
+      ]
+    },
+    {
+      "id": "N000167",
+      "label": "handle",
+      "xyz_m": [
+        -0.649,
+        1.987,
+        1.753
+      ]
+    },
+    {
+      "id": "N000168",
+      "label": "cabinet",
+      "xyz_m": [
+        0.023,
+        1.991,
+        2.278
+      ]
+    },
+    {
+      "id": "N000170",
+      "label": "door handle",
+      "xyz_m": [
+        -0.751,
+        1.985,
+        1.754
+      ]
+    },
+    {
+      "id": "N000171",
+      "label": "paper towel holder",
+      "xyz_m": [
+        -0.403,
+        -1.988,
+        1.303
+      ]
+    },
+    {
+      "id": "N000172",
+      "label": "switch",
+      "xyz_m": [
+        -0.403,
+        -1.98,
+        1.298
+      ]
+    },
+    {
+      "id": "N000175",
+      "label": "bowl",
+      "xyz_m": [
+        0.608,
+        -0.617,
+        1.122
+      ]
+    },
+    {
+      "id": "N000176",
+      "label": "ceiling light",
+      "xyz_m": [
+        -0.593,
+        0.037,
+        2.43
+      ]
+    },
+    {
+      "id": "N000177",
+      "label": "mug",
+      "xyz_m": [
+        -0.12,
+        -0.562,
+        1.183
+      ]
+    },
+    {
+      "id": "N000180",
+      "label": "counter top",
+      "xyz_m": [
+        0.343,
+        -0.528,
+        1.121
+      ]
+    },
+    {
+      "id": "N000181",
+      "label": "bottle",
+      "xyz_m": [
+        -0.721,
+        1.814,
+        0.924
+      ]
+    },
+    {
+      "id": "N000183",
+      "label": "bottle",
+      "xyz_m": [
+        -1.238,
+        2.263,
+        0.902
+      ]
+    },
+    {
+      "id": "N000184",
+      "label": "door handle",
+      "xyz_m": [
+        -1.096,
+        1.656,
+        0.758
+      ]
+    },
+    {
+      "id": "N000189",
+      "label": "door handle",
+      "xyz_m": [
+        -0.602,
+        1.675,
+        0.766
+      ]
+    },
+    {
+      "id": "N000193",
+      "label": "cabinet",
+      "xyz_m": [
+        0.83,
+        0.246,
+        0.624
+      ]
+    },
+    {
+      "id": "N000195",
+      "label": "button",
+      "xyz_m": [
+        0.86,
+        0.675,
+        0.915
+      ]
+    },
+    {
+      "id": "N000196",
+      "label": "tomato",
+      "xyz_m": [
+        1.113,
+        1.633,
+        0.978
+      ]
+    },
+    {
+      "id": "N000197",
+      "label": "sponge",
+      "xyz_m": [
+        0.603,
+        1.942,
+        0.926
+      ]
+    },
+    {
+      "id": "N000198",
+      "label": "button",
+      "xyz_m": [
+        -0.506,
+        1.961,
+        1.294
+      ]
+    },
+    {
+      "id": "N000199",
+      "label": "door",
+      "xyz_m": [
+        0.338,
+        1.991,
+        2.273
+      ]
+    },
+    {
+      "id": "N000200",
+      "label": "cabinet",
+      "xyz_m": [
+        0.816,
+        1.197,
+        0.243
+      ]
+    },
+    {
+      "id": "N000201",
+      "label": "handle",
+      "xyz_m": [
+        0.934,
+        0.198,
+        0.907
+      ]
+    },
+    {
+      "id": "N000203",
+      "label": "door",
+      "xyz_m": [
+        0.829,
+        0.257,
+        0.653
+      ]
+    },
+    {
+      "id": "N000204",
+      "label": "lid",
+      "xyz_m": [
+        -0.711,
+        1.813,
+        1.006
+      ]
+    },
+    {
+      "id": "N000205",
+      "label": "drawer",
+      "xyz_m": [
+        0.664,
+        1.681,
+        0.758
+      ]
+    },
+    {
+      "id": "N000206",
+      "label": "drawer",
+      "xyz_m": [
+        0.614,
+        0.021,
+        0.763
+      ]
+    },
+    {
+      "id": "N000208",
+      "label": "handle",
+      "xyz_m": [
+        0.66,
+        1.663,
+        0.802
+      ]
+    },
+    {
+      "id": "N000210",
+      "label": "door handle",
+      "xyz_m": [
+        0.806,
+        1.382,
+        0.776
+      ]
+    },
+    {
+      "id": "N000211",
+      "label": "drawer",
+      "xyz_m": [
+        0.694,
+        0.021,
+        0.618
+      ]
+    },
+    {
+      "id": "N000212",
+      "label": "door",
+      "xyz_m": [
+        0.827,
+        1.508,
+        0.486
+      ]
+    },
+    {
+      "id": "N000213",
+      "label": "drawer",
+      "xyz_m": [
+        0.627,
+        0.022,
+        0.763
+      ]
+    },
+    {
+      "id": "N000214",
+      "label": "cabinet",
+      "xyz_m": [
+        0.581,
+        1.995,
+        1.954
+      ]
+    },
+    {
+      "id": "N000217",
+      "label": "shelf",
+      "xyz_m": [
+        -2.799,
+        -0.229,
+        0.172
+      ]
+    },
+    {
+      "id": "N000218",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.767,
+        1.0,
+        2.069
+      ]
+    },
+    {
+      "id": "N000219",
+      "label": "door",
+      "xyz_m": [
+        -0.693,
+        1.688,
+        0.438
+      ]
+    },
+    {
+      "id": "N000220",
+      "label": "cabinet",
+      "xyz_m": [
+        0.823,
+        1.278,
+        0.526
+      ]
+    },
+    {
+      "id": "N000221",
+      "label": "skylight",
+      "xyz_m": [
+        -0.556,
+        -0.116,
+        2.432
+      ]
+    },
+    {
+      "id": "N000224",
+      "label": "dish soap bottle",
+      "xyz_m": [
+        1.032,
+        -0.604,
+        1.16
+      ]
+    },
+    {
+      "id": "N000230",
+      "label": "vanity",
+      "xyz_m": [
+        0.436,
+        -0.432,
+        1.121
+      ]
+    },
+    {
+      "id": "N000234",
+      "label": "door handle",
+      "xyz_m": [
+        1.124,
+        0.15,
+        1.755
+      ]
+    },
+    {
+      "id": "N000238",
+      "label": "bottle",
+      "xyz_m": [
+        -1.202,
+        2.303,
+        0.912
+      ]
+    },
+    {
+      "id": "N000243",
+      "label": "shelf",
+      "xyz_m": [
+        -2.498,
+        -0.068,
+        0.553
+      ]
+    },
+    {
+      "id": "N000244",
+      "label": "vase",
+      "xyz_m": [
+        -2.817,
+        -0.223,
+        0.553
+      ]
+    },
+    {
+      "id": "N000245",
+      "label": "button",
+      "xyz_m": [
+        0.857,
+        0.964,
+        0.914
+      ]
+    },
+    {
+      "id": "N000246",
+      "label": "handle",
+      "xyz_m": [
+        1.04,
+        2.045,
+        1.051
+      ]
+    },
+    {
+      "id": "N000247",
+      "label": "door handle",
+      "xyz_m": [
+        1.122,
+        0.252,
+        1.75
+      ]
+    },
+    {
+      "id": "N000248",
+      "label": "oven",
+      "xyz_m": [
+        0.938,
+        0.896,
+        0.946
+      ]
+    },
+    {
+      "id": "N000250",
+      "label": "knife",
+      "xyz_m": [
+        0.697,
+        -0.111,
+        0.905
+      ]
+    },
+    {
+      "id": "N000255",
+      "label": "kitchen counter",
+      "xyz_m": [
+        0.887,
+        -0.223,
+        0.902
+      ]
+    },
+    {
+      "id": "N000256",
+      "label": "handle",
+      "xyz_m": [
+        0.977,
+        -0.2,
+        1.034
+      ]
+    },
+    {
+      "id": "N000257",
+      "label": "handle",
+      "xyz_m": [
+        -1.717,
+        1.317,
+        1.751
+      ]
+    },
+    {
+      "id": "N000258",
+      "label": "cabinet",
+      "xyz_m": [
+        -1.4,
+        1.697,
+        0.534
+      ]
+    },
+    {
+      "id": "N000259",
+      "label": "plate",
+      "xyz_m": [
+        -1.743,
+        1.988,
+        0.921
+      ]
+    },
+    {
+      "id": "N000260",
+      "label": "dish soap bottle",
+      "xyz_m": [
+        -0.713,
+        1.81,
+        0.932
+      ]
+    },
+    {
+      "id": "N000261",
+      "label": "door handle",
+      "xyz_m": [
+        -1.525,
+        0.867,
+        1.134
+      ]
+    },
+    {
+      "id": "N000266",
+      "label": "stool",
+      "xyz_m": [
+        0.166,
+        -0.922,
+        0.765
+      ]
+    },
+    {
+      "id": "N000269",
+      "label": "kitchen island",
+      "xyz_m": [
+        -0.2,
+        -0.478,
+        0.615
+      ]
+    },
+    {
+      "id": "N000275",
+      "label": "tomato",
+      "xyz_m": [
+        1.108,
+        1.612,
+        0.966
+      ]
+    },
+    {
+      "id": "N000276",
+      "label": "tomato",
+      "xyz_m": [
+        1.152,
+        1.655,
+        0.977
+      ]
+    },
+    {
+      "id": "N000285",
+      "label": "handle",
+      "xyz_m": [
+        -1.91,
+        2.101,
+        0.963
+      ]
+    },
+    {
+      "id": "N000287",
+      "label": "faucet",
+      "xyz_m": [
+        0.108,
+        2.246,
+        0.973
+      ]
+    },
+    {
+      "id": "N000288",
+      "label": "ceiling light",
+      "xyz_m": [
+        -0.662,
+        1.371,
+        2.429
+      ]
+    },
+    {
+      "id": "N000291",
+      "label": "door handle",
+      "xyz_m": [
+        -1.362,
+        1.558,
+        0.752
+      ]
+    },
+    {
+      "id": "N000304",
+      "label": "door",
+      "xyz_m": [
+        -1.329,
+        -2.027,
+        1.363
+      ]
+    },
+    {
+      "id": "N000307",
+      "label": "oven door handle",
+      "xyz_m": [
+        -1.525,
+        0.867,
+        1.026
+      ]
+    }
+  ],
+  "ownership": [
+    [
+      "N000020",
+      "belongs to",
+      "N000150"
+    ],
+    [
+      "N000158",
+      "belongs to",
+      "N000135"
+    ],
+    [
+      "N000044",
+      "belongs to",
+      "N000080"
+    ],
+    [
+      "N000257",
+      "belongs to",
+      "N000164"
+    ],
+    [
+      "N000033",
+      "belongs to",
+      "N000023"
+    ],
+    [
+      "N000210",
+      "belongs to",
+      "N000045"
+    ],
+    [
+      "N000165",
+      "belongs to",
+      "N000030"
+    ],
+    [
+      "N000198",
+      "belongs to",
+      "N000156"
+    ],
+    [
+      "N000034",
+      "belongs to",
+      "N000117"
+    ],
+    [
+      "N000054",
+      "belongs to",
+      "N000079"
+    ],
+    [
+      "N000107",
+      "belongs to",
+      "N000146"
+    ],
+    [
+      "N000167",
+      "belongs to",
+      "N000121"
+    ],
+    [
+      "N000166",
+      "belongs to",
+      "N000026"
+    ],
+    [
+      "N000066",
+      "belongs to",
+      "N000105"
+    ],
+    [
+      "N000048",
+      "belongs to",
+      "N000080"
+    ],
+    [
+      "N000055",
+      "belongs to",
+      "N000080"
+    ],
+    [
+      "N000058",
+      "belongs to",
+      "N000080"
+    ],
+    [
+      "N000096",
+      "belongs to",
+      "N000131"
+    ],
+    [
+      "N000032",
+      "belongs to",
+      "N000164"
+    ],
+    [
+      "N000029",
+      "belongs to",
+      "N000126"
+    ],
+    [
+      "N000047",
+      "belongs to",
+      "N000080"
+    ],
+    [
+      "N000076",
+      "belongs to",
+      "N000045"
+    ],
+    [
+      "N000065",
+      "belongs to",
+      "N000053"
+    ],
+    [
+      "N000099",
+      "belongs to",
+      "N000050"
+    ],
+    [
+      "N000088",
+      "belongs to",
+      "N000145"
+    ],
+    [
+      "N000208",
+      "belongs to",
+      "N000205"
+    ],
+    [
+      "N000161",
+      "belongs to",
+      "N000116"
+    ],
+    [
+      "N000052",
+      "belongs to",
+      "N000080"
+    ],
+    [
+      "N000162",
+      "belongs to",
+      "N000130"
+    ],
+    [
+      "N000083",
+      "belongs to",
+      "N000206"
+    ],
+    [
+      "N000163",
+      "belongs to",
+      "N000130"
+    ],
+    [
+      "N000015",
+      "belongs to",
+      "N000304"
+    ],
+    [
+      "N000085",
+      "belongs to",
+      "N000086"
+    ],
+    [
+      "N000070",
+      "belongs to",
+      "N000193"
+    ],
+    [
+      "N000082",
+      "belongs to",
+      "N000069"
+    ],
+    [
+      "N000081",
+      "belongs to",
+      "N000059"
+    ],
+    [
+      "N000170",
+      "belongs to",
+      "N000030"
+    ],
+    [
+      "N000138",
+      "belongs to",
+      "N000123"
+    ],
+    [
+      "N000038",
+      "belongs to",
+      "N000002"
+    ],
+    [
+      "N000061",
+      "belongs to",
+      "N000211"
+    ],
+    [
+      "N000247",
+      "belongs to",
+      "N000050"
+    ],
+    [
+      "N000072",
+      "belongs to",
+      "N000102"
+    ],
+    [
+      "N000057",
+      "belongs to",
+      "N000045"
+    ],
+    [
+      "N000184",
+      "belongs to",
+      "N000023"
+    ],
+    [
+      "N000172",
+      "belongs to",
+      "N000010"
+    ],
+    [
+      "N000095",
+      "belongs to",
+      "N000053"
+    ],
+    [
+      "N000291",
+      "belongs to",
+      "N000126"
+    ],
+    [
+      "N000234",
+      "belongs to",
+      "N000050"
+    ],
+    [
+      "N000113",
+      "belongs to",
+      "N000205"
+    ],
+    [
+      "N000261",
+      "belongs to",
+      "N000150"
+    ],
+    [
+      "N000189",
+      "belongs to",
+      "N000024"
+    ],
+    [
+      "N000005",
+      "belongs to",
+      "N000001"
+    ],
+    [
+      "N000071",
+      "belongs to",
+      "N000102"
+    ],
+    [
+      "N000017",
+      "belongs to",
+      "N000002"
+    ],
+    [
+      "N000136",
+      "belongs to",
+      "N000126"
+    ],
+    [
+      "N000307",
+      "belongs to",
+      "N000134"
+    ]
+  ],
+  "functions": [
+    [
+      "N000061",
+      "pull to open or close the cabinet door",
+      "N000087"
+    ],
+    [
+      "N000076",
+      "pull to open or close the cabinet door",
+      "N000045"
+    ],
+    [
+      "N000165",
+      "pull to open or close the cabinet door",
+      "N000036"
+    ],
+    [
+      "N000083",
+      "pull to open or close the drawer",
+      "N000206"
+    ],
+    [
+      "N000166",
+      "pull to open or close the cabinet door",
+      "N000026"
+    ],
+    [
+      "N000166",
+      "press lever to unlatch and open or close the door",
+      "N000037"
+    ],
+    [
+      "N000167",
+      "press lever to unlatch and open or close the door",
+      "N000037"
+    ],
+    [
+      "N000066",
+      "pull to open or close the drawer",
+      "N000105"
+    ],
+    [
+      "N000033",
+      "press lever to unlatch and open or close the door",
+      "N000031"
+    ],
+    [
+      "N000307",
+      "pull to open or close the cabinet door",
+      "N000126"
+    ],
+    [
+      "N000113",
+      "pull to open or close the cabinet door",
+      "N000205"
+    ],
+    [
+      "N000088",
+      "press lever to unlatch and open or close the door",
+      "N000091"
+    ],
+    [
+      "N000083",
+      "pull to open or close the cabinet door",
+      "N000087"
+    ],
+    [
+      "N000061",
+      "press lever to unlatch and open or close the door",
+      "N000090"
+    ],
+    [
+      "N000020",
+      "press lever to unlatch and open or close the door",
+      "N000152"
+    ],
+    [
+      "N000058",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000210",
+      "pull to open or close the cabinet door",
+      "N000045"
+    ],
+    [
+      "N000113",
+      "press lever to unlatch and open or close the door",
+      "N000078"
+    ],
+    [
+      "N000029",
+      "pull to open or close the cabinet door",
+      "N000126"
+    ],
+    [
+      "N000291",
+      "pull to open or close the cabinet door",
+      "N000126"
+    ],
+    [
+      "N000163",
+      "pull to open or close the cabinet door",
+      "N000130"
+    ],
+    [
+      "N000058",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000055",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000071",
+      "press lever to unlatch and open or close the door",
+      "N000102"
+    ],
+    [
+      "N000076",
+      "press lever to unlatch and open or close the door",
+      "N000078"
+    ],
+    [
+      "N000165",
+      "press lever to unlatch and open or close the door",
+      "N000037"
+    ],
+    [
+      "N000210",
+      "pull to open or close the oven door",
+      "N000089"
+    ],
+    [
+      "N000081",
+      "press lever to unlatch and open or close the door",
+      "N000093"
+    ],
+    [
+      "N000020",
+      "pull to open or close the cabinet door",
+      "N000134"
+    ],
+    [
+      "N000065",
+      "pull to open or close the cabinet door",
+      "N000109"
+    ],
+    [
+      "N000189",
+      "pull to open or close the cabinet door",
+      "N000135"
+    ],
+    [
+      "N000307",
+      "pull to open or close the cabinet door",
+      "N000134"
+    ],
+    [
+      "N000257",
+      "pull to open or close the cabinet door",
+      "N000164"
+    ],
+    [
+      "N000058",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000172",
+      "flip to turn the kitchen light on or off",
+      "N000010"
+    ],
+    [
+      "N000083",
+      "press lever to unlatch and open or close the door",
+      "N000203"
+    ],
+    [
+      "N000167",
+      "press lever to unlatch and open or close the door",
+      "N000139"
+    ],
+    [
+      "N000291",
+      "pull to open or close the cabinet door",
+      "N000129"
+    ],
+    [
+      "N000085",
+      "pull to open or close the cabinet door",
+      "N000067"
+    ],
+    [
+      "N000170",
+      "pull to open or close the cabinet door",
+      "N000036"
+    ],
+    [
+      "N000107",
+      "press lever to unlatch and open or close the door",
+      "N000093"
+    ],
+    [
+      "N000033",
+      "pull to open or close the cabinet door",
+      "N000023"
+    ],
+    [
+      "N000167",
+      "press lever to unlatch and open or close the door",
+      "N000030"
+    ],
+    [
+      "N000055",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000198",
+      "press to start brewing",
+      "N000156"
+    ],
+    [
+      "N000172",
+      "flip to turn the kitchen light on or off",
+      "N000019"
+    ],
+    [
+      "N000066",
+      "pull to open or close the cabinet door",
+      "N000087"
+    ],
+    [
+      "N000015",
+      "press lever to unlatch and open or close the door",
+      "N000304"
+    ],
+    [
+      "N000247",
+      "pull to open or close the cabinet door",
+      "N000050"
+    ],
+    [
+      "N000158",
+      "press lever to unlatch and open or close the door",
+      "N000219"
+    ],
+    [
+      "N000070",
+      "press lever to unlatch and open or close the door",
+      "N000203"
+    ],
+    [
+      "N000052",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000034",
+      "press lever to unlatch and open or close the door",
+      "N000037"
+    ],
+    [
+      "N000161",
+      "twist to open or close the bottle",
+      "N000116"
+    ],
+    [
+      "N000138",
+      "open to fill the kettle with water",
+      "N000123"
+    ],
+    [
+      "N000038",
+      "press lever to unlatch and open or close the door",
+      "N000002"
+    ],
+    [
+      "N000032",
+      "pull to open or close the cabinet door",
+      "N000164"
+    ],
+    [
+      "N000261",
+      "press lever to unlatch and open or close the door",
+      "N000152"
+    ],
+    [
+      "N000029",
+      "press lever to unlatch and open or close the door",
+      "N000129"
+    ],
+    [
+      "N000162",
+      "press lever to unlatch and open or close the door",
+      "N000139"
+    ],
+    [
+      "N000184",
+      "press lever to unlatch and open or close the door",
+      "N000031"
+    ],
+    [
+      "N000047",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000044",
+      "pull to open or close the oven door",
+      "N000097"
+    ],
+    [
+      "N000048",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000076",
+      "press lever to unlatch and open or close the door",
+      "N000212"
+    ],
+    [
+      "N000208",
+      "pull to open or close the drawer",
+      "N000205"
+    ],
+    [
+      "N000099",
+      "pull to open or close the cabinet door",
+      "N000050"
+    ],
+    [
+      "N000165",
+      "press lever to unlatch and open or close the door",
+      "N000030"
+    ],
+    [
+      "N000166",
+      "press lever to unlatch and open or close the door",
+      "N000030"
+    ],
+    [
+      "N000017",
+      "press lever to unlatch and open or close the door",
+      "N000002"
+    ],
+    [
+      "N000029",
+      "press lever to unlatch and open or close the door",
+      "N000031"
+    ],
+    [
+      "N000257",
+      "press lever to unlatch and open or close the door",
+      "N000040"
+    ],
+    [
+      "N000082",
+      "pull to open or close the cabinet door",
+      "N000069"
+    ],
+    [
+      "N000015",
+      "press lever to unlatch and open or close the door",
+      "N000001"
+    ],
+    [
+      "N000070",
+      "pull to open or close the cabinet door",
+      "N000193"
+    ],
+    [
+      "N000096",
+      "pull to open or close the cabinet door",
+      "N000131"
+    ],
+    [
+      "N000071",
+      "pull to open or close the cabinet door",
+      "N000105"
+    ],
+    [
+      "N000065",
+      "press lever to unlatch and open or close the door",
+      "N000078"
+    ],
+    [
+      "N000184",
+      "pull to open or close the cabinet door",
+      "N000023"
+    ],
+    [
+      "N000167",
+      "pull to open or close the cabinet door",
+      "N000121"
+    ],
+    [
+      "N000107",
+      "pull to open or close the cabinet door",
+      "N000146"
+    ],
+    [
+      "N000113",
+      "pull to open or close the cabinet door",
+      "N000109"
+    ],
+    [
+      "N000052",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000020",
+      "pull to open or close the refrigerator door",
+      "N000150"
+    ],
+    [
+      "N000163",
+      "press lever to unlatch and open or close the door",
+      "N000199"
+    ],
+    [
+      "N000210",
+      "press lever to unlatch and open or close the door",
+      "N000212"
+    ],
+    [
+      "N000158",
+      "press lever to unlatch and open or close the door",
+      "N000135"
+    ],
+    [
+      "N000055",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000208",
+      "pull to open or close the cabinet door",
+      "N000109"
+    ],
+    [
+      "N000054",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000072",
+      "pull to open or close the drawer",
+      "N000105"
+    ],
+    [
+      "N000107",
+      "pull to open or close the cabinet door",
+      "N000091"
+    ],
+    [
+      "N000005",
+      "press lever to unlatch and open or close the door",
+      "N000001"
+    ],
+    [
+      "N000189",
+      "pull to open or close the cabinet door",
+      "N000024"
+    ],
+    [
+      "N000095",
+      "press lever to unlatch and open or close the door",
+      "N000078"
+    ],
+    [
+      "N000034",
+      "press lever to unlatch and open or close the door",
+      "N000035"
+    ],
+    [
+      "N000162",
+      "pull to open or close the cabinet door",
+      "N000130"
+    ],
+    [
+      "N000034",
+      "pull to open or close the cabinet door",
+      "N000140"
+    ],
+    [
+      "N000044",
+      "pull to open or close the oven door",
+      "N000089"
+    ],
+    [
+      "N000061",
+      "press lever to unlatch and open or close the door",
+      "N000203"
+    ],
+    [
+      "N000047",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000032",
+      "press lever to unlatch and open or close the door",
+      "N000040"
+    ],
+    [
+      "N000032",
+      "press lever to unlatch and open or close the door",
+      "N000035"
+    ],
+    [
+      "N000054",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000088",
+      "press lever to unlatch and open or close the door",
+      "N000093"
+    ],
+    [
+      "N000261",
+      "pull to open or close the cabinet door",
+      "N000134"
+    ],
+    [
+      "N000096",
+      "press lever to unlatch and open or close the door",
+      "N000124"
+    ],
+    [
+      "N000234",
+      "pull to open or close the cabinet door",
+      "N000131"
+    ],
+    [
+      "N000020",
+      "pull to open or close the refrigerator door",
+      "N000016"
+    ],
+    [
+      "N000081",
+      "pull to open or close the cabinet door",
+      "N000059"
+    ],
+    [
+      "N000061",
+      "pull to open or close the drawer",
+      "N000211"
+    ],
+    [
+      "N000057",
+      "pull to open or close the cabinet door",
+      "N000109"
+    ],
+    [
+      "N000072",
+      "press lever to unlatch and open or close the door",
+      "N000102"
+    ],
+    [
+      "N000158",
+      "pull to open or close the cabinet door",
+      "N000024"
+    ],
+    [
+      "N000088",
+      "pull to open or close the cabinet door",
+      "N000145"
+    ],
+    [
+      "N000085",
+      "press lever to unlatch and open or close the door",
+      "N000086"
+    ],
+    [
+      "N000057",
+      "pull to open or close the drawer",
+      "N000205"
+    ],
+    [
+      "N000061",
+      "pull to open or close the cabinet door",
+      "N000213"
+    ],
+    [
+      "N000081",
+      "press lever to unlatch and open or close the door",
+      "N000091"
+    ],
+    [
+      "N000082",
+      "press lever to unlatch and open or close the door",
+      "N000132"
+    ],
+    [
+      "N000095",
+      "pull to open or close the cabinet door",
+      "N000053"
+    ],
+    [
+      "N000048",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000261",
+      "pull to open or close the refrigerator door",
+      "N000150"
+    ],
+    [
+      "N000257",
+      "press lever to unlatch and open or close the door",
+      "N000035"
+    ],
+    [
+      "N000170",
+      "press lever to unlatch and open or close the door",
+      "N000030"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000008"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000009"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000041"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000049"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000142"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000176"
+    ],
+    [
+      "N000010",
+      "flip to turn kitchen light on or off",
+      "N000288"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000008"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000009"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000041"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000049"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000142"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000176"
+    ],
+    [
+      "N000019",
+      "flip to turn kitchen light on or off",
+      "N000288"
+    ],
+    [
+      "N000025",
+      "heat bowl contents by microwaves",
+      "N000084"
+    ],
+    [
+      "N000025",
+      "heat plate contents by microwaves",
+      "N000128"
+    ],
+    [
+      "N000025",
+      "heat bread by microwaves",
+      "N000149"
+    ],
+    [
+      "N000025",
+      "heat bowl contents by microwaves",
+      "N000175"
+    ],
+    [
+      "N000025",
+      "heat mug contents by microwaves",
+      "N000177"
+    ],
+    [
+      "N000025",
+      "heat plate contents by microwaves",
+      "N000259"
+    ],
+    [
+      "N000027",
+      "dispense soap into sink basin",
+      "N000068"
+    ],
+    [
+      "N000027",
+      "dispense soap into sink basin",
+      "N000112"
+    ],
+    [
+      "N000027",
+      "dispense soap onto sponge",
+      "N000197"
+    ],
+    [
+      "N000028",
+      "toast bread with radiant heat",
+      "N000149"
+    ],
+    [
+      "N000043",
+      "slice bread with blade",
+      "N000149"
+    ],
+    [
+      "N000043",
+      "slice tomato with blade",
+      "N000196"
+    ],
+    [
+      "N000043",
+      "cut sponge with blade",
+      "N000197"
+    ],
+    [
+      "N000043",
+      "slice tomato with blade",
+      "N000275"
+    ],
+    [
+      "N000055",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000055",
+      "press to start brewing",
+      "N000156"
+    ],
+    [
+      "N000055",
+      "turn to set oven temperature",
+      "N000248"
+    ],
+    [
+      "N000058",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000058",
+      "press to start brewing",
+      "N000156"
+    ],
+    [
+      "N000058",
+      "turn to set oven temperature",
+      "N000248"
+    ],
+    [
+      "N000062",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000062",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000062",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000062",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000063",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000063",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000063",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000063",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000079",
+      "heat pot inside oven",
+      "N000115"
+    ],
+    [
+      "N000079",
+      "warm plate inside oven",
+      "N000128"
+    ],
+    [
+      "N000079",
+      "bake bread with oven heat",
+      "N000149"
+    ],
+    [
+      "N000079",
+      "warm plate inside oven",
+      "N000259"
+    ],
+    [
+      "N000080",
+      "heat pot contents on burner",
+      "N000115"
+    ],
+    [
+      "N000080",
+      "heat kettle on burner",
+      "N000123"
+    ],
+    [
+      "N000089",
+      "heat pot inside oven",
+      "N000115"
+    ],
+    [
+      "N000089",
+      "warm plate inside oven",
+      "N000128"
+    ],
+    [
+      "N000089",
+      "bake bread with oven heat",
+      "N000149"
+    ],
+    [
+      "N000089",
+      "warm plate inside oven",
+      "N000259"
+    ],
+    [
+      "N000097",
+      "heat pot contents on burner",
+      "N000115"
+    ],
+    [
+      "N000097",
+      "heat kettle on burner",
+      "N000123"
+    ],
+    [
+      "N000116",
+      "dispense soap into sink basin",
+      "N000068"
+    ],
+    [
+      "N000116",
+      "dispense soap into sink basin",
+      "N000112"
+    ],
+    [
+      "N000116",
+      "dispense soap onto sponge",
+      "N000197"
+    ],
+    [
+      "N000123",
+      "pour heated water into bowl",
+      "N000084"
+    ],
+    [
+      "N000123",
+      "pour heated water into pot",
+      "N000115"
+    ],
+    [
+      "N000123",
+      "pour heated water into bowl",
+      "N000175"
+    ],
+    [
+      "N000123",
+      "pour heated water into mug",
+      "N000177"
+    ],
+    [
+      "N000123",
+      "pour heated water into bottle",
+      "N000181"
+    ],
+    [
+      "N000123",
+      "pour heated water into bottle",
+      "N000238"
+    ],
+    [
+      "N000156",
+      "brew coffee into mug",
+      "N000177"
+    ],
+    [
+      "N000156",
+      "dispense coffee into bottle",
+      "N000181"
+    ],
+    [
+      "N000156",
+      "dispense coffee into bottle",
+      "N000238"
+    ],
+    [
+      "N000157",
+      "dispense water into the basin",
+      "N000068"
+    ],
+    [
+      "N000157",
+      "fill bowl with water",
+      "N000084"
+    ],
+    [
+      "N000157",
+      "dispense water into the basin",
+      "N000112"
+    ],
+    [
+      "N000157",
+      "fill pot with water",
+      "N000115"
+    ],
+    [
+      "N000157",
+      "fill kettle with water",
+      "N000123"
+    ],
+    [
+      "N000157",
+      "fill bowl with water",
+      "N000175"
+    ],
+    [
+      "N000157",
+      "fill mug with water",
+      "N000177"
+    ],
+    [
+      "N000157",
+      "fill bottle with water",
+      "N000181"
+    ],
+    [
+      "N000157",
+      "fill bottle with water",
+      "N000238"
+    ],
+    [
+      "N000171",
+      "supply towels to wipe counter",
+      "N000021"
+    ],
+    [
+      "N000171",
+      "supply towels to wipe sink",
+      "N000068"
+    ],
+    [
+      "N000171",
+      "supply towels to wipe counter",
+      "N000073"
+    ],
+    [
+      "N000171",
+      "supply towels to wipe sink",
+      "N000112"
+    ],
+    [
+      "N000171",
+      "supply towels to dry plate",
+      "N000128"
+    ],
+    [
+      "N000171",
+      "supply towels to dry plate",
+      "N000259"
+    ],
+    [
+      "N000195",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000195",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000195",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000195",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000195",
+      "press to start brewing",
+      "N000156"
+    ],
+    [
+      "N000197",
+      "wipe countertop surface clean",
+      "N000021"
+    ],
+    [
+      "N000197",
+      "scrub sink basin clean",
+      "N000068"
+    ],
+    [
+      "N000197",
+      "wipe counter surface clean",
+      "N000075"
+    ],
+    [
+      "N000197",
+      "wipe bowl surface clean",
+      "N000084"
+    ],
+    [
+      "N000197",
+      "wipe kitchen counter clean",
+      "N000104"
+    ],
+    [
+      "N000197",
+      "wipe kitchen counter clean",
+      "N000110"
+    ],
+    [
+      "N000197",
+      "scrub sink basin clean",
+      "N000112"
+    ],
+    [
+      "N000197",
+      "wipe pot surface clean",
+      "N000115"
+    ],
+    [
+      "N000197",
+      "wipe bowl surface clean",
+      "N000120"
+    ],
+    [
+      "N000197",
+      "wipe plate surface clean",
+      "N000128"
+    ],
+    [
+      "N000197",
+      "wipe countertop surface clean",
+      "N000148"
+    ],
+    [
+      "N000197",
+      "wipe counter surface clean",
+      "N000180"
+    ],
+    [
+      "N000197",
+      "wipe vanity surface clean",
+      "N000230"
+    ],
+    [
+      "N000197",
+      "wipe plate surface clean",
+      "N000259"
+    ],
+    [
+      "N000197",
+      "wipe island surface clean",
+      "N000269"
+    ],
+    [
+      "N000198",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000198",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000198",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000198",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000224",
+      "dispense soap into sink basin",
+      "N000068"
+    ],
+    [
+      "N000224",
+      "dispense soap into sink basin",
+      "N000112"
+    ],
+    [
+      "N000224",
+      "dispense soap onto sponge",
+      "N000197"
+    ],
+    [
+      "N000245",
+      "turn to set oven temperature",
+      "N000079"
+    ],
+    [
+      "N000245",
+      "turn to regulate burner heat",
+      "N000080"
+    ],
+    [
+      "N000245",
+      "turn to set oven temperature",
+      "N000089"
+    ],
+    [
+      "N000245",
+      "turn to regulate burner heat",
+      "N000097"
+    ],
+    [
+      "N000245",
+      "press to start brewing",
+      "N000156"
+    ],
+    [
+      "N000248",
+      "heat pot inside oven",
+      "N000115"
+    ],
+    [
+      "N000248",
+      "warm plate inside oven",
+      "N000128"
+    ],
+    [
+      "N000248",
+      "bake bread with oven heat",
+      "N000149"
+    ],
+    [
+      "N000248",
+      "warm plate inside oven",
+      "N000259"
+    ],
+    [
+      "N000250",
+      "slice bread with blade",
+      "N000149"
+    ],
+    [
+      "N000250",
+      "slice tomato with blade",
+      "N000196"
+    ],
+    [
+      "N000250",
+      "cut sponge with blade",
+      "N000197"
+    ],
+    [
+      "N000250",
+      "slice tomato with blade",
+      "N000275"
+    ],
+    [
+      "N000260",
+      "dispense soap into sink basin",
+      "N000068"
+    ],
+    [
+      "N000260",
+      "dispense soap into sink basin",
+      "N000112"
+    ],
+    [
+      "N000260",
+      "dispense soap onto sponge",
+      "N000197"
+    ],
+    [
+      "N000287",
+      "dispense water into the basin",
+      "N000068"
+    ],
+    [
+      "N000287",
+      "fill bowl with water",
+      "N000084"
+    ],
+    [
+      "N000287",
+      "dispense water into the basin",
+      "N000112"
+    ],
+    [
+      "N000287",
+      "fill pot with water",
+      "N000115"
+    ],
+    [
+      "N000287",
+      "fill kettle with water",
+      "N000123"
+    ],
+    [
+      "N000287",
+      "fill bowl with water",
+      "N000175"
+    ],
+    [
+      "N000287",
+      "fill mug with water",
+      "N000177"
+    ],
+    [
+      "N000287",
+      "fill bottle with water",
+      "N000181"
+    ],
+    [
+      "N000287",
+      "fill bottle with water",
+      "N000238"
+    ]
+  ]
+}

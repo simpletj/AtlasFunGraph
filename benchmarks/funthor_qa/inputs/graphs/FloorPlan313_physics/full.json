@@ -1,0 +1,2462 @@
+{
+  "nodes": [
+    {
+      "id": "N000001",
+      "label": "bookcase",
+      "xyz_m": [
+        -1.407,
+        -0.216,
+        1.067
+      ]
+    },
+    {
+      "id": "N000002",
+      "label": "bed",
+      "xyz_m": [
+        1.324,
+        -0.806,
+        0.527
+      ]
+    },
+    {
+      "id": "N000003",
+      "label": "trash can",
+      "xyz_m": [
+        0.589,
+        -0.716,
+        0.314
+      ]
+    },
+    {
+      "id": "N000004",
+      "label": "door",
+      "xyz_m": [
+        -0.864,
+        -0.993,
+        1.428
+      ]
+    },
+    {
+      "id": "N000005",
+      "label": "alarm clock",
+      "xyz_m": [
+        -1.494,
+        0.507,
+        0.789
+      ]
+    },
+    {
+      "id": "N000006",
+      "label": "storage box",
+      "xyz_m": [
+        -1.452,
+        -0.559,
+        1.574
+      ]
+    },
+    {
+      "id": "N000008",
+      "label": "plant",
+      "xyz_m": [
+        -1.599,
+        -0.053,
+        1.709
+      ]
+    },
+    {
+      "id": "N000009",
+      "label": "plant pot",
+      "xyz_m": [
+        -1.436,
+        -0.033,
+        1.494
+      ]
+    },
+    {
+      "id": "N000010",
+      "label": "light switch",
+      "xyz_m": [
+        -0.229,
+        -0.944,
+        1.289
+      ]
+    },
+    {
+      "id": "N000012",
+      "label": "door handle",
+      "xyz_m": [
+        -0.46,
+        -0.991,
+        0.902
+      ]
+    },
+    {
+      "id": "N000013",
+      "label": "bookshelf",
+      "xyz_m": [
+        -1.408,
+        -0.203,
+        1.179
+      ]
+    },
+    {
+      "id": "N000014",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.162,
+        1.224
+      ]
+    },
+    {
+      "id": "N000015",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.216,
+        1.233
+      ]
+    },
+    {
+      "id": "N000016",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.187,
+        1.228
+      ]
+    },
+    {
+      "id": "N000017",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.243,
+        1.229
+      ]
+    },
+    {
+      "id": "N000018",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.053,
+        1.238
+      ]
+    },
+    {
+      "id": "N000019",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.293,
+        1.234
+      ]
+    },
+    {
+      "id": "N000020",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.107,
+        1.229
+      ]
+    },
+    {
+      "id": "N000021",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.043,
+        1.228
+      ]
+    },
+    {
+      "id": "N000022",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.268,
+        1.218
+      ]
+    },
+    {
+      "id": "N000023",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.063,
+        1.229
+      ]
+    },
+    {
+      "id": "N000024",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.028,
+        1.224
+      ]
+    },
+    {
+      "id": "N000025",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        0.002,
+        1.233
+      ]
+    },
+    {
+      "id": "N000026",
+      "label": "switch",
+      "xyz_m": [
+        -0.23,
+        -0.943,
+        1.29
+      ]
+    },
+    {
+      "id": "N000027",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        0.017,
+        1.224
+      ]
+    },
+    {
+      "id": "N000028",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.018,
+        1.224
+      ]
+    },
+    {
+      "id": "N000029",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.07,
+        1.224
+      ]
+    },
+    {
+      "id": "N000030",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.348,
+        1.224
+      ]
+    },
+    {
+      "id": "N000031",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.007,
+        1.244
+      ]
+    },
+    {
+      "id": "N000032",
+      "label": "lock",
+      "xyz_m": [
+        -0.461,
+        -0.991,
+        0.902
+      ]
+    },
+    {
+      "id": "N000033",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.322,
+        1.229
+      ]
+    },
+    {
+      "id": "N000034",
+      "label": "book",
+      "xyz_m": [
+        -1.408,
+        -0.042,
+        1.23
+      ]
+    },
+    {
+      "id": "N000035",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.087,
+        0.993
+      ]
+    },
+    {
+      "id": "N000036",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.112,
+        1.224
+      ]
+    },
+    {
+      "id": "N000037",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.141,
+        0.884
+      ]
+    },
+    {
+      "id": "N000038",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.376,
+        0.889
+      ]
+    },
+    {
+      "id": "N000039",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.128,
+        1.229
+      ]
+    },
+    {
+      "id": "N000040",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.767,
+        1.213
+      ]
+    },
+    {
+      "id": "N000041",
+      "label": "handle",
+      "xyz_m": [
+        -0.458,
+        -0.96,
+        0.914
+      ]
+    },
+    {
+      "id": "N000042",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.083,
+        1.241
+      ]
+    },
+    {
+      "id": "N000043",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.477,
+        1.213
+      ]
+    },
+    {
+      "id": "N000044",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.723,
+        1.228
+      ]
+    },
+    {
+      "id": "N000045",
+      "label": "shelf",
+      "xyz_m": [
+        -1.463,
+        -0.269,
+        1.403
+      ]
+    },
+    {
+      "id": "N000046",
+      "label": "chair",
+      "xyz_m": [
+        -0.818,
+        0.967,
+        0.552
+      ]
+    },
+    {
+      "id": "N000047",
+      "label": "laptop",
+      "xyz_m": [
+        -0.038,
+        1.581,
+        0.744
+      ]
+    },
+    {
+      "id": "N000048",
+      "label": "lamp",
+      "xyz_m": [
+        -1.283,
+        1.708,
+        0.996
+      ]
+    },
+    {
+      "id": "N000049",
+      "label": "computer desk",
+      "xyz_m": [
+        -1.042,
+        1.412,
+        0.697
+      ]
+    },
+    {
+      "id": "N000050",
+      "label": "office desk",
+      "xyz_m": [
+        -0.486,
+        1.287,
+        0.688
+      ]
+    },
+    {
+      "id": "N000051",
+      "label": "desk",
+      "xyz_m": [
+        -1.066,
+        1.386,
+        0.697
+      ]
+    },
+    {
+      "id": "N000052",
+      "label": "home office",
+      "xyz_m": [
+        -1.752,
+        0.802,
+        1.689
+      ]
+    },
+    {
+      "id": "N000053",
+      "label": "window",
+      "xyz_m": [
+        -0.394,
+        2.008,
+        1.967
+      ]
+    },
+    {
+      "id": "N000054",
+      "label": "office",
+      "xyz_m": [
+        -0.681,
+        1.898,
+        1.55
+      ]
+    },
+    {
+      "id": "N000055",
+      "label": "blind",
+      "xyz_m": [
+        -0.377,
+        2.006,
+        2.005
+      ]
+    },
+    {
+      "id": "N000056",
+      "label": "computer monitor",
+      "xyz_m": [
+        -0.033,
+        1.596,
+        0.82
+      ]
+    },
+    {
+      "id": "N000057",
+      "label": "mug",
+      "xyz_m": [
+        -1.334,
+        1.458,
+        0.765
+      ]
+    },
+    {
+      "id": "N000059",
+      "label": "drawer handle",
+      "xyz_m": [
+        -0.258,
+        1.228,
+        0.638
+      ]
+    },
+    {
+      "id": "N000060",
+      "label": "shelf",
+      "xyz_m": [
+        -1.492,
+        0.434,
+        0.564
+      ]
+    },
+    {
+      "id": "N000061",
+      "label": "desk",
+      "xyz_m": [
+        -1.457,
+        0.439,
+        0.493
+      ]
+    },
+    {
+      "id": "N000063",
+      "label": "wall mirror",
+      "xyz_m": [
+        0.688,
+        -0.949,
+        1.464
+      ]
+    },
+    {
+      "id": "N000064",
+      "label": "teddy bear",
+      "xyz_m": [
+        1.995,
+        0.078,
+        0.738
+      ]
+    },
+    {
+      "id": "N000065",
+      "label": "lamp",
+      "xyz_m": [
+        0.752,
+        0.378,
+        2.424
+      ]
+    },
+    {
+      "id": "N000066",
+      "label": "picture frame",
+      "xyz_m": [
+        2.406,
+        0.852,
+        1.703
+      ]
+    },
+    {
+      "id": "N000067",
+      "label": "pillow",
+      "xyz_m": [
+        1.737,
+        -0.366,
+        0.644
+      ]
+    },
+    {
+      "id": "N000068",
+      "label": "blanket",
+      "xyz_m": [
+        1.292,
+        -0.032,
+        0.54
+      ]
+    },
+    {
+      "id": "N000069",
+      "label": "picture frame",
+      "xyz_m": [
+        0.723,
+        -0.948,
+        1.568
+      ]
+    },
+    {
+      "id": "N000071",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.145,
+        1.228,
+        0.638
+      ]
+    },
+    {
+      "id": "N000072",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.141,
+        1.228,
+        0.447
+      ]
+    },
+    {
+      "id": "N000073",
+      "label": "drawer handle",
+      "xyz_m": [
+        -0.254,
+        1.227,
+        0.447
+      ]
+    },
+    {
+      "id": "N000074",
+      "label": "drawer handle",
+      "xyz_m": [
+        -0.258,
+        1.227,
+        0.258
+      ]
+    },
+    {
+      "id": "N000076",
+      "label": "book",
+      "xyz_m": [
+        -0.692,
+        1.592,
+        0.726
+      ]
+    },
+    {
+      "id": "N000077",
+      "label": "drawer",
+      "xyz_m": [
+        -0.273,
+        1.24,
+        0.572
+      ]
+    },
+    {
+      "id": "N000078",
+      "label": "drawer",
+      "xyz_m": [
+        0.151,
+        1.241,
+        0.569
+      ]
+    },
+    {
+      "id": "N000079",
+      "label": "drawer",
+      "xyz_m": [
+        -0.267,
+        1.24,
+        0.383
+      ]
+    },
+    {
+      "id": "N000081",
+      "label": "drawer",
+      "xyz_m": [
+        -0.212,
+        1.24,
+        0.233
+      ]
+    },
+    {
+      "id": "N000082",
+      "label": "bureau",
+      "xyz_m": [
+        -0.037,
+        1.241,
+        0.378
+      ]
+    },
+    {
+      "id": "N000083",
+      "label": "chair",
+      "xyz_m": [
+        2.222,
+        1.898,
+        0.434
+      ]
+    },
+    {
+      "id": "N000084",
+      "label": "storage box",
+      "xyz_m": [
+        0.605,
+        -0.901,
+        0.352
+      ]
+    },
+    {
+      "id": "N000087",
+      "label": "bed",
+      "xyz_m": [
+        0.488,
+        -0.949,
+        1.296
+      ]
+    },
+    {
+      "id": "N000090",
+      "label": "bed",
+      "xyz_m": [
+        1.717,
+        0.148,
+        0.558
+      ]
+    },
+    {
+      "id": "N000091",
+      "label": "picture frame",
+      "xyz_m": [
+        0.528,
+        -0.949,
+        1.564
+      ]
+    },
+    {
+      "id": "N000094",
+      "label": "pillow",
+      "xyz_m": [
+        2.082,
+        0.682,
+        0.561
+      ]
+    },
+    {
+      "id": "N000096",
+      "label": "chair",
+      "xyz_m": [
+        -0.872,
+        0.943,
+        0.738
+      ]
+    },
+    {
+      "id": "N000097",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.468,
+        1.234
+      ]
+    },
+    {
+      "id": "N000098",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.118,
+        0.859
+      ]
+    },
+    {
+      "id": "N000099",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.008,
+        0.879
+      ]
+    },
+    {
+      "id": "N000100",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.057,
+        0.888
+      ]
+    },
+    {
+      "id": "N000101",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.058,
+        0.879
+      ]
+    },
+    {
+      "id": "N000102",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.03,
+        0.888
+      ]
+    },
+    {
+      "id": "N000103",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.087,
+        0.884
+      ]
+    },
+    {
+      "id": "N000104",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.497,
+        1.214
+      ]
+    },
+    {
+      "id": "N000105",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.027,
+        0.884
+      ]
+    },
+    {
+      "id": "N000106",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.533,
+        1.228
+      ]
+    },
+    {
+      "id": "N000107",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.083,
+        0.874
+      ]
+    },
+    {
+      "id": "N000108",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.504,
+        1.219
+      ]
+    },
+    {
+      "id": "N000109",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.443,
+        1.223
+      ]
+    },
+    {
+      "id": "N000110",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.522,
+        1.229
+      ]
+    },
+    {
+      "id": "N000111",
+      "label": "flap",
+      "xyz_m": [
+        -1.543,
+        -0.467,
+        1.693
+      ]
+    },
+    {
+      "id": "N000112",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.113,
+        0.941
+      ]
+    },
+    {
+      "id": "N000113",
+      "label": "shelf",
+      "xyz_m": [
+        -1.507,
+        0.607,
+        0.492
+      ]
+    },
+    {
+      "id": "N000114",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.173,
+        0.878
+      ]
+    },
+    {
+      "id": "N000115",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.202,
+        0.879
+      ]
+    },
+    {
+      "id": "N000116",
+      "label": "book",
+      "xyz_m": [
+        -1.408,
+        -0.449,
+        1.248
+      ]
+    },
+    {
+      "id": "N000117",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.313,
+        0.872
+      ]
+    },
+    {
+      "id": "N000118",
+      "label": "lid",
+      "xyz_m": [
+        -1.435,
+        -0.522,
+        1.684
+      ]
+    },
+    {
+      "id": "N000121",
+      "label": "shelf",
+      "xyz_m": [
+        -1.4,
+        -0.684,
+        0.694
+      ]
+    },
+    {
+      "id": "N000122",
+      "label": "flap",
+      "xyz_m": [
+        -1.403,
+        -0.602,
+        1.683
+      ]
+    },
+    {
+      "id": "N000123",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.682,
+        1.234
+      ]
+    },
+    {
+      "id": "N000124",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.632,
+        1.219
+      ]
+    },
+    {
+      "id": "N000125",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.578,
+        1.238
+      ]
+    },
+    {
+      "id": "N000127",
+      "label": "office chair",
+      "xyz_m": [
+        -0.919,
+        0.946,
+        0.819
+      ]
+    },
+    {
+      "id": "N000128",
+      "label": "storage box",
+      "xyz_m": [
+        -1.498,
+        1.618,
+        0.766
+      ]
+    },
+    {
+      "id": "N000133",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.714,
+        1.253
+      ]
+    },
+    {
+      "id": "N000134",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.606,
+        1.228
+      ]
+    },
+    {
+      "id": "N000135",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.658,
+        1.233
+      ]
+    },
+    {
+      "id": "N000136",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.493,
+        1.314
+      ]
+    },
+    {
+      "id": "N000137",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.543,
+        1.238
+      ]
+    },
+    {
+      "id": "N000138",
+      "label": "book",
+      "xyz_m": [
+        -1.406,
+        -0.827,
+        1.223
+      ]
+    },
+    {
+      "id": "N000139",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.478,
+        1.324
+      ]
+    },
+    {
+      "id": "N000140",
+      "label": "book",
+      "xyz_m": [
+        -1.408,
+        -0.558,
+        1.218
+      ]
+    },
+    {
+      "id": "N000141",
+      "label": "houseplant",
+      "xyz_m": [
+        -1.424,
+        -0.038,
+        1.646
+      ]
+    },
+    {
+      "id": "N000143",
+      "label": "lid",
+      "xyz_m": [
+        -1.539,
+        -0.465,
+        1.694
+      ]
+    },
+    {
+      "id": "N000145",
+      "label": "lid",
+      "xyz_m": [
+        -1.406,
+        -0.034,
+        1.558
+      ]
+    },
+    {
+      "id": "N000146",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        0.089,
+        1.219
+      ]
+    },
+    {
+      "id": "N000147",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.145,
+        1.228,
+        0.258
+      ]
+    },
+    {
+      "id": "N000149",
+      "label": "drawer",
+      "xyz_m": [
+        0.148,
+        1.24,
+        0.381
+      ]
+    },
+    {
+      "id": "N000151",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.161,
+        1.241,
+        0.256
+      ]
+    },
+    {
+      "id": "N000152",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.141,
+        1.239,
+        0.639
+      ]
+    },
+    {
+      "id": "N000156",
+      "label": "office desk",
+      "xyz_m": [
+        -0.858,
+        1.707,
+        0.697
+      ]
+    },
+    {
+      "id": "N000158",
+      "label": "picture frame",
+      "xyz_m": [
+        2.405,
+        1.213,
+        1.703
+      ]
+    },
+    {
+      "id": "N000160",
+      "label": "computer monitor",
+      "xyz_m": [
+        0.058,
+        1.624,
+        0.978
+      ]
+    },
+    {
+      "id": "N000166",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.427,
+        1.219
+      ]
+    },
+    {
+      "id": "N000167",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.414,
+        1.293
+      ]
+    },
+    {
+      "id": "N000173",
+      "label": "drawer",
+      "xyz_m": [
+        -0.274,
+        1.239,
+        0.187
+      ]
+    },
+    {
+      "id": "N000174",
+      "label": "drawer",
+      "xyz_m": [
+        0.143,
+        1.241,
+        0.187
+      ]
+    },
+    {
+      "id": "N000175",
+      "label": "clock",
+      "xyz_m": [
+        -1.498,
+        0.463,
+        0.798
+      ]
+    },
+    {
+      "id": "N000176",
+      "label": "bookcase",
+      "xyz_m": [
+        -1.413,
+        -0.228,
+        1.328
+      ]
+    },
+    {
+      "id": "N000182",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.057,
+        0.999
+      ]
+    },
+    {
+      "id": "N000190",
+      "label": "bedcover",
+      "xyz_m": [
+        1.586,
+        0.248,
+        0.56
+      ]
+    },
+    {
+      "id": "N000194",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.348,
+        0.903
+      ]
+    },
+    {
+      "id": "N000195",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.327,
+        0.898
+      ]
+    },
+    {
+      "id": "N000196",
+      "label": "book",
+      "xyz_m": [
+        -1.407,
+        -0.283,
+        0.894
+      ]
+    }
+  ],
+  "ownership": [
+    [
+      "N000071",
+      "belongs to",
+      "N000049"
+    ],
+    [
+      "N000072",
+      "belongs to",
+      "N000049"
+    ],
+    [
+      "N000073",
+      "belongs to",
+      "N000049"
+    ],
+    [
+      "N000059",
+      "belongs to",
+      "N000049"
+    ],
+    [
+      "N000074",
+      "belongs to",
+      "N000049"
+    ],
+    [
+      "N000147",
+      "belongs to",
+      "N000050"
+    ],
+    [
+      "N000111",
+      "belongs to",
+      "N000006"
+    ],
+    [
+      "N000122",
+      "belongs to",
+      "N000006"
+    ],
+    [
+      "N000143",
+      "belongs to",
+      "N000006"
+    ],
+    [
+      "N000118",
+      "belongs to",
+      "N000006"
+    ],
+    [
+      "N000032",
+      "belongs to",
+      "N000004"
+    ],
+    [
+      "N000012",
+      "belongs to",
+      "N000004"
+    ],
+    [
+      "N000152",
+      "belongs to",
+      "N000050"
+    ],
+    [
+      "N000041",
+      "belongs to",
+      "N000004"
+    ]
+  ],
+  "functions": [
+    [
+      "N000147",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000059",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000072",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000071",
+      "pull to open or close the drawer",
+      "N000049"
+    ],
+    [
+      "N000118",
+      "lift to open or close the box for access",
+      "N000006"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000049"
+    ],
+    [
+      "N000071",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000059",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000122",
+      "fold to open or close the box",
+      "N000006"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000152",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000041",
+      "press lever to unlatch and open the door",
+      "N000004"
+    ],
+    [
+      "N000147",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000012",
+      "press lever to unlatch and open the door",
+      "N000004"
+    ],
+    [
+      "N000072",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000143",
+      "lift to open or close the box for access",
+      "N000006"
+    ],
+    [
+      "N000152",
+      "pull to open or close the drawer",
+      "N000051"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000032",
+      "press lever to unlatch and open the door",
+      "N000004"
+    ],
+    [
+      "N000072",
+      "pull to open or close the drawer",
+      "N000049"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000049"
+    ],
+    [
+      "N000071",
+      "pull to open or close the drawer",
+      "N000050"
+    ],
+    [
+      "N000111",
+      "fold to open or close the box",
+      "N000006"
+    ],
+    [
+      "N000147",
+      "pull to open or close the drawer",
+      "N000049"
+    ],
+    [
+      "N000059",
+      "pull to open or close the drawer",
+      "N000049"
+    ],
+    [
+      "N000001",
+      "shelve books for organized storage",
+      "N000022"
+    ],
+    [
+      "N000001",
+      "shelve books for organized storage",
+      "N000035"
+    ],
+    [
+      "N000002",
+      "provide resting surface for toy",
+      "N000064"
+    ],
+    [
+      "N000002",
+      "provide surface for pillow placement",
+      "N000067"
+    ],
+    [
+      "N000002",
+      "provide surface for bedding placement",
+      "N000068"
+    ],
+    [
+      "N000002",
+      "provide surface for pillow placement",
+      "N000094"
+    ],
+    [
+      "N000002",
+      "provide surface for bedcover placement",
+      "N000190"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000014"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000015"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000016"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000020"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000023"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000030"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000033"
+    ],
+    [
+      "N000003",
+      "receive broken mug for disposal",
+      "N000057"
+    ],
+    [
+      "N000003",
+      "receive discarded book for disposal",
+      "N000076"
+    ],
+    [
+      "N000005",
+      "trigger timed switching of light",
+      "N000048"
+    ],
+    [
+      "N000005",
+      "trigger timed switching of light",
+      "N000065"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000014"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000015"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000016"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000020"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000023"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000030"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000033"
+    ],
+    [
+      "N000006",
+      "contain and protect stored toy",
+      "N000064"
+    ],
+    [
+      "N000006",
+      "contain folded blanket for storage",
+      "N000068"
+    ],
+    [
+      "N000006",
+      "contain and protect stored books",
+      "N000076"
+    ],
+    [
+      "N000006",
+      "contain folded bedding for storage",
+      "N000190"
+    ],
+    [
+      "N000009",
+      "supply water and nutrients to roots",
+      "N000008"
+    ],
+    [
+      "N000009",
+      "supply water and nutrients to roots",
+      "N000141"
+    ],
+    [
+      "N000010",
+      "switch on/off to illuminate or darken",
+      "N000048"
+    ],
+    [
+      "N000010",
+      "switch on/off to illuminate or darken",
+      "N000065"
+    ],
+    [
+      "N000013",
+      "shelve books for organized storage",
+      "N000015"
+    ],
+    [
+      "N000013",
+      "shelve books for organized storage",
+      "N000016"
+    ],
+    [
+      "N000045",
+      "support books in organized rows",
+      "N000017"
+    ],
+    [
+      "N000045",
+      "support books in organized rows",
+      "N000019"
+    ],
+    [
+      "N000045",
+      "display frame on shelf surface",
+      "N000069"
+    ],
+    [
+      "N000045",
+      "display frame on shelf surface",
+      "N000091"
+    ],
+    [
+      "N000046",
+      "provide seat surface for placed book",
+      "N000076"
+    ],
+    [
+      "N000046",
+      "provide seat surface for placed book",
+      "N000098"
+    ],
+    [
+      "N000047",
+      "provide power to charge clock",
+      "N000005"
+    ],
+    [
+      "N000047",
+      "supply power to illuminate lamp",
+      "N000048"
+    ],
+    [
+      "N000047",
+      "send display signal to show image",
+      "N000056"
+    ],
+    [
+      "N000047",
+      "supply power to illuminate lamp",
+      "N000065"
+    ],
+    [
+      "N000047",
+      "send display signal to show image",
+      "N000160"
+    ],
+    [
+      "N000048",
+      "emit light to support photosynthesis",
+      "N000008"
+    ],
+    [
+      "N000048",
+      "emit light to support growth",
+      "N000141"
+    ],
+    [
+      "N000049",
+      "provide stable work surface",
+      "N000047"
+    ],
+    [
+      "N000050",
+      "provide stable work surface",
+      "N000047"
+    ],
+    [
+      "N000051",
+      "provide stable monitor platform",
+      "N000056"
+    ],
+    [
+      "N000051",
+      "provide stable monitor platform",
+      "N000160"
+    ],
+    [
+      "N000052",
+      "provide room area for desk placement",
+      "N000050"
+    ],
+    [
+      "N000052",
+      "provide room area for desk placement",
+      "N000156"
+    ],
+    [
+      "N000054",
+      "provide room area for chair placement",
+      "N000127"
+    ],
+    [
+      "N000055",
+      "lower or raise to block light",
+      "N000053"
+    ],
+    [
+      "N000056",
+      "display output to user",
+      "N000047"
+    ],
+    [
+      "N000057",
+      "pour water to irrigate plant",
+      "N000008"
+    ],
+    [
+      "N000057",
+      "pour water to irrigate plant",
+      "N000141"
+    ],
+    [
+      "N000059",
+      "pull to open or close drawer",
+      "N000077"
+    ],
+    [
+      "N000060",
+      "display frame on shelf surface",
+      "N000069"
+    ],
+    [
+      "N000060",
+      "display frame on shelf surface",
+      "N000091"
+    ],
+    [
+      "N000060",
+      "support books in organized rows",
+      "N000098"
+    ],
+    [
+      "N000060",
+      "support books in organized rows",
+      "N000107"
+    ],
+    [
+      "N000061",
+      "provide stable monitor platform",
+      "N000056"
+    ],
+    [
+      "N000061",
+      "provide stable monitor platform",
+      "N000160"
+    ],
+    [
+      "N000063",
+      "reflect lamp light to brighten area",
+      "N000048"
+    ],
+    [
+      "N000063",
+      "reflect lamp light to brighten area",
+      "N000065"
+    ],
+    [
+      "N000065",
+      "emit light to support photosynthesis",
+      "N000008"
+    ],
+    [
+      "N000065",
+      "emit light to support growth",
+      "N000141"
+    ],
+    [
+      "N000066",
+      "hang adjacent for display arrangement",
+      "N000063"
+    ],
+    [
+      "N000069",
+      "hang adjacent for display arrangement",
+      "N000063"
+    ],
+    [
+      "N000071",
+      "pull to open or close drawer",
+      "N000078"
+    ],
+    [
+      "N000072",
+      "pull to open or close drawer",
+      "N000149"
+    ],
+    [
+      "N000073",
+      "pull to open or close drawer",
+      "N000079"
+    ],
+    [
+      "N000074",
+      "pull to open or close drawer",
+      "N000081"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000014"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000015"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000016"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000020"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000023"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000030"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000033"
+    ],
+    [
+      "N000077",
+      "contain stored mug",
+      "N000057"
+    ],
+    [
+      "N000077",
+      "contain stored book",
+      "N000076"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000014"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000015"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000016"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000020"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000023"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000030"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000033"
+    ],
+    [
+      "N000078",
+      "contain stored mug",
+      "N000057"
+    ],
+    [
+      "N000078",
+      "contain stored book",
+      "N000076"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000014"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000015"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000016"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000020"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000023"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000030"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000033"
+    ],
+    [
+      "N000079",
+      "contain stored mug",
+      "N000057"
+    ],
+    [
+      "N000079",
+      "contain stored book",
+      "N000076"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000014"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000015"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000016"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000020"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000023"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000030"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000033"
+    ],
+    [
+      "N000081",
+      "contain stored mug",
+      "N000057"
+    ],
+    [
+      "N000081",
+      "contain stored book",
+      "N000076"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000014"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000015"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000016"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000020"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000023"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000030"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000033"
+    ],
+    [
+      "N000082",
+      "store books in drawers",
+      "N000076"
+    ],
+    [
+      "N000082",
+      "store folded bedding in drawers",
+      "N000190"
+    ],
+    [
+      "N000083",
+      "provide seat surface for placed book",
+      "N000076"
+    ],
+    [
+      "N000083",
+      "provide seat surface for placed book",
+      "N000098"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000014"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000015"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000016"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000020"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000023"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000030"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000033"
+    ],
+    [
+      "N000084",
+      "contain and protect stored toy",
+      "N000064"
+    ],
+    [
+      "N000084",
+      "contain folded blanket for storage",
+      "N000068"
+    ],
+    [
+      "N000084",
+      "contain and protect stored books",
+      "N000076"
+    ],
+    [
+      "N000084",
+      "contain folded bedding for storage",
+      "N000190"
+    ],
+    [
+      "N000087",
+      "provide resting surface for toy",
+      "N000064"
+    ],
+    [
+      "N000087",
+      "provide surface for pillow placement",
+      "N000067"
+    ],
+    [
+      "N000087",
+      "provide surface for bedding placement",
+      "N000068"
+    ],
+    [
+      "N000087",
+      "provide surface for pillow placement",
+      "N000094"
+    ],
+    [
+      "N000087",
+      "provide surface for bedcover placement",
+      "N000190"
+    ],
+    [
+      "N000090",
+      "provide resting surface for toy",
+      "N000064"
+    ],
+    [
+      "N000090",
+      "provide surface for pillow placement",
+      "N000067"
+    ],
+    [
+      "N000090",
+      "provide surface for bedding placement",
+      "N000068"
+    ],
+    [
+      "N000090",
+      "provide surface for pillow placement",
+      "N000094"
+    ],
+    [
+      "N000090",
+      "provide surface for bedcover placement",
+      "N000190"
+    ],
+    [
+      "N000091",
+      "hang adjacent for display arrangement",
+      "N000063"
+    ],
+    [
+      "N000096",
+      "provide seat surface for placed book",
+      "N000076"
+    ],
+    [
+      "N000096",
+      "provide seat surface for placed book",
+      "N000098"
+    ],
+    [
+      "N000111",
+      "fold to open or close box",
+      "N000128"
+    ],
+    [
+      "N000113",
+      "display frame on shelf surface",
+      "N000069"
+    ],
+    [
+      "N000113",
+      "display frame on shelf surface",
+      "N000091"
+    ],
+    [
+      "N000113",
+      "support books in organized rows",
+      "N000098"
+    ],
+    [
+      "N000113",
+      "support books in organized rows",
+      "N000107"
+    ],
+    [
+      "N000121",
+      "support books in organized rows",
+      "N000038"
+    ],
+    [
+      "N000121",
+      "display frame on shelf surface",
+      "N000069"
+    ],
+    [
+      "N000121",
+      "display frame on shelf surface",
+      "N000091"
+    ],
+    [
+      "N000121",
+      "support books in organized rows",
+      "N000194"
+    ],
+    [
+      "N000122",
+      "fold to open or close box",
+      "N000128"
+    ],
+    [
+      "N000127",
+      "provide seat surface for placed book",
+      "N000076"
+    ],
+    [
+      "N000127",
+      "provide seat surface for placed book",
+      "N000098"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000014"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000015"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000016"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000020"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000023"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000030"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000033"
+    ],
+    [
+      "N000128",
+      "contain and protect stored toy",
+      "N000064"
+    ],
+    [
+      "N000128",
+      "contain folded blanket for storage",
+      "N000068"
+    ],
+    [
+      "N000128",
+      "contain and protect stored books",
+      "N000076"
+    ],
+    [
+      "N000128",
+      "contain folded bedding for storage",
+      "N000190"
+    ],
+    [
+      "N000147",
+      "pull to open or close drawer",
+      "N000174"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000014"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000015"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000016"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000020"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000023"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000030"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000033"
+    ],
+    [
+      "N000149",
+      "contain stored mug",
+      "N000057"
+    ],
+    [
+      "N000149",
+      "contain stored book",
+      "N000076"
+    ],
+    [
+      "N000156",
+      "provide stable work surface",
+      "N000047"
+    ],
+    [
+      "N000158",
+      "hang adjacent for display arrangement",
+      "N000063"
+    ],
+    [
+      "N000160",
+      "display output to user",
+      "N000047"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000014"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000015"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000016"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000020"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000023"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000030"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000033"
+    ],
+    [
+      "N000174",
+      "contain stored mug",
+      "N000057"
+    ],
+    [
+      "N000174",
+      "contain stored book",
+      "N000076"
+    ],
+    [
+      "N000175",
+      "schedule on/off lighting state",
+      "N000048"
+    ],
+    [
+      "N000175",
+      "schedule on/off lighting state",
+      "N000065"
+    ],
+    [
+      "N000176",
+      "shelve books for organized storage",
+      "N000015"
+    ],
+    [
+      "N000176",
+      "shelve books for organized storage",
+      "N000017"
+    ]
+  ]
+}

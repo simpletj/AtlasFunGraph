@@ -1,0 +1,1983 @@
+{
+  "nodes": [
+    {
+      "id": "N000001",
+      "label": "lamp",
+      "xyz_m": [
+        -2.622,
+        -3.048,
+        1.242
+      ]
+    },
+    {
+      "id": "N000002",
+      "label": "desk",
+      "xyz_m": [
+        -2.559,
+        -3.119,
+        0.808
+      ]
+    },
+    {
+      "id": "N000003",
+      "label": "door",
+      "xyz_m": [
+        -1.366,
+        -6.022,
+        1.233
+      ]
+    },
+    {
+      "id": "N000004",
+      "label": "book",
+      "xyz_m": [
+        -2.632,
+        -3.328,
+        0.831
+      ]
+    },
+    {
+      "id": "N000005",
+      "label": "picture frame",
+      "xyz_m": [
+        -2.989,
+        -3.428,
+        1.534
+      ]
+    },
+    {
+      "id": "N000006",
+      "label": "trash can",
+      "xyz_m": [
+        -3.257,
+        -4.542,
+        0.672
+      ]
+    },
+    {
+      "id": "N000007",
+      "label": "light switch",
+      "xyz_m": [
+        -0.813,
+        -5.243,
+        1.377
+      ]
+    },
+    {
+      "id": "N000008",
+      "label": "chair",
+      "xyz_m": [
+        -2.014,
+        -3.683,
+        0.792
+      ]
+    },
+    {
+      "id": "N000009",
+      "label": "lid",
+      "xyz_m": [
+        -3.409,
+        -4.564,
+        0.768
+      ]
+    },
+    {
+      "id": "N000010",
+      "label": "switch",
+      "xyz_m": [
+        -0.813,
+        -5.242,
+        1.375
+      ]
+    },
+    {
+      "id": "N000013",
+      "label": "handle",
+      "xyz_m": [
+        -0.962,
+        -6.024,
+        0.894
+      ]
+    },
+    {
+      "id": "N000014",
+      "label": "television",
+      "xyz_m": [
+        -2.707,
+        -0.689,
+        1.308
+      ]
+    },
+    {
+      "id": "N000015",
+      "label": "pillow",
+      "xyz_m": [
+        0.896,
+        -2.899,
+        0.811
+      ]
+    },
+    {
+      "id": "N000016",
+      "label": "drawer handle",
+      "xyz_m": [
+        -2.301,
+        -0.626,
+        0.489
+      ]
+    },
+    {
+      "id": "N000017",
+      "label": "bed",
+      "xyz_m": [
+        0.194,
+        -1.985,
+        0.721
+      ]
+    },
+    {
+      "id": "N000019",
+      "label": "pillow",
+      "xyz_m": [
+        0.214,
+        -2.89,
+        0.819
+      ]
+    },
+    {
+      "id": "N000020",
+      "label": "lamp",
+      "xyz_m": [
+        -0.844,
+        0.302,
+        2.188
+      ]
+    },
+    {
+      "id": "N000021",
+      "label": "drawer handle",
+      "xyz_m": [
+        -2.301,
+        -0.629,
+        0.126
+      ]
+    },
+    {
+      "id": "N000022",
+      "label": "chair",
+      "xyz_m": [
+        -1.964,
+        -3.417,
+        0.562
+      ]
+    },
+    {
+      "id": "N000024",
+      "label": "laptop",
+      "xyz_m": [
+        -2.569,
+        -2.538,
+        0.904
+      ]
+    },
+    {
+      "id": "N000025",
+      "label": "remote control",
+      "xyz_m": [
+        -2.47,
+        -1.014,
+        0.853
+      ]
+    },
+    {
+      "id": "N000026",
+      "label": "handle",
+      "xyz_m": [
+        -2.302,
+        -0.626,
+        0.126
+      ]
+    },
+    {
+      "id": "N000028",
+      "label": "desk",
+      "xyz_m": [
+        -2.478,
+        1.393,
+        0.772
+      ]
+    },
+    {
+      "id": "N000029",
+      "label": "blind",
+      "xyz_m": [
+        0.292,
+        1.947,
+        2.048
+      ]
+    },
+    {
+      "id": "N000030",
+      "label": "table",
+      "xyz_m": [
+        -2.508,
+        1.377,
+        0.774
+      ]
+    },
+    {
+      "id": "N000031",
+      "label": "window",
+      "xyz_m": [
+        0.33,
+        1.956,
+        1.949
+      ]
+    },
+    {
+      "id": "N000032",
+      "label": "carpet",
+      "xyz_m": [
+        -0.882,
+        0.697,
+        0.004
+      ]
+    },
+    {
+      "id": "N000033",
+      "label": "alarm clock",
+      "xyz_m": [
+        -2.324,
+        1.442,
+        0.877
+      ]
+    },
+    {
+      "id": "N000035",
+      "label": "chair",
+      "xyz_m": [
+        -1.988,
+        -2.493,
+        0.527
+      ]
+    },
+    {
+      "id": "N000036",
+      "label": "picture frame",
+      "xyz_m": [
+        -2.988,
+        -2.563,
+        1.532
+      ]
+    },
+    {
+      "id": "N000037",
+      "label": "cabinet",
+      "xyz_m": [
+        -2.312,
+        -0.813,
+        0.516
+      ]
+    },
+    {
+      "id": "N000038",
+      "label": "remote control",
+      "xyz_m": [
+        -2.438,
+        -0.242,
+        0.862
+      ]
+    },
+    {
+      "id": "N000039",
+      "label": "table",
+      "xyz_m": [
+        -2.31,
+        -0.55,
+        0.642
+      ]
+    },
+    {
+      "id": "N000040",
+      "label": "radiator",
+      "xyz_m": [
+        0.21,
+        1.787,
+        0.545
+      ]
+    },
+    {
+      "id": "N000041",
+      "label": "pillow",
+      "xyz_m": [
+        -2.605,
+        0.522,
+        0.765
+      ]
+    },
+    {
+      "id": "N000042",
+      "label": "television",
+      "xyz_m": [
+        -2.696,
+        -0.127,
+        1.305
+      ]
+    },
+    {
+      "id": "N000045",
+      "label": "vanity",
+      "xyz_m": [
+        0.835,
+        -4.36,
+        0.902
+      ]
+    },
+    {
+      "id": "N000046",
+      "label": "carpet",
+      "xyz_m": [
+        -1.471,
+        -4.831,
+        0.004
+      ]
+    },
+    {
+      "id": "N000047",
+      "label": "lamp",
+      "xyz_m": [
+        -0.847,
+        -2.282,
+        2.186
+      ]
+    },
+    {
+      "id": "N000048",
+      "label": "pen",
+      "xyz_m": [
+        -2.287,
+        -2.753,
+        0.81
+      ]
+    },
+    {
+      "id": "N000049",
+      "label": "pen",
+      "xyz_m": [
+        -2.358,
+        -2.804,
+        0.814
+      ]
+    },
+    {
+      "id": "N000053",
+      "label": "lamp",
+      "xyz_m": [
+        -2.558,
+        1.411,
+        1.192
+      ]
+    },
+    {
+      "id": "N000054",
+      "label": "chair",
+      "xyz_m": [
+        -2.075,
+        0.921,
+        0.557
+      ]
+    },
+    {
+      "id": "N000055",
+      "label": "chair",
+      "xyz_m": [
+        -2.505,
+        -1.804,
+        0.458
+      ]
+    },
+    {
+      "id": "N000056",
+      "label": "chair",
+      "xyz_m": [
+        -2.292,
+        0.384,
+        0.492
+      ]
+    },
+    {
+      "id": "N000060",
+      "label": "drawer",
+      "xyz_m": [
+        -2.31,
+        -0.643,
+        0.625
+      ]
+    },
+    {
+      "id": "N000061",
+      "label": "drawer",
+      "xyz_m": [
+        -2.31,
+        -0.709,
+        0.268
+      ]
+    },
+    {
+      "id": "N000062",
+      "label": "air conditioner",
+      "xyz_m": [
+        -0.046,
+        1.863,
+        0.743
+      ]
+    },
+    {
+      "id": "N000063",
+      "label": "lamp",
+      "xyz_m": [
+        -0.783,
+        0.254,
+        2.173
+      ]
+    },
+    {
+      "id": "N000064",
+      "label": "cup",
+      "xyz_m": [
+        0.893,
+        -3.747,
+        0.967
+      ]
+    },
+    {
+      "id": "N000067",
+      "label": "bathroom mirror",
+      "xyz_m": [
+        1.173,
+        -4.353,
+        1.517
+      ]
+    },
+    {
+      "id": "N000068",
+      "label": "bathroom sink",
+      "xyz_m": [
+        1.152,
+        -3.837,
+        0.902
+      ]
+    },
+    {
+      "id": "N000069",
+      "label": "lamp",
+      "xyz_m": [
+        1.173,
+        -4.419,
+        1.987
+      ]
+    },
+    {
+      "id": "N000074",
+      "label": "handle",
+      "xyz_m": [
+        0.868,
+        -3.729,
+        0.976
+      ]
+    },
+    {
+      "id": "N000080",
+      "label": "desk",
+      "xyz_m": [
+        -2.32,
+        -2.255,
+        0.806
+      ]
+    },
+    {
+      "id": "N000083",
+      "label": "telephone",
+      "xyz_m": [
+        -2.322,
+        1.447,
+        0.871
+      ]
+    },
+    {
+      "id": "N000086",
+      "label": "bed",
+      "xyz_m": [
+        0.483,
+        -2.117,
+        0.722
+      ]
+    },
+    {
+      "id": "N000088",
+      "label": "bedcover",
+      "xyz_m": [
+        0.489,
+        -1.389,
+        0.719
+      ]
+    },
+    {
+      "id": "N000090",
+      "label": "handle",
+      "xyz_m": [
+        -2.302,
+        -0.623,
+        0.488
+      ]
+    },
+    {
+      "id": "N000091",
+      "label": "lamp",
+      "xyz_m": [
+        -0.812,
+        -2.291,
+        2.152
+      ]
+    },
+    {
+      "id": "N000096",
+      "label": "bedding",
+      "xyz_m": [
+        0.523,
+        -2.102,
+        0.722
+      ]
+    },
+    {
+      "id": "N000097",
+      "label": "pillow",
+      "xyz_m": [
+        0.944,
+        -2.821,
+        0.812
+      ]
+    },
+    {
+      "id": "N000099",
+      "label": "couch",
+      "xyz_m": [
+        1.29,
+        0.841,
+        0.634
+      ]
+    },
+    {
+      "id": "N000102",
+      "label": "handle",
+      "xyz_m": [
+        -3.455,
+        -4.586,
+        0.842
+      ]
+    },
+    {
+      "id": "N000114",
+      "label": "chair",
+      "xyz_m": [
+        -2.566,
+        -1.768,
+        0.764
+      ]
+    },
+    {
+      "id": "N000118",
+      "label": "handle",
+      "xyz_m": [
+        -3.418,
+        -4.855,
+        0.719
+      ]
+    },
+    {
+      "id": "N000120",
+      "label": "handle",
+      "xyz_m": [
+        -3.905,
+        -4.198,
+        0.412
+      ]
+    },
+    {
+      "id": "N000123",
+      "label": "table",
+      "xyz_m": [
+        -2.438,
+        1.351,
+        0.777
+      ]
+    },
+    {
+      "id": "N000126",
+      "label": "lamp",
+      "xyz_m": [
+        -0.802,
+        0.23,
+        2.152
+      ]
+    },
+    {
+      "id": "N000128",
+      "label": "laptop",
+      "xyz_m": [
+        -2.567,
+        -2.538,
+        0.963
+      ]
+    }
+  ],
+  "ownership": [
+    [
+      "N000009",
+      "belongs to",
+      "N000006"
+    ],
+    [
+      "N000016",
+      "belongs to",
+      "N000037"
+    ],
+    [
+      "N000021",
+      "belongs to",
+      "N000037"
+    ],
+    [
+      "N000010",
+      "belongs to",
+      "N000007"
+    ],
+    [
+      "N000013",
+      "belongs to",
+      "N000003"
+    ],
+    [
+      "N000025",
+      "belongs to",
+      "N000037"
+    ]
+  ],
+  "functions": [
+    [
+      "N000013",
+      "turn to unlatch and open or close the door",
+      "N000003"
+    ],
+    [
+      "N000021",
+      "pull to open or close the drawer for storage access",
+      "N000037"
+    ],
+    [
+      "N000016",
+      "pull to open or close the drawer for storage access",
+      "N000039"
+    ],
+    [
+      "N000025",
+      "pull to open or close the drawer for storage access",
+      "N000037"
+    ],
+    [
+      "N000016",
+      "pull to open or close the drawer for storage access",
+      "N000037"
+    ],
+    [
+      "N000009",
+      "lift to open or close the bin for waste disposal",
+      "N000006"
+    ],
+    [
+      "N000010",
+      "toggle to turn the room lighting on or off",
+      "N000007"
+    ],
+    [
+      "N000001",
+      "illuminate desk work surface",
+      "N000002"
+    ],
+    [
+      "N000001",
+      "illuminate door and handle area",
+      "N000003"
+    ],
+    [
+      "N000001",
+      "illuminate book pages",
+      "N000004"
+    ],
+    [
+      "N000001",
+      "illuminate picture frame surface",
+      "N000005"
+    ],
+    [
+      "N000001",
+      "illuminate bin opening for disposal",
+      "N000006"
+    ],
+    [
+      "N000001",
+      "illuminate television screen area",
+      "N000014"
+    ],
+    [
+      "N000001",
+      "illuminate pillow surface",
+      "N000015"
+    ],
+    [
+      "N000001",
+      "illuminate bed surface",
+      "N000017"
+    ],
+    [
+      "N000001",
+      "illuminate seating area",
+      "N000022"
+    ],
+    [
+      "N000001",
+      "illuminate laptop workspace",
+      "N000024"
+    ],
+    [
+      "N000001",
+      "illuminate remote control buttons",
+      "N000025"
+    ],
+    [
+      "N000001",
+      "illuminate desk work surface",
+      "N000028"
+    ],
+    [
+      "N000001",
+      "illuminate table work surface",
+      "N000030"
+    ],
+    [
+      "N000001",
+      "illuminate window and blind area",
+      "N000031"
+    ],
+    [
+      "N000001",
+      "illuminate carpeted floor area",
+      "N000032"
+    ],
+    [
+      "N000001",
+      "illuminate clock display",
+      "N000033"
+    ],
+    [
+      "N000001",
+      "illuminate picture frame surface",
+      "N000036"
+    ],
+    [
+      "N000001",
+      "illuminate cabinet front and contents",
+      "N000037"
+    ],
+    [
+      "N000001",
+      "illuminate remote control buttons",
+      "N000038"
+    ],
+    [
+      "N000001",
+      "illuminate table work surface",
+      "N000039"
+    ],
+    [
+      "N000001",
+      "illuminate radiator surface",
+      "N000040"
+    ],
+    [
+      "N000001",
+      "illuminate pillow surface",
+      "N000041"
+    ],
+    [
+      "N000001",
+      "illuminate television screen area",
+      "N000042"
+    ],
+    [
+      "N000001",
+      "illuminate vanity counter",
+      "N000045"
+    ],
+    [
+      "N000001",
+      "illuminate carpeted floor area",
+      "N000046"
+    ],
+    [
+      "N000001",
+      "illuminate pen and writing area",
+      "N000048"
+    ],
+    [
+      "N000001",
+      "illuminate pen and writing area",
+      "N000049"
+    ],
+    [
+      "N000001",
+      "illuminate seating area",
+      "N000056"
+    ],
+    [
+      "N000001",
+      "illuminate drawer contents when open",
+      "N000060"
+    ],
+    [
+      "N000001",
+      "illuminate drawer contents when open",
+      "N000061"
+    ],
+    [
+      "N000001",
+      "illuminate AC unit surface",
+      "N000062"
+    ],
+    [
+      "N000001",
+      "illuminate mirror for grooming",
+      "N000067"
+    ],
+    [
+      "N000001",
+      "illuminate sink basin and faucet",
+      "N000068"
+    ],
+    [
+      "N000001",
+      "illuminate telephone keypad",
+      "N000083"
+    ],
+    [
+      "N000001",
+      "illuminate bed surface",
+      "N000086"
+    ],
+    [
+      "N000001",
+      "illuminate bedcover surface",
+      "N000088"
+    ],
+    [
+      "N000001",
+      "illuminate couch seating surface",
+      "N000099"
+    ],
+    [
+      "N000001",
+      "illuminate laptop workspace",
+      "N000128"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000001"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000020"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000047"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000053"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000063"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000069"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000091"
+    ],
+    [
+      "N000007",
+      "toggle to energize or de-energize lighting",
+      "N000126"
+    ],
+    [
+      "N000020",
+      "illuminate desk work surface",
+      "N000002"
+    ],
+    [
+      "N000020",
+      "illuminate door and handle area",
+      "N000003"
+    ],
+    [
+      "N000020",
+      "illuminate book pages",
+      "N000004"
+    ],
+    [
+      "N000020",
+      "illuminate picture frame surface",
+      "N000005"
+    ],
+    [
+      "N000020",
+      "illuminate bin opening for disposal",
+      "N000006"
+    ],
+    [
+      "N000020",
+      "illuminate television screen area",
+      "N000014"
+    ],
+    [
+      "N000020",
+      "illuminate pillow surface",
+      "N000015"
+    ],
+    [
+      "N000020",
+      "illuminate bed surface",
+      "N000017"
+    ],
+    [
+      "N000020",
+      "illuminate seating area",
+      "N000022"
+    ],
+    [
+      "N000020",
+      "illuminate laptop workspace",
+      "N000024"
+    ],
+    [
+      "N000020",
+      "illuminate remote control buttons",
+      "N000025"
+    ],
+    [
+      "N000020",
+      "illuminate desk work surface",
+      "N000028"
+    ],
+    [
+      "N000020",
+      "illuminate table work surface",
+      "N000030"
+    ],
+    [
+      "N000020",
+      "illuminate window and blind area",
+      "N000031"
+    ],
+    [
+      "N000020",
+      "illuminate carpeted floor area",
+      "N000032"
+    ],
+    [
+      "N000020",
+      "illuminate clock display",
+      "N000033"
+    ],
+    [
+      "N000020",
+      "illuminate picture frame surface",
+      "N000036"
+    ],
+    [
+      "N000020",
+      "illuminate cabinet front and contents",
+      "N000037"
+    ],
+    [
+      "N000020",
+      "illuminate remote control buttons",
+      "N000038"
+    ],
+    [
+      "N000020",
+      "illuminate table work surface",
+      "N000039"
+    ],
+    [
+      "N000020",
+      "illuminate radiator surface",
+      "N000040"
+    ],
+    [
+      "N000020",
+      "illuminate pillow surface",
+      "N000041"
+    ],
+    [
+      "N000020",
+      "illuminate television screen area",
+      "N000042"
+    ],
+    [
+      "N000020",
+      "illuminate vanity counter",
+      "N000045"
+    ],
+    [
+      "N000020",
+      "illuminate carpeted floor area",
+      "N000046"
+    ],
+    [
+      "N000020",
+      "illuminate pen and writing area",
+      "N000048"
+    ],
+    [
+      "N000020",
+      "illuminate pen and writing area",
+      "N000049"
+    ],
+    [
+      "N000020",
+      "illuminate seating area",
+      "N000056"
+    ],
+    [
+      "N000020",
+      "illuminate drawer contents when open",
+      "N000060"
+    ],
+    [
+      "N000020",
+      "illuminate drawer contents when open",
+      "N000061"
+    ],
+    [
+      "N000020",
+      "illuminate AC unit surface",
+      "N000062"
+    ],
+    [
+      "N000020",
+      "illuminate mirror for grooming",
+      "N000067"
+    ],
+    [
+      "N000020",
+      "illuminate sink basin and faucet",
+      "N000068"
+    ],
+    [
+      "N000020",
+      "illuminate telephone keypad",
+      "N000083"
+    ],
+    [
+      "N000020",
+      "illuminate bed surface",
+      "N000086"
+    ],
+    [
+      "N000020",
+      "illuminate bedcover surface",
+      "N000088"
+    ],
+    [
+      "N000020",
+      "illuminate couch seating surface",
+      "N000099"
+    ],
+    [
+      "N000020",
+      "illuminate laptop workspace",
+      "N000128"
+    ],
+    [
+      "N000025",
+      "send command to change TV power or channel",
+      "N000014"
+    ],
+    [
+      "N000025",
+      "send command to change TV power or channel",
+      "N000042"
+    ],
+    [
+      "N000025",
+      "send command to change cooling or mode",
+      "N000062"
+    ],
+    [
+      "N000029",
+      "shade or filter light reaching window",
+      "N000031"
+    ],
+    [
+      "N000031",
+      "admit light and air to blind",
+      "N000029"
+    ],
+    [
+      "N000038",
+      "send command to change TV power or channel",
+      "N000014"
+    ],
+    [
+      "N000038",
+      "send command to change TV power or channel",
+      "N000042"
+    ],
+    [
+      "N000038",
+      "send command to change cooling or mode",
+      "N000062"
+    ],
+    [
+      "N000040",
+      "warm ambient air altering AC load",
+      "N000062"
+    ],
+    [
+      "N000047",
+      "illuminate desk work surface",
+      "N000002"
+    ],
+    [
+      "N000047",
+      "illuminate door and handle area",
+      "N000003"
+    ],
+    [
+      "N000047",
+      "illuminate book pages",
+      "N000004"
+    ],
+    [
+      "N000047",
+      "illuminate picture frame surface",
+      "N000005"
+    ],
+    [
+      "N000047",
+      "illuminate bin opening for disposal",
+      "N000006"
+    ],
+    [
+      "N000047",
+      "illuminate television screen area",
+      "N000014"
+    ],
+    [
+      "N000047",
+      "illuminate pillow surface",
+      "N000015"
+    ],
+    [
+      "N000047",
+      "illuminate bed surface",
+      "N000017"
+    ],
+    [
+      "N000047",
+      "illuminate seating area",
+      "N000022"
+    ],
+    [
+      "N000047",
+      "illuminate laptop workspace",
+      "N000024"
+    ],
+    [
+      "N000047",
+      "illuminate remote control buttons",
+      "N000025"
+    ],
+    [
+      "N000047",
+      "illuminate desk work surface",
+      "N000028"
+    ],
+    [
+      "N000047",
+      "illuminate table work surface",
+      "N000030"
+    ],
+    [
+      "N000047",
+      "illuminate window and blind area",
+      "N000031"
+    ],
+    [
+      "N000047",
+      "illuminate carpeted floor area",
+      "N000032"
+    ],
+    [
+      "N000047",
+      "illuminate clock display",
+      "N000033"
+    ],
+    [
+      "N000047",
+      "illuminate picture frame surface",
+      "N000036"
+    ],
+    [
+      "N000047",
+      "illuminate cabinet front and contents",
+      "N000037"
+    ],
+    [
+      "N000047",
+      "illuminate remote control buttons",
+      "N000038"
+    ],
+    [
+      "N000047",
+      "illuminate table work surface",
+      "N000039"
+    ],
+    [
+      "N000047",
+      "illuminate radiator surface",
+      "N000040"
+    ],
+    [
+      "N000047",
+      "illuminate pillow surface",
+      "N000041"
+    ],
+    [
+      "N000047",
+      "illuminate television screen area",
+      "N000042"
+    ],
+    [
+      "N000047",
+      "illuminate vanity counter",
+      "N000045"
+    ],
+    [
+      "N000047",
+      "illuminate carpeted floor area",
+      "N000046"
+    ],
+    [
+      "N000047",
+      "illuminate pen and writing area",
+      "N000048"
+    ],
+    [
+      "N000047",
+      "illuminate pen and writing area",
+      "N000049"
+    ],
+    [
+      "N000047",
+      "illuminate seating area",
+      "N000056"
+    ],
+    [
+      "N000047",
+      "illuminate drawer contents when open",
+      "N000060"
+    ],
+    [
+      "N000047",
+      "illuminate drawer contents when open",
+      "N000061"
+    ],
+    [
+      "N000047",
+      "illuminate AC unit surface",
+      "N000062"
+    ],
+    [
+      "N000047",
+      "illuminate mirror for grooming",
+      "N000067"
+    ],
+    [
+      "N000047",
+      "illuminate sink basin and faucet",
+      "N000068"
+    ],
+    [
+      "N000047",
+      "illuminate telephone keypad",
+      "N000083"
+    ],
+    [
+      "N000047",
+      "illuminate bed surface",
+      "N000086"
+    ],
+    [
+      "N000047",
+      "illuminate bedcover surface",
+      "N000088"
+    ],
+    [
+      "N000047",
+      "illuminate couch seating surface",
+      "N000099"
+    ],
+    [
+      "N000047",
+      "illuminate laptop workspace",
+      "N000128"
+    ],
+    [
+      "N000048",
+      "deposit ink marks on desk surface",
+      "N000002"
+    ],
+    [
+      "N000048",
+      "deposit ink marks on pages",
+      "N000004"
+    ],
+    [
+      "N000048",
+      "deposit ink marks on desk surface",
+      "N000028"
+    ],
+    [
+      "N000049",
+      "deposit ink marks on desk surface",
+      "N000002"
+    ],
+    [
+      "N000049",
+      "deposit ink marks on pages",
+      "N000004"
+    ],
+    [
+      "N000049",
+      "deposit ink marks on desk surface",
+      "N000028"
+    ],
+    [
+      "N000053",
+      "illuminate desk work surface",
+      "N000002"
+    ],
+    [
+      "N000053",
+      "illuminate door and handle area",
+      "N000003"
+    ],
+    [
+      "N000053",
+      "illuminate book pages",
+      "N000004"
+    ],
+    [
+      "N000053",
+      "illuminate picture frame surface",
+      "N000005"
+    ],
+    [
+      "N000053",
+      "illuminate bin opening for disposal",
+      "N000006"
+    ],
+    [
+      "N000053",
+      "illuminate television screen area",
+      "N000014"
+    ],
+    [
+      "N000053",
+      "illuminate pillow surface",
+      "N000015"
+    ],
+    [
+      "N000053",
+      "illuminate bed surface",
+      "N000017"
+    ],
+    [
+      "N000053",
+      "illuminate seating area",
+      "N000022"
+    ],
+    [
+      "N000053",
+      "illuminate laptop workspace",
+      "N000024"
+    ],
+    [
+      "N000053",
+      "illuminate remote control buttons",
+      "N000025"
+    ],
+    [
+      "N000053",
+      "illuminate desk work surface",
+      "N000028"
+    ],
+    [
+      "N000053",
+      "illuminate table work surface",
+      "N000030"
+    ],
+    [
+      "N000053",
+      "illuminate window and blind area",
+      "N000031"
+    ],
+    [
+      "N000053",
+      "illuminate carpeted floor area",
+      "N000032"
+    ],
+    [
+      "N000053",
+      "illuminate clock display",
+      "N000033"
+    ],
+    [
+      "N000053",
+      "illuminate picture frame surface",
+      "N000036"
+    ],
+    [
+      "N000053",
+      "illuminate cabinet front and contents",
+      "N000037"
+    ],
+    [
+      "N000053",
+      "illuminate remote control buttons",
+      "N000038"
+    ],
+    [
+      "N000053",
+      "illuminate table work surface",
+      "N000039"
+    ],
+    [
+      "N000053",
+      "illuminate radiator surface",
+      "N000040"
+    ],
+    [
+      "N000053",
+      "illuminate pillow surface",
+      "N000041"
+    ],
+    [
+      "N000053",
+      "illuminate television screen area",
+      "N000042"
+    ],
+    [
+      "N000053",
+      "illuminate vanity counter",
+      "N000045"
+    ],
+    [
+      "N000053",
+      "illuminate carpeted floor area",
+      "N000046"
+    ],
+    [
+      "N000053",
+      "illuminate pen and writing area",
+      "N000048"
+    ],
+    [
+      "N000053",
+      "illuminate pen and writing area",
+      "N000049"
+    ],
+    [
+      "N000053",
+      "illuminate seating area",
+      "N000056"
+    ],
+    [
+      "N000053",
+      "illuminate drawer contents when open",
+      "N000060"
+    ],
+    [
+      "N000053",
+      "illuminate drawer contents when open",
+      "N000061"
+    ],
+    [
+      "N000053",
+      "illuminate AC unit surface",
+      "N000062"
+    ],
+    [
+      "N000053",
+      "illuminate mirror for grooming",
+      "N000067"
+    ],
+    [
+      "N000053",
+      "illuminate sink basin and faucet",
+      "N000068"
+    ],
+    [
+      "N000053",
+      "illuminate telephone keypad",
+      "N000083"
+    ],
+    [
+      "N000053",
+      "illuminate bed surface",
+      "N000086"
+    ],
+    [
+      "N000053",
+      "illuminate bedcover surface",
+      "N000088"
+    ],
+    [
+      "N000053",
+      "illuminate couch seating surface",
+      "N000099"
+    ],
+    [
+      "N000053",
+      "illuminate laptop workspace",
+      "N000128"
+    ],
+    [
+      "N000062",
+      "conditioned airflow may move or stress blind",
+      "N000029"
+    ],
+    [
+      "N000062",
+      "condition shared air affecting radiator heat exchange",
+      "N000040"
+    ],
+    [
+      "N000063",
+      "illuminate desk work surface",
+      "N000002"
+    ],
+    [
+      "N000063",
+      "illuminate door and handle area",
+      "N000003"
+    ],
+    [
+      "N000063",
+      "illuminate book pages",
+      "N000004"
+    ],
+    [
+      "N000063",
+      "illuminate picture frame surface",
+      "N000005"
+    ],
+    [
+      "N000063",
+      "illuminate bin opening for disposal",
+      "N000006"
+    ],
+    [
+      "N000063",
+      "illuminate television screen area",
+      "N000014"
+    ],
+    [
+      "N000063",
+      "illuminate pillow surface",
+      "N000015"
+    ],
+    [
+      "N000063",
+      "illuminate bed surface",
+      "N000017"
+    ],
+    [
+      "N000063",
+      "illuminate seating area",
+      "N000022"
+    ],
+    [
+      "N000063",
+      "illuminate laptop workspace",
+      "N000024"
+    ],
+    [
+      "N000063",
+      "illuminate remote control buttons",
+      "N000025"
+    ],
+    [
+      "N000063",
+      "illuminate desk work surface",
+      "N000028"
+    ],
+    [
+      "N000063",
+      "illuminate table work surface",
+      "N000030"
+    ],
+    [
+      "N000063",
+      "illuminate window and blind area",
+      "N000031"
+    ],
+    [
+      "N000063",
+      "illuminate carpeted floor area",
+      "N000032"
+    ],
+    [
+      "N000063",
+      "illuminate clock display",
+      "N000033"
+    ],
+    [
+      "N000063",
+      "illuminate picture frame surface",
+      "N000036"
+    ],
+    [
+      "N000063",
+      "illuminate cabinet front and contents",
+      "N000037"
+    ],
+    [
+      "N000063",
+      "illuminate remote control buttons",
+      "N000038"
+    ],
+    [
+      "N000063",
+      "illuminate table work surface",
+      "N000039"
+    ],
+    [
+      "N000063",
+      "illuminate radiator surface",
+      "N000040"
+    ],
+    [
+      "N000063",
+      "illuminate pillow surface",
+      "N000041"
+    ],
+    [
+      "N000063",
+      "illuminate television screen area",
+      "N000042"
+    ],
+    [
+      "N000063",
+      "illuminate vanity counter",
+      "N000045"
+    ],
+    [
+      "N000063",
+      "illuminate carpeted floor area",
+      "N000046"
+    ],
+    [
+      "N000063",
+      "illuminate pen and writing area",
+      "N000048"
+    ],
+    [
+      "N000063",
+      "illuminate pen and writing area",
+      "N000049"
+    ],
+    [
+      "N000063",
+      "illuminate seating area",
+      "N000056"
+    ],
+    [
+      "N000063",
+      "illuminate drawer contents when open",
+      "N000060"
+    ],
+    [
+      "N000063",
+      "illuminate drawer contents when open",
+      "N000061"
+    ],
+    [
+      "N000063",
+      "illuminate AC unit surface",
+      "N000062"
+    ],
+    [
+      "N000063",
+      "illuminate mirror for grooming",
+      "N000067"
+    ],
+    [
+      "N000063",
+      "illuminate sink basin and faucet",
+      "N000068"
+    ],
+    [
+      "N000063",
+      "illuminate telephone keypad",
+      "N000083"
+    ],
+    [
+      "N000063",
+      "illuminate bed surface",
+      "N000086"
+    ],
+    [
+      "N000063",
+      "illuminate bedcover surface",
+      "N000088"
+    ],
+    [
+      "N000063",
+      "illuminate couch seating surface",
+      "N000099"
+    ],
+    [
+      "N000063",
+      "illuminate laptop workspace",
+      "N000128"
+    ],
+    [
+      "N000064",
+      "pour or drop waste into bin",
+      "N000006"
+    ],
+    [
+      "N000064",
+      "pour liquid into sink basin",
+      "N000068"
+    ],
+    [
+      "N000068",
+      "water spill wetting vanity surface",
+      "N000045"
+    ],
+    [
+      "N000068",
+      "dispense water to fill cup",
+      "N000064"
+    ],
+    [
+      "N000068",
+      "supply water splashes wetting mirror surface",
+      "N000067"
+    ],
+    [
+      "N000069",
+      "illuminate desk work surface",
+      "N000002"
+    ],
+    [
+      "N000069",
+      "illuminate door and handle area",
+      "N000003"
+    ],
+    [
+      "N000069",
+      "illuminate book pages",
+      "N000004"
+    ],
+    [
+      "N000069",
+      "illuminate picture frame surface",
+      "N000005"
+    ],
+    [
+      "N000069",
+      "illuminate bin opening for disposal",
+      "N000006"
+    ],
+    [
+      "N000069",
+      "illuminate television screen area",
+      "N000014"
+    ],
+    [
+      "N000069",
+      "illuminate pillow surface",
+      "N000015"
+    ],
+    [
+      "N000069",
+      "illuminate bed surface",
+      "N000017"
+    ],
+    [
+      "N000069",
+      "illuminate seating area",
+      "N000022"
+    ],
+    [
+      "N000069",
+      "illuminate laptop workspace",
+      "N000024"
+    ],
+    [
+      "N000069",
+      "illuminate remote control buttons",
+      "N000025"
+    ],
+    [
+      "N000069",
+      "illuminate desk work surface",
+      "N000028"
+    ],
+    [
+      "N000069",
+      "illuminate table work surface",
+      "N000030"
+    ],
+    [
+      "N000069",
+      "illuminate window and blind area",
+      "N000031"
+    ],
+    [
+      "N000069",
+      "illuminate carpeted floor area",
+      "N000032"
+    ],
+    [
+      "N000069",
+      "illuminate clock display",
+      "N000033"
+    ],
+    [
+      "N000069",
+      "illuminate picture frame surface",
+      "N000036"
+    ],
+    [
+      "N000069",
+      "illuminate cabinet front and contents",
+      "N000037"
+    ],
+    [
+      "N000069",
+      "illuminate remote control buttons",
+      "N000038"
+    ],
+    [
+      "N000069",
+      "illuminate radiator surface",
+      "N000040"
+    ],
+    [
+      "N000069",
+      "illuminate pillow surface",
+      "N000041"
+    ],
+    [
+      "N000069",
+      "illuminate vanity counter",
+      "N000045"
+    ],
+    [
+      "N000069",
+      "illuminate carpeted floor area",
+      "N000046"
+    ],
+    [
+      "N000069",
+      "illuminate pen and writing area",
+      "N000048"
+    ],
+    [
+      "N000069",
+      "illuminate pen and writing area",
+      "N000049"
+    ],
+    [
+      "N000069",
+      "illuminate seating area",
+      "N000056"
+    ],
+    [
+      "N000069",
+      "illuminate drawer contents when open",
+      "N000060"
+    ],
+    [
+      "N000069",
+      "illuminate drawer contents when open",
+      "N000061"
+    ],
+    [
+      "N000069",
+      "illuminate AC unit surface",
+      "N000062"
+    ],
+    [
+      "N000069",
+      "illuminate mirror for grooming",
+      "N000067"
+    ],
+    [
+      "N000069",
+      "illuminate sink basin and faucet",
+      "N000068"
+    ],
+    [
+      "N000069",
+      "illuminate telephone keypad",
+      "N000083"
+    ],
+    [
+      "N000069",
+      "illuminate bed surface",
+      "N000086"
+    ],
+    [
+      "N000069",
+      "illuminate bedcover surface",
+      "N000088"
+    ],
+    [
+      "N000069",
+      "illuminate couch seating surface",
+      "N000099"
+    ],
+    [
+      "N000069",
+      "illuminate laptop workspace",
+      "N000128"
+    ]
+  ]
+}

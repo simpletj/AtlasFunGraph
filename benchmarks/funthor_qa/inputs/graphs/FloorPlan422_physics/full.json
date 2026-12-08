@@ -1,0 +1,2509 @@
+{
+  "nodes": [
+    {
+      "id": "N000001",
+      "label": "toilet",
+      "xyz_m": [
+        0.552,
+        -2.51,
+        0.531
+      ]
+    },
+    {
+      "id": "N000002",
+      "label": "lid",
+      "xyz_m": [
+        0.463,
+        -2.246,
+        0.535
+      ]
+    },
+    {
+      "id": "N000003",
+      "label": "door",
+      "xyz_m": [
+        0.012,
+        -1.293,
+        1.333
+      ]
+    },
+    {
+      "id": "N000004",
+      "label": "toilet brush",
+      "xyz_m": [
+        0.746,
+        -2.723,
+        0.092
+      ]
+    },
+    {
+      "id": "N000005",
+      "label": "door",
+      "xyz_m": [
+        2.127,
+        -1.963,
+        1.554
+      ]
+    },
+    {
+      "id": "N000006",
+      "label": "handle",
+      "xyz_m": [
+        0.045,
+        -1.654,
+        1.053
+      ]
+    },
+    {
+      "id": "N000007",
+      "label": "door handle",
+      "xyz_m": [
+        0.029,
+        -1.65,
+        1.05
+      ]
+    },
+    {
+      "id": "N000008",
+      "label": "flush lever",
+      "xyz_m": [
+        0.651,
+        -2.585,
+        0.846
+      ]
+    },
+    {
+      "id": "N000009",
+      "label": "restroom",
+      "xyz_m": [
+        0.628,
+        -2.821,
+        1.753
+      ]
+    },
+    {
+      "id": "N000010",
+      "label": "handle",
+      "xyz_m": [
+        0.015,
+        -2.241,
+        1.017
+      ]
+    },
+    {
+      "id": "N000011",
+      "label": "light switch",
+      "xyz_m": [
+        0.012,
+        -1.992,
+        1.433
+      ]
+    },
+    {
+      "id": "N000012",
+      "label": "lid",
+      "xyz_m": [
+        0.444,
+        -2.673,
+        0.947
+      ]
+    },
+    {
+      "id": "N000013",
+      "label": "switch",
+      "xyz_m": [
+        0.013,
+        -1.99,
+        1.434
+      ]
+    },
+    {
+      "id": "N000014",
+      "label": "toilet paper roll",
+      "xyz_m": [
+        0.693,
+        -2.537,
+        0.087
+      ]
+    },
+    {
+      "id": "N000015",
+      "label": "handle",
+      "xyz_m": [
+        0.653,
+        -2.588,
+        0.843
+      ]
+    },
+    {
+      "id": "N000016",
+      "label": "handle",
+      "xyz_m": [
+        1.899,
+        -1.986,
+        1.922
+      ]
+    },
+    {
+      "id": "N000017",
+      "label": "toilet bowl",
+      "xyz_m": [
+        0.408,
+        -2.303,
+        0.536
+      ]
+    },
+    {
+      "id": "N000018",
+      "label": "seat",
+      "xyz_m": [
+        0.457,
+        -2.247,
+        0.535
+      ]
+    },
+    {
+      "id": "N000019",
+      "label": "towel bar",
+      "xyz_m": [
+        0.029,
+        -2.24,
+        1.019
+      ]
+    },
+    {
+      "id": "N000020",
+      "label": "door handle",
+      "xyz_m": [
+        0.653,
+        -2.587,
+        0.843
+      ]
+    },
+    {
+      "id": "N000021",
+      "label": "toilet bowl",
+      "xyz_m": [
+        0.518,
+        -2.212,
+        0.528
+      ]
+    },
+    {
+      "id": "N000022",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.811,
+        -0.549,
+        0.741
+      ]
+    },
+    {
+      "id": "N000023",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.813,
+        -0.551,
+        0.962
+      ]
+    },
+    {
+      "id": "N000024",
+      "label": "trash can",
+      "xyz_m": [
+        0.293,
+        -0.398,
+        0.437
+      ]
+    },
+    {
+      "id": "N000025",
+      "label": "towel ring",
+      "xyz_m": [
+        1.297,
+        -0.009,
+        1.838
+      ]
+    },
+    {
+      "id": "N000027",
+      "label": "towel",
+      "xyz_m": [
+        1.302,
+        -0.055,
+        1.574
+      ]
+    },
+    {
+      "id": "N000028",
+      "label": "drawer",
+      "xyz_m": [
+        0.831,
+        -0.535,
+        0.964
+      ]
+    },
+    {
+      "id": "N000029",
+      "label": "soap dispenser",
+      "xyz_m": [
+        0.958,
+        -0.428,
+        1.203
+      ]
+    },
+    {
+      "id": "N000030",
+      "label": "mirror",
+      "xyz_m": [
+        1.778,
+        -0.213,
+        1.709
+      ]
+    },
+    {
+      "id": "N000031",
+      "label": "drawer",
+      "xyz_m": [
+        0.822,
+        -0.535,
+        0.574
+      ]
+    },
+    {
+      "id": "N000032",
+      "label": "toilet paper roll",
+      "xyz_m": [
+        0.942,
+        -0.237,
+        1.203
+      ]
+    },
+    {
+      "id": "N000033",
+      "label": "door",
+      "xyz_m": [
+        0.818,
+        -0.535,
+        1.968
+      ]
+    },
+    {
+      "id": "N000035",
+      "label": "handle",
+      "xyz_m": [
+        0.972,
+        -0.55,
+        1.998
+      ]
+    },
+    {
+      "id": "N000036",
+      "label": "faucet",
+      "xyz_m": [
+        1.922,
+        -0.209,
+        1.084
+      ]
+    },
+    {
+      "id": "N000038",
+      "label": "shower curtain",
+      "xyz_m": [
+        3.259,
+        -0.444,
+        1.488
+      ]
+    },
+    {
+      "id": "N000039",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.87,
+        -2.195,
+        0.729
+      ]
+    },
+    {
+      "id": "N000040",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.87,
+        -2.191,
+        0.95
+      ]
+    },
+    {
+      "id": "N000041",
+      "label": "bath mat",
+      "xyz_m": [
+        2.701,
+        -1.173,
+        0.012
+      ]
+    },
+    {
+      "id": "N000042",
+      "label": "window",
+      "xyz_m": [
+        4.061,
+        -1.047,
+        1.531
+      ]
+    },
+    {
+      "id": "N000043",
+      "label": "sink",
+      "xyz_m": [
+        1.873,
+        -0.292,
+        0.874
+      ]
+    },
+    {
+      "id": "N000044",
+      "label": "shower",
+      "xyz_m": [
+        1.933,
+        -0.211,
+        1.618
+      ]
+    },
+    {
+      "id": "N000045",
+      "label": "window",
+      "xyz_m": [
+        2.242,
+        -0.211,
+        1.648
+      ]
+    },
+    {
+      "id": "N000046",
+      "label": "towel",
+      "xyz_m": [
+        2.748,
+        -0.129,
+        1.299
+      ]
+    },
+    {
+      "id": "N000048",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.873,
+        -2.035,
+        1.902
+      ]
+    },
+    {
+      "id": "N000049",
+      "label": "handle",
+      "xyz_m": [
+        1.873,
+        -2.198,
+        0.726
+      ]
+    },
+    {
+      "id": "N000050",
+      "label": "handle",
+      "xyz_m": [
+        1.873,
+        -2.196,
+        0.947
+      ]
+    },
+    {
+      "id": "N000051",
+      "label": "faucet handle",
+      "xyz_m": [
+        1.921,
+        -0.231,
+        1.155
+      ]
+    },
+    {
+      "id": "N000052",
+      "label": "door",
+      "xyz_m": [
+        1.883,
+        -2.162,
+        1.923
+      ]
+    },
+    {
+      "id": "N000053",
+      "label": "handle",
+      "xyz_m": [
+        1.881,
+        -2.038,
+        1.914
+      ]
+    },
+    {
+      "id": "N000054",
+      "label": "shower head",
+      "xyz_m": [
+        3.513,
+        -1.689,
+        1.673
+      ]
+    },
+    {
+      "id": "N000055",
+      "label": "cabinet",
+      "xyz_m": [
+        1.883,
+        -2.162,
+        1.928
+      ]
+    },
+    {
+      "id": "N000056",
+      "label": "drawer handle",
+      "xyz_m": [
+        2.146,
+        -0.535,
+        0.695
+      ]
+    },
+    {
+      "id": "N000057",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.709,
+        -0.535,
+        0.695
+      ]
+    },
+    {
+      "id": "N000058",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        0.969,
+        -0.534,
+        1.994
+      ]
+    },
+    {
+      "id": "N000059",
+      "label": "mirror",
+      "xyz_m": [
+        1.948,
+        -0.212,
+        1.709
+      ]
+    },
+    {
+      "id": "N000060",
+      "label": "drawer",
+      "xyz_m": [
+        2.138,
+        -0.534,
+        0.697
+      ]
+    },
+    {
+      "id": "N000061",
+      "label": "drawer",
+      "xyz_m": [
+        1.701,
+        -0.535,
+        0.583
+      ]
+    },
+    {
+      "id": "N000063",
+      "label": "vanity",
+      "xyz_m": [
+        1.833,
+        -0.534,
+        0.593
+      ]
+    },
+    {
+      "id": "N000064",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        1.738,
+        -0.532,
+        0.518
+      ]
+    },
+    {
+      "id": "N000065",
+      "label": "cabinet",
+      "xyz_m": [
+        1.844,
+        -0.534,
+        0.568
+      ]
+    },
+    {
+      "id": "N000066",
+      "label": "handle",
+      "xyz_m": [
+        1.729,
+        -0.535,
+        0.695
+      ]
+    },
+    {
+      "id": "N000067",
+      "label": "handle",
+      "xyz_m": [
+        2.134,
+        -0.535,
+        0.695
+      ]
+    },
+    {
+      "id": "N000068",
+      "label": "door",
+      "xyz_m": [
+        0.012,
+        -0.931,
+        1.449
+      ]
+    },
+    {
+      "id": "N000069",
+      "label": "handle",
+      "xyz_m": [
+        0.805,
+        -0.537,
+        0.962
+      ]
+    },
+    {
+      "id": "N000070",
+      "label": "handle",
+      "xyz_m": [
+        0.81,
+        -0.537,
+        0.739
+      ]
+    },
+    {
+      "id": "N000071",
+      "label": "cabinet",
+      "xyz_m": [
+        1.696,
+        -0.528,
+        0.748
+      ]
+    },
+    {
+      "id": "N000073",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.735,
+        -0.549,
+        0.699
+      ]
+    },
+    {
+      "id": "N000074",
+      "label": "drawer handle",
+      "xyz_m": [
+        2.126,
+        -0.547,
+        0.7
+      ]
+    },
+    {
+      "id": "N000075",
+      "label": "toilet",
+      "xyz_m": [
+        0.483,
+        -2.588,
+        0.623
+      ]
+    },
+    {
+      "id": "N000076",
+      "label": "cabinet",
+      "xyz_m": [
+        1.883,
+        -2.288,
+        1.844
+      ]
+    },
+    {
+      "id": "N000077",
+      "label": "trash can",
+      "xyz_m": [
+        0.508,
+        -2.658,
+        0.946
+      ]
+    },
+    {
+      "id": "N000079",
+      "label": "shower head",
+      "xyz_m": [
+        3.506,
+        -1.662,
+        1.633
+      ]
+    },
+    {
+      "id": "N000080",
+      "label": "faucet",
+      "xyz_m": [
+        3.494,
+        -1.77,
+        0.892
+      ]
+    },
+    {
+      "id": "N000081",
+      "label": "bathtub",
+      "xyz_m": [
+        3.004,
+        -0.853,
+        0.439
+      ]
+    },
+    {
+      "id": "N000082",
+      "label": "bathroom mirror",
+      "xyz_m": [
+        1.94,
+        -0.211,
+        1.708
+      ]
+    },
+    {
+      "id": "N000083",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        1.039,
+        -0.31,
+        1.963
+      ]
+    },
+    {
+      "id": "N000084",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        0.818,
+        -0.359,
+        1.126
+      ]
+    },
+    {
+      "id": "N000085",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        1.556,
+        -0.146,
+        0.806
+      ]
+    },
+    {
+      "id": "N000087",
+      "label": "bathroom mirror",
+      "xyz_m": [
+        1.653,
+        -0.213,
+        1.713
+      ]
+    },
+    {
+      "id": "N000088",
+      "label": "mirror",
+      "xyz_m": [
+        2.007,
+        -0.213,
+        1.708
+      ]
+    },
+    {
+      "id": "N000092",
+      "label": "cabinet",
+      "xyz_m": [
+        0.811,
+        -0.534,
+        1.959
+      ]
+    },
+    {
+      "id": "N000093",
+      "label": "cabinet",
+      "xyz_m": [
+        0.817,
+        -0.535,
+        0.893
+      ]
+    },
+    {
+      "id": "N000094",
+      "label": "lid",
+      "xyz_m": [
+        0.95,
+        -0.426,
+        1.313
+      ]
+    },
+    {
+      "id": "N000095",
+      "label": "drawer handle",
+      "xyz_m": [
+        0.97,
+        -0.55,
+        1.966
+      ]
+    },
+    {
+      "id": "N000096",
+      "label": "door",
+      "xyz_m": [
+        0.793,
+        -0.534,
+        1.979
+      ]
+    },
+    {
+      "id": "N000097",
+      "label": "drawer",
+      "xyz_m": [
+        0.644,
+        -0.535,
+        0.798
+      ]
+    },
+    {
+      "id": "N000098",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        0.823,
+        -0.535,
+        0.683
+      ]
+    },
+    {
+      "id": "N000099",
+      "label": "vanity",
+      "xyz_m": [
+        0.817,
+        -0.535,
+        0.689
+      ]
+    },
+    {
+      "id": "N000100",
+      "label": "handle",
+      "xyz_m": [
+        1.915,
+        -0.266,
+        1.158
+      ]
+    },
+    {
+      "id": "N000101",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        1.978,
+        -0.534,
+        0.698
+      ]
+    },
+    {
+      "id": "N000102",
+      "label": "handle",
+      "xyz_m": [
+        1.911,
+        -0.306,
+        1.076
+      ]
+    },
+    {
+      "id": "N000103",
+      "label": "bathroom sink",
+      "xyz_m": [
+        1.852,
+        -0.221,
+        0.883
+      ]
+    },
+    {
+      "id": "N000104",
+      "label": "door",
+      "xyz_m": [
+        0.823,
+        -0.535,
+        0.483
+      ]
+    },
+    {
+      "id": "N000105",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        0.977,
+        -0.457,
+        0.912
+      ]
+    },
+    {
+      "id": "N000108",
+      "label": "handle",
+      "xyz_m": [
+        1.555,
+        -0.214,
+        1.374
+      ]
+    },
+    {
+      "id": "N000109",
+      "label": "mirror",
+      "xyz_m": [
+        2.207,
+        -0.212,
+        1.709
+      ]
+    },
+    {
+      "id": "N000112",
+      "label": "lid",
+      "xyz_m": [
+        1.904,
+        -0.213,
+        1.266
+      ]
+    },
+    {
+      "id": "N000116",
+      "label": "toilet bowl",
+      "xyz_m": [
+        1.922,
+        -0.213,
+        1.259
+      ]
+    },
+    {
+      "id": "N000117",
+      "label": "bath mat",
+      "xyz_m": [
+        0.509,
+        -2.711,
+        0.953
+      ]
+    },
+    {
+      "id": "N000118",
+      "label": "drawer",
+      "xyz_m": [
+        1.883,
+        -2.175,
+        0.952
+      ]
+    },
+    {
+      "id": "N000119",
+      "label": "drawer",
+      "xyz_m": [
+        1.884,
+        -2.197,
+        0.508
+      ]
+    },
+    {
+      "id": "N000120",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        2.067,
+        -1.963,
+        1.548
+      ]
+    },
+    {
+      "id": "N000122",
+      "label": "vanity",
+      "xyz_m": [
+        1.908,
+        -2.006,
+        1.53
+      ]
+    },
+    {
+      "id": "N000123",
+      "label": "shelf",
+      "xyz_m": [
+        1.967,
+        -2.245,
+        1.293
+      ]
+    },
+    {
+      "id": "N000124",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        1.992,
+        -1.963,
+        1.548
+      ]
+    },
+    {
+      "id": "N000125",
+      "label": "cabinet",
+      "xyz_m": [
+        2.099,
+        -2.21,
+        1.139
+      ]
+    },
+    {
+      "id": "N000126",
+      "label": "shelf",
+      "xyz_m": [
+        1.931,
+        -2.287,
+        1.084
+      ]
+    },
+    {
+      "id": "N000132",
+      "label": "door",
+      "xyz_m": [
+        1.884,
+        -2.195,
+        0.494
+      ]
+    },
+    {
+      "id": "N000137",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.87,
+        -2.194,
+        0.95
+      ]
+    },
+    {
+      "id": "N000138",
+      "label": "toilet",
+      "xyz_m": [
+        0.447,
+        -2.591,
+        0.833
+      ]
+    },
+    {
+      "id": "N000141",
+      "label": "vanity",
+      "xyz_m": [
+        0.873,
+        -0.382,
+        1.125
+      ]
+    },
+    {
+      "id": "N000146",
+      "label": "cabinet",
+      "xyz_m": [
+        1.038,
+        -0.344,
+        1.038
+      ]
+    },
+    {
+      "id": "N000147",
+      "label": "cabinet",
+      "xyz_m": [
+        1.697,
+        -0.213,
+        1.548
+      ]
+    },
+    {
+      "id": "N000154",
+      "label": "door",
+      "xyz_m": [
+        2.113,
+        -0.532,
+        0.442
+      ]
+    },
+    {
+      "id": "N000155",
+      "label": "door",
+      "xyz_m": [
+        1.718,
+        -0.533,
+        0.478
+      ]
+    },
+    {
+      "id": "N000157",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        1.864,
+        -0.212,
+        1.713
+      ]
+    },
+    {
+      "id": "N000159",
+      "label": "bathroom cabinet",
+      "xyz_m": [
+        2.082,
+        -0.211,
+        1.718
+      ]
+    },
+    {
+      "id": "N000160",
+      "label": "cabinet",
+      "xyz_m": [
+        1.881,
+        -2.053,
+        1.038
+      ]
+    },
+    {
+      "id": "N000161",
+      "label": "door handle",
+      "xyz_m": [
+        1.872,
+        -2.035,
+        1.886
+      ]
+    },
+    {
+      "id": "N000162",
+      "label": "cabinet",
+      "xyz_m": [
+        2.083,
+        -0.534,
+        0.562
+      ]
+    },
+    {
+      "id": "N000163",
+      "label": "cabinet",
+      "xyz_m": [
+        1.619,
+        -0.211,
+        1.693
+      ]
+    },
+    {
+      "id": "N000165",
+      "label": "drawer",
+      "xyz_m": [
+        1.883,
+        -2.231,
+        0.768
+      ]
+    },
+    {
+      "id": "N000171",
+      "label": "faucet",
+      "xyz_m": [
+        1.788,
+        -0.001,
+        1.025
+      ]
+    },
+    {
+      "id": "N000173",
+      "label": "towel bar",
+      "xyz_m": [
+        2.502,
+        -0.112,
+        1.558
+      ]
+    },
+    {
+      "id": "N000183",
+      "label": "counter top",
+      "xyz_m": [
+        0.814,
+        -0.353,
+        1.126
+      ]
+    },
+    {
+      "id": "N000184",
+      "label": "trash can",
+      "xyz_m": [
+        0.127,
+        -0.132,
+        0.549
+      ]
+    },
+    {
+      "id": "N000187",
+      "label": "bathroom mirror",
+      "xyz_m": [
+        1.918,
+        -0.213,
+        1.704
+      ]
+    },
+    {
+      "id": "N000188",
+      "label": "door",
+      "xyz_m": [
+        0.491,
+        -2.591,
+        0.804
+      ]
+    },
+    {
+      "id": "N000201",
+      "label": "door",
+      "xyz_m": [
+        0.012,
+        -0.938,
+        1.433
+      ]
+    }
+  ],
+  "ownership": [
+    [
+      "N000023",
+      "belongs to",
+      "N000028"
+    ],
+    [
+      "N000040",
+      "belongs to",
+      "N000118"
+    ],
+    [
+      "N000050",
+      "belongs to",
+      "N000118"
+    ],
+    [
+      "N000039",
+      "belongs to",
+      "N000119"
+    ],
+    [
+      "N000137",
+      "belongs to",
+      "N000118"
+    ],
+    [
+      "N000022",
+      "belongs to",
+      "N000031"
+    ],
+    [
+      "N000008",
+      "belongs to",
+      "N000075"
+    ],
+    [
+      "N000070",
+      "belongs to",
+      "N000031"
+    ],
+    [
+      "N000006",
+      "belongs to",
+      "N000003"
+    ],
+    [
+      "N000056",
+      "belongs to",
+      "N000060"
+    ],
+    [
+      "N000069",
+      "belongs to",
+      "N000028"
+    ],
+    [
+      "N000057",
+      "belongs to",
+      "N000061"
+    ],
+    [
+      "N000007",
+      "belongs to",
+      "N000003"
+    ],
+    [
+      "N000049",
+      "belongs to",
+      "N000119"
+    ],
+    [
+      "N000074",
+      "belongs to",
+      "N000060"
+    ],
+    [
+      "N000073",
+      "belongs to",
+      "N000061"
+    ],
+    [
+      "N000012",
+      "belongs to",
+      "N000077"
+    ],
+    [
+      "N000013",
+      "belongs to",
+      "N000011"
+    ],
+    [
+      "N000095",
+      "belongs to",
+      "N000092"
+    ],
+    [
+      "N000018",
+      "belongs to",
+      "N000075"
+    ],
+    [
+      "N000051",
+      "belongs to",
+      "N000036"
+    ],
+    [
+      "N000053",
+      "belongs to",
+      "N000052"
+    ],
+    [
+      "N000067",
+      "belongs to",
+      "N000060"
+    ],
+    [
+      "N000048",
+      "belongs to",
+      "N000055"
+    ],
+    [
+      "N000066",
+      "belongs to",
+      "N000061"
+    ],
+    [
+      "N000161",
+      "belongs to",
+      "N000055"
+    ],
+    [
+      "N000035",
+      "belongs to",
+      "N000033"
+    ],
+    [
+      "N000102",
+      "belongs to",
+      "N000036"
+    ],
+    [
+      "N000100",
+      "belongs to",
+      "N000036"
+    ],
+    [
+      "N000015",
+      "belongs to",
+      "N000188"
+    ],
+    [
+      "N000020",
+      "belongs to",
+      "N000188"
+    ]
+  ],
+  "functions": [
+    [
+      "N000057",
+      "turn to unlatch and open or close the door",
+      "N000155"
+    ],
+    [
+      "N000039",
+      "turn to unlatch and open or close the door",
+      "N000132"
+    ],
+    [
+      "N000015",
+      "turn to unlatch and open or close the door",
+      "N000188"
+    ],
+    [
+      "N000137",
+      "pull to open or close the drawer",
+      "N000124"
+    ],
+    [
+      "N000074",
+      "pull to open or close the cabinet door",
+      "N000064"
+    ],
+    [
+      "N000056",
+      "pull to open or close the drawer",
+      "N000060"
+    ],
+    [
+      "N000051",
+      "turn to control the water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000039",
+      "pull to open or close the drawer",
+      "N000119"
+    ],
+    [
+      "N000137",
+      "pull to open or close the drawer",
+      "N000122"
+    ],
+    [
+      "N000048",
+      "pull to open or close the drawer",
+      "N000124"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000065"
+    ],
+    [
+      "N000039",
+      "pull to open or close the drawer",
+      "N000122"
+    ],
+    [
+      "N000056",
+      "turn to unlatch and open or close the door",
+      "N000154"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000060"
+    ],
+    [
+      "N000056",
+      "pull to open or close the drawer",
+      "N000064"
+    ],
+    [
+      "N000161",
+      "pull to open or close the cabinet door",
+      "N000055"
+    ],
+    [
+      "N000048",
+      "pull to open or close the drawer",
+      "N000055"
+    ],
+    [
+      "N000161",
+      "turn to unlatch and open or close the door",
+      "N000052"
+    ],
+    [
+      "N000057",
+      "pull to open or close the drawer",
+      "N000064"
+    ],
+    [
+      "N000035",
+      "turn to unlatch and open or close the door",
+      "N000096"
+    ],
+    [
+      "N000022",
+      "pull to open or close the drawer",
+      "N000099"
+    ],
+    [
+      "N000023",
+      "pull to open or close the drawer",
+      "N000105"
+    ],
+    [
+      "N000069",
+      "pull to open or close the drawer",
+      "N000105"
+    ],
+    [
+      "N000022",
+      "pull to open or close the drawer",
+      "N000031"
+    ],
+    [
+      "N000051",
+      "turn to control the water flow and temperature",
+      "N000043"
+    ],
+    [
+      "N000040",
+      "pull to open or close the drawer",
+      "N000124"
+    ],
+    [
+      "N000023",
+      "pull to open or close the drawer",
+      "N000093"
+    ],
+    [
+      "N000049",
+      "pull to open or close the drawer",
+      "N000119"
+    ],
+    [
+      "N000012",
+      "lift to open or close the bin",
+      "N000077"
+    ],
+    [
+      "N000074",
+      "turn to unlatch and open or close the door",
+      "N000154"
+    ],
+    [
+      "N000102",
+      "turn to control the water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000022",
+      "pull to open or close the drawer",
+      "N000093"
+    ],
+    [
+      "N000022",
+      "turn to unlatch and open or close the door",
+      "N000104"
+    ],
+    [
+      "N000073",
+      "pull to open or close the cabinet door",
+      "N000071"
+    ],
+    [
+      "N000056",
+      "pull to open or close the drawer",
+      "N000063"
+    ],
+    [
+      "N000049",
+      "turn to unlatch and open or close the door",
+      "N000132"
+    ],
+    [
+      "N000095",
+      "pull to open or close the drawer",
+      "N000058"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000063"
+    ],
+    [
+      "N000040",
+      "pull to open or close the drawer",
+      "N000118"
+    ],
+    [
+      "N000095",
+      "turn to unlatch and open or close the door",
+      "N000096"
+    ],
+    [
+      "N000070",
+      "turn to unlatch and open or close the door",
+      "N000104"
+    ],
+    [
+      "N000066",
+      "turn to unlatch and open or close the door",
+      "N000155"
+    ],
+    [
+      "N000067",
+      "turn to unlatch and open or close the door",
+      "N000154"
+    ],
+    [
+      "N000137",
+      "pull to open or close the drawer",
+      "N000118"
+    ],
+    [
+      "N000007",
+      "turn to unlatch and open or close the door",
+      "N000003"
+    ],
+    [
+      "N000070",
+      "pull to open or close the drawer",
+      "N000031"
+    ],
+    [
+      "N000022",
+      "pull to open or close the drawer",
+      "N000105"
+    ],
+    [
+      "N000023",
+      "pull to open or close the drawer",
+      "N000099"
+    ],
+    [
+      "N000020",
+      "turn to unlatch and open or close the door",
+      "N000188"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000063"
+    ],
+    [
+      "N000008",
+      "press to flush water through the bowl",
+      "N000075"
+    ],
+    [
+      "N000018",
+      "lift or lower to open or close the seating surface",
+      "N000075"
+    ],
+    [
+      "N000040",
+      "pull to open or close the drawer",
+      "N000122"
+    ],
+    [
+      "N000057",
+      "pull to open or close the drawer",
+      "N000061"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000101"
+    ],
+    [
+      "N000057",
+      "pull to open or close the drawer",
+      "N000065"
+    ],
+    [
+      "N000039",
+      "pull to open or close the drawer",
+      "N000120"
+    ],
+    [
+      "N000006",
+      "turn to unlatch and open or close the door",
+      "N000003"
+    ],
+    [
+      "N000035",
+      "turn to unlatch and open or close the door",
+      "N000033"
+    ],
+    [
+      "N000067",
+      "pull to open or close the drawer",
+      "N000060"
+    ],
+    [
+      "N000066",
+      "pull to open or close the drawer",
+      "N000061"
+    ],
+    [
+      "N000074",
+      "pull to open or close the cabinet door",
+      "N000071"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000065"
+    ],
+    [
+      "N000073",
+      "pull to open or close the drawer",
+      "N000061"
+    ],
+    [
+      "N000137",
+      "pull to open or close the cabinet door",
+      "N000120"
+    ],
+    [
+      "N000073",
+      "pull to open or close the cabinet door",
+      "N000064"
+    ],
+    [
+      "N000100",
+      "turn to control the water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000048",
+      "turn to unlatch and open or close the door",
+      "N000052"
+    ],
+    [
+      "N000056",
+      "pull to open or close the drawer",
+      "N000065"
+    ],
+    [
+      "N000074",
+      "pull to open or close the drawer",
+      "N000101"
+    ],
+    [
+      "N000050",
+      "pull to open or close the drawer",
+      "N000118"
+    ],
+    [
+      "N000095",
+      "turn to unlatch and open or close the door",
+      "N000033"
+    ],
+    [
+      "N000069",
+      "pull to open or close the drawer",
+      "N000028"
+    ],
+    [
+      "N000095",
+      "pull to open or close the drawer",
+      "N000092"
+    ],
+    [
+      "N000048",
+      "pull to open or close the drawer",
+      "N000122"
+    ],
+    [
+      "N000057",
+      "pull to open or close the drawer",
+      "N000063"
+    ],
+    [
+      "N000013",
+      "toggle to turn the light on or off",
+      "N000011"
+    ],
+    [
+      "N000051",
+      "turn to control the water flow and temperature",
+      "N000103"
+    ],
+    [
+      "N000053",
+      "turn to unlatch and open or close the door",
+      "N000052"
+    ],
+    [
+      "N000137",
+      "turn to unlatch and open or close the door",
+      "N000132"
+    ],
+    [
+      "N000023",
+      "pull to open or close the drawer",
+      "N000028"
+    ],
+    [
+      "N000001",
+      "flush water through the bowl",
+      "N000021"
+    ],
+    [
+      "N000001",
+      "flush water through the bowl",
+      "N000116"
+    ],
+    [
+      "N000004",
+      "scrub to clean the bowl surface",
+      "N000017"
+    ],
+    [
+      "N000004",
+      "scrub to clean the bowl surface",
+      "N000021"
+    ],
+    [
+      "N000006",
+      "turn to control water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000006",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000006",
+      "pull to open or close the drawer",
+      "N000098"
+    ],
+    [
+      "N000007",
+      "turn to unlatch and open or close the door",
+      "N000201"
+    ],
+    [
+      "N000008",
+      "press to flush water through the bowl",
+      "N000021"
+    ],
+    [
+      "N000008",
+      "press to flush water through the bowl",
+      "N000116"
+    ],
+    [
+      "N000010",
+      "turn to control water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000010",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000010",
+      "pull to open or close the drawer",
+      "N000098"
+    ],
+    [
+      "N000011",
+      "toggle to illuminate the restroom",
+      "N000009"
+    ],
+    [
+      "N000014",
+      "supply paper for toilet use",
+      "N000001"
+    ],
+    [
+      "N000014",
+      "supply paper for toilet use",
+      "N000075"
+    ],
+    [
+      "N000015",
+      "turn to control water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000015",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000015",
+      "pull to open or close the drawer",
+      "N000124"
+    ],
+    [
+      "N000020",
+      "turn to unlatch and open or close the door",
+      "N000132"
+    ],
+    [
+      "N000022",
+      "pull to open or close the drawer",
+      "N000097"
+    ],
+    [
+      "N000023",
+      "pull to open or close the drawer",
+      "N000097"
+    ],
+    [
+      "N000027",
+      "wipe and dry the mirror surface",
+      "N000030"
+    ],
+    [
+      "N000027",
+      "wipe and dry the mirror surface",
+      "N000059"
+    ],
+    [
+      "N000027",
+      "wipe and dry the tub surface",
+      "N000081"
+    ],
+    [
+      "N000027",
+      "wipe and dry the mirror surface",
+      "N000087"
+    ],
+    [
+      "N000027",
+      "wipe and dry the sink surface",
+      "N000103"
+    ],
+    [
+      "N000027",
+      "wipe and dry the mirror surface",
+      "N000187"
+    ],
+    [
+      "N000029",
+      "dispense soap into the basin area",
+      "N000043"
+    ],
+    [
+      "N000029",
+      "dispense soap into the basin area",
+      "N000103"
+    ],
+    [
+      "N000030",
+      "reflect light within the restroom",
+      "N000009"
+    ],
+    [
+      "N000032",
+      "supply paper for toilet use",
+      "N000001"
+    ],
+    [
+      "N000032",
+      "supply paper for toilet use",
+      "N000075"
+    ],
+    [
+      "N000036",
+      "dispense water into the basin",
+      "N000043"
+    ],
+    [
+      "N000036",
+      "fill the tub with water",
+      "N000081"
+    ],
+    [
+      "N000036",
+      "dispense water into the basin",
+      "N000103"
+    ],
+    [
+      "N000038",
+      "contain water spray within the shower",
+      "N000044"
+    ],
+    [
+      "N000038",
+      "contain water splash around the tub",
+      "N000081"
+    ],
+    [
+      "N000040",
+      "pull to open or close the drawer",
+      "N000165"
+    ],
+    [
+      "N000041",
+      "absorb water spilled near the shower",
+      "N000044"
+    ],
+    [
+      "N000041",
+      "absorb water spilled near the tub",
+      "N000081"
+    ],
+    [
+      "N000041",
+      "absorb water spilled near the sink",
+      "N000103"
+    ],
+    [
+      "N000042",
+      "admit daylight into the restroom",
+      "N000009"
+    ],
+    [
+      "N000042",
+      "admit daylight into the shower area",
+      "N000044"
+    ],
+    [
+      "N000045",
+      "admit daylight into the restroom",
+      "N000009"
+    ],
+    [
+      "N000045",
+      "admit daylight into the shower area",
+      "N000044"
+    ],
+    [
+      "N000046",
+      "wipe and dry the tub surface",
+      "N000081"
+    ],
+    [
+      "N000046",
+      "wipe and dry the mirror surface",
+      "N000082"
+    ],
+    [
+      "N000046",
+      "wipe and dry the mirror surface",
+      "N000088"
+    ],
+    [
+      "N000046",
+      "wipe and dry the sink surface",
+      "N000103"
+    ],
+    [
+      "N000046",
+      "wipe and dry the mirror surface",
+      "N000109"
+    ],
+    [
+      "N000046",
+      "wipe and dry the mirror surface",
+      "N000187"
+    ],
+    [
+      "N000048",
+      "pull to open or close the drawer",
+      "N000118"
+    ],
+    [
+      "N000050",
+      "turn to control water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000050",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000050",
+      "pull to open or close the drawer",
+      "N000124"
+    ],
+    [
+      "N000051",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000051",
+      "turn to control water flow and temperature",
+      "N000171"
+    ],
+    [
+      "N000053",
+      "turn to control water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000053",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000053",
+      "pull to open or close the drawer",
+      "N000124"
+    ],
+    [
+      "N000054",
+      "spray water within the shower area",
+      "N000044"
+    ],
+    [
+      "N000054",
+      "spray water into the tub",
+      "N000081"
+    ],
+    [
+      "N000055",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000055",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000055",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000055",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000056",
+      "pull to open or close the drawer",
+      "N000061"
+    ],
+    [
+      "N000058",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000058",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000058",
+      "store the dispenser within the cabinet",
+      "N000029"
+    ],
+    [
+      "N000058",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000058",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000059",
+      "reflect light within the restroom",
+      "N000009"
+    ],
+    [
+      "N000063",
+      "store the towel inside the vanity",
+      "N000027"
+    ],
+    [
+      "N000063",
+      "store the dispenser within the vanity",
+      "N000029"
+    ],
+    [
+      "N000063",
+      "store the towel inside the vanity",
+      "N000046"
+    ],
+    [
+      "N000064",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000064",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000064",
+      "store the dispenser within the cabinet",
+      "N000029"
+    ],
+    [
+      "N000064",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000064",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000065",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000065",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000065",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000065",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000069",
+      "turn to control water flow and temperature",
+      "N000036"
+    ],
+    [
+      "N000069",
+      "turn to control water flow and temperature",
+      "N000080"
+    ],
+    [
+      "N000069",
+      "pull to open or close the drawer",
+      "N000084"
+    ],
+    [
+      "N000075",
+      "flush water through the bowl",
+      "N000021"
+    ],
+    [
+      "N000075",
+      "flush water through the bowl",
+      "N000116"
+    ],
+    [
+      "N000079",
+      "spray water within the shower area",
+      "N000044"
+    ],
+    [
+      "N000079",
+      "spray water into the tub",
+      "N000081"
+    ],
+    [
+      "N000080",
+      "dispense water into the basin",
+      "N000043"
+    ],
+    [
+      "N000080",
+      "fill the tub with water",
+      "N000081"
+    ],
+    [
+      "N000080",
+      "dispense water into the basin",
+      "N000103"
+    ],
+    [
+      "N000082",
+      "reflect light within the restroom",
+      "N000009"
+    ],
+    [
+      "N000084",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000084",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000084",
+      "store the dispenser within the cabinet",
+      "N000029"
+    ],
+    [
+      "N000084",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000084",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000087",
+      "reflect light within the restroom",
+      "N000009"
+    ],
+    [
+      "N000088",
+      "reflect light within the restroom",
+      "N000009"
+    ],
+    [
+      "N000092",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000092",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000092",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000092",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000093",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000093",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000093",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000093",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000095",
+      "pull to open or close the drawer",
+      "N000028"
+    ],
+    [
+      "N000099",
+      "store the towel inside the vanity",
+      "N000027"
+    ],
+    [
+      "N000099",
+      "store the dispenser within the vanity",
+      "N000029"
+    ],
+    [
+      "N000099",
+      "store the towel inside the vanity",
+      "N000046"
+    ],
+    [
+      "N000101",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000101",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000101",
+      "store the dispenser within the cabinet",
+      "N000029"
+    ],
+    [
+      "N000101",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000101",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000105",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000105",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000105",
+      "store the dispenser within the cabinet",
+      "N000029"
+    ],
+    [
+      "N000105",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000105",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000109",
+      "reflect light within the restroom",
+      "N000009"
+    ],
+    [
+      "N000117",
+      "absorb water spilled near the shower",
+      "N000044"
+    ],
+    [
+      "N000117",
+      "absorb water spilled near the tub",
+      "N000081"
+    ],
+    [
+      "N000117",
+      "absorb water spilled near the sink",
+      "N000103"
+    ],
+    [
+      "N000122",
+      "store the towel inside the vanity",
+      "N000027"
+    ],
+    [
+      "N000122",
+      "store the dispenser within the vanity",
+      "N000029"
+    ],
+    [
+      "N000122",
+      "store the towel inside the vanity",
+      "N000046"
+    ],
+    [
+      "N000124",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000124",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000124",
+      "store the dispenser within the cabinet",
+      "N000029"
+    ],
+    [
+      "N000124",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000124",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000125",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000125",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000125",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000125",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000138",
+      "flush water through the bowl",
+      "N000021"
+    ],
+    [
+      "N000138",
+      "flush water through the bowl",
+      "N000116"
+    ],
+    [
+      "N000141",
+      "store the towel inside the vanity",
+      "N000027"
+    ],
+    [
+      "N000141",
+      "store the dispenser within the vanity",
+      "N000029"
+    ],
+    [
+      "N000141",
+      "store the towel inside the vanity",
+      "N000046"
+    ],
+    [
+      "N000147",
+      "store the paper roll inside the cabinet",
+      "N000014"
+    ],
+    [
+      "N000147",
+      "store the towel inside the cabinet",
+      "N000027"
+    ],
+    [
+      "N000147",
+      "store the paper roll inside the cabinet",
+      "N000032"
+    ],
+    [
+      "N000147",
+      "store the towel inside the cabinet",
+      "N000046"
+    ],
+    [
+      "N000161",
+      "turn to unlatch and open or close the door",
+      "N000005"
+    ],
+    [
+      "N000171",
+      "dispense water into the basin",
+      "N000043"
+    ],
+    [
+      "N000171",
+      "fill the tub with water",
+      "N000081"
+    ],
+    [
+      "N000171",
+      "dispense water into the basin",
+      "N000103"
+    ],
+    [
+      "N000187",
+      "reflect light within the restroom",
+      "N000009"
+    ]
+  ]
+}

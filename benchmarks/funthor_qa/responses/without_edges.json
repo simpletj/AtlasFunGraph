@@ -1,0 +1,1382 @@
+{
+  "L1-01": {
+    "qid": "L1-01",
+    "arm": "without_edges",
+    "request_sha256": "be3d6fb83822cd818f9438f6db1b9dd776fdfbb02cd9d2c4b681e521ddcb90c1",
+    "content": "{\"node_id\":\"N000010\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1583,
+      "completion_tokens": 393,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1583
+    },
+    "attempt": 1,
+    "answer_text": "You can turn on the ceiling light using the switch located at position [-1.406, -1.641, 1.297] m."
+  },
+  "L1-02": {
+    "qid": "L1-02",
+    "arm": "without_edges",
+    "request_sha256": "5fac04a38bde907a59e115e7666fd79f7e70086125d960bec2559c1edb5f1475",
+    "content": "{\"node_id\":\"N000022\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1852,
+      "completion_tokens": 155,
+      "total_tokens": 2007,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1852
+    },
+    "attempt": 1,
+    "answer_text": "You can open the room door using the handle located at position [-0.844, -4.305, 1.058] m."
+  },
+  "L1-03": {
+    "qid": "L1-03",
+    "arm": "without_edges",
+    "request_sha256": "06ba340e9bfb6bbeb078cb246b08afcb333d5bdd1b9811faee83016719a5946f",
+    "content": "{\"node_id\":\"N000033\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2375,
+      "completion_tokens": 1709,
+      "total_tokens": 4084,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1700
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2375
+    },
+    "attempt": 1,
+    "answer_text": "You can water the houseplant using the potted plant located at position [0.175, -3.997, 0.804] m."
+  },
+  "L1-04": {
+    "qid": "L1-04",
+    "arm": "without_edges",
+    "request_sha256": "8c73742d7c8ec1de579d947deda69d68e7b4c4ae3e415ce7bac6432168be6eb2",
+    "content": "{\"node_id\":\"N000025\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2376,
+      "completion_tokens": 412,
+      "total_tokens": 2788,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 403
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2376
+    },
+    "attempt": 1,
+    "answer_text": "You can cover the window for privacy using the curtain located at position [0.047, -0.998, 1.238] m."
+  },
+  "L1-05": {
+    "qid": "L1-05",
+    "arm": "without_edges",
+    "request_sha256": "747a4422f4b9d22346dd34a6ca0bae08cee923dcaa596f3eaea67d1db47134fe",
+    "content": "{\"node_id\":\"N000049\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1582,
+      "completion_tokens": 1939,
+      "total_tokens": 3521,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1930
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1582
+    },
+    "attempt": 1,
+    "answer_text": "You can turn on the television using the remote control located at position [-2.162, 1.848, 0.534] m."
+  },
+  "L1-06": {
+    "qid": "L1-06",
+    "arm": "without_edges",
+    "request_sha256": "8f65dcb3eefb0c0086ad6f2d78e0bc4ec7b60e844e8c939a155ed36d21b38d97",
+    "content": "{\"node_id\":\"N000085\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6727,
+      "completion_tokens": 134,
+      "total_tokens": 6861,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 125
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 6727
+    },
+    "attempt": 1,
+    "answer_text": "You can start brewing coffee in the coffee machine using the coffee maker located at position [1.808, 0.199, 1.100] m."
+  },
+  "L1-07": {
+    "qid": "L1-07",
+    "arm": "without_edges",
+    "request_sha256": "1e418db4d133f42a640bb5694bffe2fa567789d2ee153e3491401985fdfa3e0c",
+    "content": "{\"node_id\":\"N000044\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6729,
+      "completion_tokens": 208,
+      "total_tokens": 6937,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 199
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 201
+    },
+    "attempt": 1,
+    "answer_text": "You can start toasting the bread that is already loaded using the toaster located at position [1.752, -0.191, 1.033] m."
+  },
+  "L1-08": {
+    "qid": "L1-08",
+    "arm": "without_edges",
+    "request_sha256": "fccba52d6af04c363a4cbde14d0d78dc0793c28fb6e5cc38e9252c582dd8fbec",
+    "content": "{\"node_id\":\"N000058\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6727,
+      "completion_tokens": 406,
+      "total_tokens": 7133,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 397
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 199
+    },
+    "attempt": 1,
+    "answer_text": "You can open the refrigerator to get something cold using the handle located at position [1.679, -1.494, 1.555] m."
+  },
+  "L1-09": {
+    "qid": "L1-09",
+    "arm": "without_edges",
+    "request_sha256": "0accda85556d36d0494d3be222477d4307f7638f51aae36586838e643e16d259",
+    "content": "{\"node_id\":\"N000097\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6724,
+      "completion_tokens": 581,
+      "total_tokens": 7305,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 572
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 196
+    },
+    "attempt": 1,
+    "answer_text": "You can open the oven door using the handle located at position [0.077, 2.113, 0.786] m."
+  },
+  "L1-10": {
+    "qid": "L1-10",
+    "arm": "without_edges",
+    "request_sha256": "d5107b544eb366d482182fbd91aa7bfc23e3132c02a826560a5bc7bf55a74e37",
+    "content": "{\"node_id\":\"N000123\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6728,
+      "completion_tokens": 67,
+      "total_tokens": 6795,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 200
+    },
+    "attempt": 1,
+    "answer_text": "You can open the microwave to put a bowl inside using the microwave located at position [0.255, 2.350, 1.876] m."
+  },
+  "L1-11": {
+    "qid": "L1-11",
+    "arm": "without_edges",
+    "request_sha256": "2d98f6ea1c999aa3843007925e41a62d106b016a1969e2dd547d03d784e093d8",
+    "content": "{\"node_id\":\"N000022\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6725,
+      "completion_tokens": 442,
+      "total_tokens": 7167,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 433
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 197
+    },
+    "attempt": 1,
+    "answer_text": "You can fill the kettle with water using the kettle located at position [-1.035, 2.537, 0.973] m."
+  },
+  "L1-12": {
+    "qid": "L1-12",
+    "arm": "without_edges",
+    "request_sha256": "d06ae4bec21c918feca4399ac775a7589a895bb084186d90b9b0c187918dbd95",
+    "content": "{\"node_id\":\"N000025\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6773,
+      "completion_tokens": 159,
+      "total_tokens": 6932,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 150
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 6773
+    },
+    "attempt": 1,
+    "answer_text": "You can set a heating time and start the microwave using the microwave located at position [-1.704, 1.449, 1.247] m."
+  },
+  "L1-13": {
+    "qid": "L1-13",
+    "arm": "without_edges",
+    "request_sha256": "547bd9782ba058b4a9e6b4b808759132c02e127750c51e3b106bf3810fdeb69b",
+    "content": "{\"node_id\":\"N000250\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6770,
+      "completion_tokens": 206,
+      "total_tokens": 6976,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 197
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 242
+    },
+    "attempt": 1,
+    "answer_text": "You can slice the loaf of bread using the knife located at position [0.697, -0.111, 0.905] m."
+  },
+  "L1-14": {
+    "qid": "L1-14",
+    "arm": "without_edges",
+    "request_sha256": "84ef4158a1103320d8b7df10f7d554a23e491b6fa8c9458cb6c26ee6aad83c3b",
+    "content": "{\"node_id\":\"N000250\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6770,
+      "completion_tokens": 473,
+      "total_tokens": 7243,
+      "prompt_tokens_details": {
+        "cached_tokens": 6528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 464
+      },
+      "prompt_cache_hit_tokens": 6528,
+      "prompt_cache_miss_tokens": 242
+    },
+    "attempt": 1,
+    "answer_text": "You can cut the tomato into slices using the knife located at position [0.697, -0.111, 0.905] m."
+  },
+  "L1-15": {
+    "qid": "L1-15",
+    "arm": "without_edges",
+    "request_sha256": "077011ad6b2d4397a993c9be6376c2bd223a6458abdeade4c1509c98fd30edbc",
+    "content": "{\"node_id\":\"N000016\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2175,
+      "completion_tokens": 377,
+      "total_tokens": 2552,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 368
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2175
+    },
+    "attempt": 1,
+    "answer_text": "You can open the dresser to get clothes using the drawer handle located at position [-2.301, -0.626, 0.489] m."
+  },
+  "L1-16": {
+    "qid": "L1-16",
+    "arm": "without_edges",
+    "request_sha256": "b554ccfa83baa5ffa5d85afc212c7c53b784bdb68bea12b9772c601367dd0b30",
+    "content": "{\"node_id\":\"N000055\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4203,
+      "completion_tokens": 63,
+      "total_tokens": 4266,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4203
+    },
+    "attempt": 1,
+    "answer_text": "You can uncover the window to let in daylight using the blind located at position [-0.377, 2.006, 2.005] m."
+  },
+  "L1-17": {
+    "qid": "L1-17",
+    "arm": "without_edges",
+    "request_sha256": "92615390e1715281ac8efcb270d20925479b1bf4231ebec99f5270b89da90db9",
+    "content": "{\"node_id\":\"N000010\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2736,
+      "completion_tokens": 293,
+      "total_tokens": 3029,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 284
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2736
+    },
+    "attempt": 1,
+    "answer_text": "You can start running water into the bathtub using the faucet located at position [0.033, -2.031, 0.918] m."
+  },
+  "L1-18": {
+    "qid": "L1-18",
+    "arm": "without_edges",
+    "request_sha256": "f3ed613c27c8ca2e4984108ec00b42fd71ffcd7bd2f950464dacbae291a835c7",
+    "content": "{\"node_id\":\"N000032\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2734,
+      "completion_tokens": 102,
+      "total_tokens": 2836,
+      "prompt_tokens_details": {
+        "cached_tokens": 2560
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 93
+      },
+      "prompt_cache_hit_tokens": 2560,
+      "prompt_cache_miss_tokens": 174
+    },
+    "attempt": 1,
+    "answer_text": "You can clear the blockage in the toilet using the plunger located at position [-0.348, -2.473, 0.098] m."
+  },
+  "L1-19": {
+    "qid": "L1-19",
+    "arm": "without_edges",
+    "request_sha256": "e120a5225a55eb9f2c5534b68f9a196674ea7c3f2718fac0eb213c6453b3a6ab",
+    "content": "{\"node_id\":\"N000008\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4089,
+      "completion_tokens": 98,
+      "total_tokens": 4187,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 89
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4089
+    },
+    "attempt": 1,
+    "answer_text": "You can flush the toilet using the flush lever located at position [0.651, -2.585, 0.846] m."
+  },
+  "L1-20": {
+    "qid": "L1-20",
+    "arm": "without_edges",
+    "request_sha256": "1af94ae0221cc4dc1d64b575f6b6970df96aa8d3313b94cd70239b27ca73fe88",
+    "content": "{\"node_id\":\"N000002\"}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2038,
+      "completion_tokens": 377,
+      "total_tokens": 2415,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 368
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2038
+    },
+    "attempt": 1,
+    "answer_text": "You can open the bedroom door using the handle located at position [-2.018, -1.693, 0.913] m."
+  },
+  "L2-01": {
+    "qid": "L2-01",
+    "arm": "without_edges",
+    "request_sha256": "7fc83d923a9f1171a12bddfab36032feaed8417d1afd640f5ef95fff26f75d9a",
+    "content": "{\"steps\":[{\"node_id\":\"N000085\",\"action\":\"start_brewing\"},{\"node_id\":\"N000044\",\"action\":\"start_toasting\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6834,
+      "completion_tokens": 144,
+      "total_tokens": 6978,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 109
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 6834
+    },
+    "attempt": 1,
+    "answer_text": "1. Start brewing using the coffee maker located at position [1.808, 0.199, 1.100] m.\n2. Start toasting using the toaster located at position [1.752, -0.191, 1.033] m."
+  },
+  "L2-02": {
+    "qid": "L2-02",
+    "arm": "without_edges",
+    "request_sha256": "14e25ac6e53288fe72dc2ceeb1fa7001adefe50c637c1665e7455bf162964f9e",
+    "content": "{\"steps\":[{\"node_id\":\"N000058\",\"action\":\"open\"},{\"node_id\":\"N000097\",\"action\":\"open\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6824,
+      "completion_tokens": 1025,
+      "total_tokens": 7849,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 995
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 168
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the handle located at position [1.679, -1.494, 1.555] m.\n2. Open it using the handle located at position [0.077, 2.113, 0.786] m."
+  },
+  "L2-03": {
+    "qid": "L2-03",
+    "arm": "without_edges",
+    "request_sha256": "11316a053bd96f8139b41eb568903d8dcfc8bd5f3f71a4f44cd0265c1504c4b3",
+    "content": "{\"steps\":[{\"node_id\":\"N000022\",\"action\":\"fill_with_water\"},{\"node_id\":\"N000085\",\"action\":\"start_brewing\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6826,
+      "completion_tokens": 394,
+      "total_tokens": 7220,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 358
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 170
+    },
+    "attempt": 1,
+    "answer_text": "1. Fill it with water using the kettle located at position [-1.035, 2.537, 0.973] m.\n2. Start brewing using the coffee maker located at position [1.808, 0.199, 1.100] m."
+  },
+  "L2-04": {
+    "qid": "L2-04",
+    "arm": "without_edges",
+    "request_sha256": "083f82bc4f07b360454efc43177b9b68ede735ad39a3fd537b958ed2bdaeb41f",
+    "content": "{\"steps\":[{\"node_id\":\"N000123\",\"action\":\"open\"},{\"node_id\":\"N000044\",\"action\":\"start_toasting\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6835,
+      "completion_tokens": 142,
+      "total_tokens": 6977,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 110
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 179
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the microwave located at position [0.255, 2.350, 1.876] m.\n2. Start toasting using the toaster located at position [1.752, -0.191, 1.033] m."
+  },
+  "L2-05": {
+    "qid": "L2-05",
+    "arm": "without_edges",
+    "request_sha256": "a2353ceadd0edf8ca576b2aa3fc30136159d1bb5acc752fa12305cbca3e28d0b",
+    "content": "{\"steps\":[{\"node_id\":\"N000196\",\"action\":\"slice\"},{\"node_id\":\"N000025\",\"action\":\"set_time_and_start\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6875,
+      "completion_tokens": 865,
+      "total_tokens": 7740,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 832
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 6747
+    },
+    "attempt": 1,
+    "answer_text": "1. Slice it using the tomato located at position [1.113, 1.633, 0.978] m.\n2. Set the heating time and start the appliance using the microwave located at position [-1.704, 1.449, 1.247] m."
+  },
+  "L2-06": {
+    "qid": "L2-06",
+    "arm": "without_edges",
+    "request_sha256": "c2a70759f9381cfcbeb3d7b327d3acb3a4d2e1b2a8e3acc536957202e3f26ae8",
+    "content": "{\"steps\":[{\"node_id\":\"N000152\",\"action\":\"open\"},{\"node_id\":\"N000156\",\"action\":\"start_brewing\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6872,
+      "completion_tokens": 392,
+      "total_tokens": 7264,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 359
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 216
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [-1.540, 0.637, 1.308] m.\n2. Start brewing using the coffee machine located at position [-0.508, 1.973, 1.119] m."
+  },
+  "L2-07": {
+    "qid": "L2-07",
+    "arm": "without_edges",
+    "request_sha256": "695f2c5362d3c5d0db3bc8b1cebe40753d3fb0ffde0f14e282fe6750e83e29e1",
+    "content": "{\"steps\":[{\"node_id\":\"N000123\",\"action\":\"fill_with_water\"},{\"node_id\":\"N000028\",\"action\":\"start_toasting\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6875,
+      "completion_tokens": 895,
+      "total_tokens": 7770,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 860
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 219
+    },
+    "attempt": 1,
+    "answer_text": "1. Fill it with water using the kettle located at position [1.017, 2.042, 0.974] m.\n2. Start toasting using the toaster located at position [-0.802, 1.943, 1.040] m."
+  },
+  "L2-08": {
+    "qid": "L2-08",
+    "arm": "without_edges",
+    "request_sha256": "68e2c1243f393fb18e6046ba59ca51f5ecad3aed748303d82155255fda5a8e0b",
+    "content": "{\"steps\":[{\"node_id\":\"N000041\",\"action\":\"turn_on\"},{\"node_id\":\"N000288\",\"action\":\"turn_on\"},{\"node_id\":\"N000149\",\"action\":\"slice\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6873,
+      "completion_tokens": 2321,
+      "total_tokens": 9194,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2277
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 217
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the ceiling light located at position [0.209, 0.616, 2.431] m.\n2. Switch it on using the ceiling light located at position [-0.662, 1.371, 2.429] m.\n3. Slice it using the bread located at position [1.089, 0.208, 0.995] m."
+  },
+  "L2-09": {
+    "qid": "L2-09",
+    "arm": "without_edges",
+    "request_sha256": "40cbc1ed94ca1f48152bdb1d91bc5a5e17ac2b03df39850f8a7154ccc8f13c80",
+    "content": "{\"steps\":[{\"node_id\":\"N000016\",\"action\":\"turn_on\"},{\"node_id\":\"N000001\",\"action\":\"turn_on\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 394,
+      "total_tokens": 2348,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 362
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1954
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the wall switch located at position [0.126, -4.336, 1.409] m.\n2. Switch it on using the television located at position [2.099, -4.074, 1.348] m."
+  },
+  "L2-10": {
+    "qid": "L2-10",
+    "arm": "without_edges",
+    "request_sha256": "acb6edd09f5614e9ff952d2247a0d3bc501bf5f35165dee24efffefde6353d17",
+    "content": "{\"steps\":[{\"node_id\":\"N000013\",\"action\":\"open\"},{\"node_id\":\"N000001\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 508,
+      "total_tokens": 2462,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 476
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 162
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [-0.507, -4.353, 1.010] m.\n2. Switch it off using the television located at position [2.099, -4.074, 1.348] m."
+  },
+  "L2-11": {
+    "qid": "L2-11",
+    "arm": "without_edges",
+    "request_sha256": "a48a271faa8cca4d510b678b3a65f1806f69dbd066eac081bd61a44d7f42e606",
+    "content": "{\"steps\":[{\"node_id\":\"N000025\",\"action\":\"close_covering\"},{\"node_id\":\"N000033\",\"action\":\"water_plant\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 520,
+      "total_tokens": 2998,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 486
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2478
+    },
+    "attempt": 1,
+    "answer_text": "1. Cover the window using the curtain located at position [0.047, -0.998, 1.238] m.\n2. Water the plant using the potted plant located at position [0.175, -3.997, 0.804] m."
+  },
+  "L2-12": {
+    "qid": "L2-12",
+    "arm": "without_edges",
+    "request_sha256": "0778865549eceb0b9df48a106bdfd4dd09c330c7027fc48eaf5049764dbace4e",
+    "content": "{\"steps\":[{\"node_id\":\"N000094\",\"action\":\"open\"},{\"node_id\":\"N000097\",\"action\":\"turn_on\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2477,
+      "completion_tokens": 262,
+      "total_tokens": 2739,
+      "prompt_tokens_details": {
+        "cached_tokens": 2304
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 231
+      },
+      "prompt_cache_hit_tokens": 2304,
+      "prompt_cache_miss_tokens": 173
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [4.134, -0.017, 1.223] m.\n2. Switch it on using the light switch located at position [3.478, -0.013, 1.472] m."
+  },
+  "L2-13": {
+    "qid": "L2-13",
+    "arm": "without_edges",
+    "request_sha256": "a723d21b09f75abe13d64cded16fcbb3b9ae7ff2daef0256fe8da7883fcbcca8",
+    "content": "{\"steps\":[{\"node_id\":\"N000002\",\"action\":\"open\"},{\"node_id\":\"N000018\",\"action\":\"turn_on\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1685,
+      "completion_tokens": 565,
+      "total_tokens": 2250,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 534
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1685
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [-2.057, -1.680, 1.364] m.\n2. Switch it on using the television located at position [-0.041, 2.420, 1.242] m."
+  },
+  "L2-14": {
+    "qid": "L2-14",
+    "arm": "without_edges",
+    "request_sha256": "94c4a297d513b6a7cfa92c81b6c8c81e0d6e001aabfeef5be1e78ec203f99f27",
+    "content": "{\"steps\":[{\"node_id\":\"N000037\",\"action\":\"open\"},{\"node_id\":\"N000029\",\"action\":\"open_covering\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2273,
+      "completion_tokens": 530,
+      "total_tokens": 2803,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 498
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2273
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the cabinet located at position [-2.312, -0.813, 0.516] m.\n2. Uncover the window using the blind located at position [0.292, 1.947, 2.048] m."
+  },
+  "L2-15": {
+    "qid": "L2-15",
+    "arm": "without_edges",
+    "request_sha256": "35abadbf5e5fb8e01b2d7cfebc5c8e75c5c06abbbf5a8db47121a5f5068fe402",
+    "content": "{\"steps\":[{\"node_id\":\"N000047\",\"action\":\"turn_off\"},{\"node_id\":\"N000091\",\"action\":\"turn_off\"},{\"node_id\":\"N000014\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2273,
+      "completion_tokens": 1687,
+      "total_tokens": 3960,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1639
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 225
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it off using the lamp located at position [-0.847, -2.282, 2.186] m.\n2. Switch it off using the lamp located at position [-0.812, -2.291, 2.152] m.\n3. Switch it off using the television located at position [-2.707, -0.689, 1.308] m."
+  },
+  "L2-16": {
+    "qid": "L2-16",
+    "arm": "without_edges",
+    "request_sha256": "873b1b0cea4919ce870ae8cd85e4cd7c5631d0291c47c3f29b03374ba86d635b",
+    "content": "{\"steps\":[{\"node_id\":\"N000055\",\"action\":\"open_covering\"},{\"node_id\":\"N000004\",\"action\":\"open\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4304,
+      "completion_tokens": 178,
+      "total_tokens": 4482,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4304
+    },
+    "attempt": 1,
+    "answer_text": "1. Uncover the window using the blind located at position [-0.377, 2.006, 2.005] m.\n2. Open it using the door located at position [-0.864, -0.993, 1.428] m."
+  },
+  "L2-17": {
+    "qid": "L2-17",
+    "arm": "without_edges",
+    "request_sha256": "b9a576d7008079e5e40396f0fafd0dc57cebf088e05fa5c88e4a135fb27e4f72",
+    "content": "{\"steps\":[{\"node_id\":\"N000003\",\"action\":\"turn_on\"},{\"node_id\":\"N000011\",\"action\":\"close_covering\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2142,
+      "completion_tokens": 284,
+      "total_tokens": 2426,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 251
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2014
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the light switch located at position [-1.807, -1.688, 1.172] m.\n2. Cover the window using the blind located at position [-2.461, 2.881, 2.400] m."
+  },
+  "L2-18": {
+    "qid": "L2-18",
+    "arm": "without_edges",
+    "request_sha256": "7d665203b8d6852a512df1f62188ecad45839c32827092c184dd7ec259c47c6b",
+    "content": "{\"steps\":[{\"node_id\":\"N000044\",\"action\":\"start_water\"},{\"node_id\":\"N000026\",\"action\":\"close_covering\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2843,
+      "completion_tokens": 708,
+      "total_tokens": 3551,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 674
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2843
+    },
+    "attempt": 1,
+    "answer_text": "1. Start the water flow using the faucet located at position [3.369, -1.538, 1.183] m.\n2. Cover the window using the shower curtain located at position [0.866, -0.018, 1.211] m."
+  },
+  "L2-19": {
+    "qid": "L2-19",
+    "arm": "without_edges",
+    "request_sha256": "636efa5746f05b3fad692693c7ffeead745c99efa530088633ca0e736320549a",
+    "content": "{\"steps\":[{\"node_id\":\"N000049\",\"action\":\"turn_on\"},{\"node_id\":\"N000010\",\"action\":\"start_water\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2840,
+      "completion_tokens": 418,
+      "total_tokens": 3258,
+      "prompt_tokens_details": {
+        "cached_tokens": 2688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 385
+      },
+      "prompt_cache_hit_tokens": 2688,
+      "prompt_cache_miss_tokens": 152
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the light switch located at position [3.450, -2.498, 1.439] m.\n2. Start the water flow using the faucet located at position [0.033, -2.031, 0.918] m."
+  },
+  "L2-20": {
+    "qid": "L2-20",
+    "arm": "without_edges",
+    "request_sha256": "693b720d33a8e9ebd1bf074e74549b9ce508deaef42e58e0038109b8550627c4",
+    "content": "{\"steps\":[{\"node_id\":\"N000003\",\"action\":\"open\"},{\"node_id\":\"N000008\",\"action\":\"flush\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4191,
+      "completion_tokens": 464,
+      "total_tokens": 4655,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 434
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4191
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [0.012, -1.293, 1.333] m.\n2. Flush the toilet using the flush lever located at position [0.651, -2.585, 0.846] m."
+  },
+  "L3-01": {
+    "qid": "L3-01",
+    "arm": "without_edges",
+    "request_sha256": "bde565caa594d9b0c8e20e09b6751f30aaad9dbedf0788052246fac7570f8234",
+    "content": "{\"steps\":[{\"node_id\":\"N000010\",\"action\":\"start_water\"},{\"wait_for\":\"water reaches the marked level\"},{\"node_id\":\"N000010\",\"action\":\"stop_water\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2912,
+      "completion_tokens": 1376,
+      "total_tokens": 4288,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1332
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2912
+    },
+    "attempt": 1,
+    "answer_text": "1. Start the water flow using the faucet located at position [0.033, -2.031, 0.918] m.\n2. Wait for the condition \"water reaches the marked level\" to be met.\n3. Stop the water flow using the faucet located at position [0.033, -2.031, 0.918] m."
+  },
+  "L3-02": {
+    "qid": "L3-02",
+    "arm": "without_edges",
+    "request_sha256": "6d4fc2ed209e78b2be451a78a03b43c4a4e58209997b98b2c8b6401dfa5c7a26",
+    "content": "{\"steps\":[{\"node_id\":\"N000121\",\"action\":\"unclog\"},{\"wait_for\":\"bowl drains back to normal level\"},{\"node_id\":\"N000121\",\"action\":\"flush\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2900,
+      "completion_tokens": 2302,
+      "total_tokens": 5202,
+      "prompt_tokens_details": {
+        "cached_tokens": 2688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2258
+      },
+      "prompt_cache_hit_tokens": 2688,
+      "prompt_cache_miss_tokens": 212
+    },
+    "attempt": 1,
+    "answer_text": "1. Clear the blockage using the toilet located at position [-0.262, -3.092, 0.793] m.\n2. Wait for the condition \"bowl drains back to normal level\" to be met.\n3. Flush the toilet using the toilet located at position [-0.262, -3.092, 0.793] m."
+  },
+  "L3-03": {
+    "qid": "L3-03",
+    "arm": "without_edges",
+    "request_sha256": "68fecc993178650e0ba22a29756d43cd7f6c35027ed51add1a2629fa4594ead5",
+    "content": "{\"steps\":[{\"node_id\":\"N000011\",\"action\":\"turn_on\"},{\"node_id\":\"N000075\",\"action\":\"unclog\"},{\"wait_for\":\"bowl drains normally\"},{\"node_id\":\"N000008\",\"action\":\"flush\"},{\"wait_for\":\"flush finishes\"},{\"node_id\":\"N000011\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4268,
+      "completion_tokens": 1167,
+      "total_tokens": 5435,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1092
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 4140
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the light switch located at position [0.012, -1.992, 1.433] m.\n2. Clear the blockage using the toilet located at position [0.483, -2.588, 0.623] m.\n3. Wait for the condition \"bowl drains normally\" to be met.\n4. Flush the toilet using the flush lever located at position [0.651, -2.585, 0.846] m.\n5. Wait for the condition \"flush finishes\" to be met.\n6. Switch it off using the light switch located at position [0.012, -1.992, 1.433] m."
+  },
+  "L3-04": {
+    "qid": "L3-04",
+    "arm": "without_edges",
+    "request_sha256": "df6cb18815bbadb3ee55ea989730768e7a9686d04281e46b87bb592c2ee829cd",
+    "content": "{\"steps\":[{\"node_id\":\"N000157\",\"action\":\"start_water\"},{\"node_id\":\"N000022\",\"action\":\"fill_with_water\"},{\"wait_for\":\"kettle is filled to its mark\"},{\"node_id\":\"N000157\",\"action\":\"stop_water\"},{\"node_id\":\"N000085\",\"action\":\"start_brewing\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6895,
+      "completion_tokens": 2559,
+      "total_tokens": 9454,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2483
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 6767
+    },
+    "attempt": 1,
+    "answer_text": "1. Start the water flow using the faucet located at position [2.138, 1.495, 1.137] m.\n2. Fill it with water using the kettle located at position [-1.035, 2.537, 0.973] m.\n3. Wait for the condition \"kettle is filled to its mark\" to be met.\n4. Stop the water flow using the faucet located at position [2.138, 1.495, 1.137] m.\n5. Start brewing using the coffee maker located at position [1.808, 0.199, 1.100] m."
+  },
+  "L3-05": {
+    "qid": "L3-05",
+    "arm": "without_edges",
+    "request_sha256": "45927e349d80ca32ac8ef58452e29e21ccb0d8470e3a686dda9b423ea290ab60",
+    "content": "{\"steps\":[{\"node_id\":\"N000085\",\"action\":\"start_brewing\"},{\"wait_for\":\"coffee finishes brewing\"},{\"node_id\":\"N000044\",\"action\":\"start_toasting\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6892,
+      "completion_tokens": 224,
+      "total_tokens": 7116,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 180
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 236
+    },
+    "attempt": 1,
+    "answer_text": "1. Start brewing using the coffee maker located at position [1.808, 0.199, 1.100] m.\n2. Wait for the condition \"coffee finishes brewing\" to be met.\n3. Start toasting using the toaster located at position [1.752, -0.191, 1.033] m."
+  },
+  "L3-06": {
+    "qid": "L3-06",
+    "arm": "without_edges",
+    "request_sha256": "9bdb1c266376d2c5449b29e6f164b06a031ad73563f1d12da4aed06c4f003c53",
+    "content": "{\"steps\":[{\"node_id\":\"N000026\",\"action\":\"turn_on\"},{\"node_id\":\"N000051\",\"action\":\"open\"},{\"wait_for\":\"inspection is finished\"},{\"node_id\":\"N000051\",\"action\":\"close\"},{\"node_id\":\"N000026\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6899,
+      "completion_tokens": 3691,
+      "total_tokens": 10590,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3625
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 243
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the switch located at position [-2.319, 0.157, 1.310] m.\n2. Open it using the oven located at position [0.237, 2.151, 0.798] m.\n3. Wait for the condition \"inspection is finished\" to be met.\n4. Close it using the oven located at position [0.237, 2.151, 0.798] m.\n5. Switch it off using the switch located at position [-2.319, 0.157, 1.310] m."
+  },
+  "L3-07": {
+    "qid": "L3-07",
+    "arm": "without_edges",
+    "request_sha256": "75162c6e7b35b4929096e81e9e7cef4198021350359258fd7da07c40e617e6db",
+    "content": "{\"steps\":[{\"node_id\":\"N000061\",\"action\":\"open\"},{\"wait_for\":\"container is out\"},{\"node_id\":\"N000123\",\"action\":\"open\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6896,
+      "completion_tokens": 946,
+      "total_tokens": 7842,
+      "prompt_tokens_details": {
+        "cached_tokens": 6656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 908
+      },
+      "prompt_cache_hit_tokens": 6656,
+      "prompt_cache_miss_tokens": 240
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [1.695, -1.051, 1.494] m.\n2. Wait for the condition \"container is out\" to be met.\n3. Open it using the microwave located at position [0.255, 2.350, 1.876] m."
+  },
+  "L3-08": {
+    "qid": "L3-08",
+    "arm": "without_edges",
+    "request_sha256": "f72d6a35c098c3a6c6d70a5a92d8f457b698d5492c6dee1488ad0a4a4f1d48e2",
+    "content": "{\"steps\":[{\"node_id\":\"N000028\",\"action\":\"start_toasting\"},{\"wait_for\":\"toast pops up\"},{\"node_id\":\"N000156\",\"action\":\"start_brewing\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6943,
+      "completion_tokens": 437,
+      "total_tokens": 7380,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 393
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 6815
+    },
+    "attempt": 1,
+    "answer_text": "1. Start toasting using the toaster located at position [-0.802, 1.943, 1.040] m.\n2. Wait for the condition \"toast pops up\" to be met.\n3. Start brewing using the coffee machine located at position [-0.508, 1.973, 1.119] m."
+  },
+  "L3-09": {
+    "qid": "L3-09",
+    "arm": "without_edges",
+    "request_sha256": "57dbd4ae57d29fa0f767f3a907b11d884682085ce2605bcdc218182af6884797",
+    "content": "{\"steps\":[{\"node_id\":\"N000025\",\"action\":\"set_time_and_start\"},{\"wait_for\":\"microwave timer ends\"},{\"node_id\":\"N000156\",\"action\":\"start_brewing\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6936,
+      "completion_tokens": 1153,
+      "total_tokens": 8089,
+      "prompt_tokens_details": {
+        "cached_tokens": 6784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1108
+      },
+      "prompt_cache_hit_tokens": 6784,
+      "prompt_cache_miss_tokens": 152
+    },
+    "attempt": 1,
+    "answer_text": "1. Set the heating time and start the appliance using the microwave located at position [-1.704, 1.449, 1.247] m.\n2. Wait for the condition \"microwave timer ends\" to be met.\n3. Start brewing using the coffee machine located at position [-0.508, 1.973, 1.119] m."
+  },
+  "L3-10": {
+    "qid": "L3-10",
+    "arm": "without_edges",
+    "request_sha256": "fda5ea07d78314735802fafe6fb1f163d5adae63b8e5b2c2bc3ee89948bf25ea",
+    "content": "{\"steps\":[{\"node_id\":\"N000156\",\"action\":\"start_brewing\"},{\"wait_for\":\"coffee is ready\"},{\"node_id\":\"N000025\",\"action\":\"set_time_and_start\"},{\"wait_for\":\"reheating finishes\"},{\"node_id\":\"N000288\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6945,
+      "completion_tokens": 825,
+      "total_tokens": 7770,
+      "prompt_tokens_details": {
+        "cached_tokens": 6784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 757
+      },
+      "prompt_cache_hit_tokens": 6784,
+      "prompt_cache_miss_tokens": 161
+    },
+    "attempt": 1,
+    "answer_text": "1. Start brewing using the coffee machine located at position [-0.508, 1.973, 1.119] m.\n2. Wait for the condition \"coffee is ready\" to be met.\n3. Set the heating time and start the appliance using the microwave located at position [-1.704, 1.449, 1.247] m.\n4. Wait for the condition \"reheating finishes\" to be met.\n5. Switch it off using the ceiling light located at position [-0.662, 1.371, 2.429] m."
+  },
+  "L3-11": {
+    "qid": "L3-11",
+    "arm": "without_edges",
+    "request_sha256": "dd05c1dcf4880d767eb465f254f84dc1c4a018ecca24997387902d873fd39eb7",
+    "content": "{\"steps\":[{\"node_id\":\"N000157\",\"action\":\"start_water\"},{\"wait_for\":\"washing my hands\"},{\"node_id\":\"N000157\",\"action\":\"stop_water\"},{\"wait_for\":\"stopping the sink water\"},{\"node_id\":\"N000020\",\"action\":\"open\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 6934,
+      "completion_tokens": 2451,
+      "total_tokens": 9385,
+      "prompt_tokens_details": {
+        "cached_tokens": 6784
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2387
+      },
+      "prompt_cache_hit_tokens": 6784,
+      "prompt_cache_miss_tokens": 150
+    },
+    "attempt": 1,
+    "answer_text": "1. Start the water flow using the faucet located at position [0.112, 2.246, 1.044] m.\n2. Wait for the condition \"washing my hands\" to be met.\n3. Stop the water flow using the faucet located at position [0.112, 2.246, 1.044] m.\n4. Wait for the condition \"stopping the sink water\" to be met.\n5. Open it using the handle located at position [-1.525, 0.871, 1.057] m."
+  },
+  "L3-12": {
+    "qid": "L3-12",
+    "arm": "without_edges",
+    "request_sha256": "7fb27c51ba274e82e6fba2c15d893f81923d0a492f1e6840d338c3aa6ab809a7",
+    "content": "{\"steps\":[{\"node_id\":\"N000086\",\"action\":\"turn_on\"},{\"node_id\":\"N000011\",\"action\":\"turn_on\"},{\"wait_for\":\"program ends\"},{\"node_id\":\"N000011\",\"action\":\"turn_off\"},{\"node_id\":\"N000086\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2023,
+      "completion_tokens": 1845,
+      "total_tokens": 3868,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1778
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1895
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the lamp located at position [1.330, -1.778, 2.641] m.\n2. Switch it on using the television located at position [1.707, -4.058, 1.122] m.\n3. Wait for the condition \"program ends\" to be met.\n4. Switch it off using the television located at position [1.707, -4.058, 1.122] m.\n5. Switch it off using the lamp located at position [1.330, -1.778, 2.641] m."
+  },
+  "L3-13": {
+    "qid": "L3-13",
+    "arm": "without_edges",
+    "request_sha256": "dc19f80389b504271fa3247e2af9d434257d5f4472862fb706fb1b750a97928f",
+    "content": "{\"steps\":[{\"node_id\":\"N000025\",\"action\":\"close_covering\"},{\"node_id\":\"N000008\",\"action\":\"turn_on\"},{\"wait_for\":\"the episode finishes\"},{\"node_id\":\"N000008\",\"action\":\"turn_off\"},{\"node_id\":\"N000025\",\"action\":\"open_covering\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2548,
+      "completion_tokens": 853,
+      "total_tokens": 3401,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 784
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2420
+    },
+    "attempt": 1,
+    "answer_text": "1. Cover the window using the curtain located at position [0.047, -0.998, 1.238] m.\n2. Switch it on using the television located at position [3.153, -6.728, 1.178] m.\n3. Wait for the condition \"the episode finishes\" to be met.\n4. Switch it off using the television located at position [3.153, -6.728, 1.178] m.\n5. Uncover the window using the curtain located at position [0.047, -0.998, 1.238] m."
+  },
+  "L3-14": {
+    "qid": "L3-14",
+    "arm": "without_edges",
+    "request_sha256": "b87aa8e1280fd0bbf3bba61bf3bbb23f1e48b0d703a9936056ba6d585588dbd9",
+    "content": "{\"steps\":[{\"node_id\":\"N000025\",\"action\":\"open_covering\"},{\"wait_for\":\"houseplant clearly visible\"},{\"node_id\":\"N000067\",\"action\":\"water_plant\"},{\"node_id\":\"N000025\",\"action\":\"close_covering\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2551,
+      "completion_tokens": 950,
+      "total_tokens": 3501,
+      "prompt_tokens_details": {
+        "cached_tokens": 2304
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 893
+      },
+      "prompt_cache_hit_tokens": 2304,
+      "prompt_cache_miss_tokens": 247
+    },
+    "attempt": 1,
+    "answer_text": "1. Uncover the window using the curtain located at position [0.047, -0.998, 1.238] m.\n2. Wait for the condition \"houseplant clearly visible\" to be met.\n3. Water the plant using the potted plant located at position [0.112, -0.123, 0.809] m.\n4. Cover the window using the curtain located at position [0.047, -0.998, 1.238] m."
+  },
+  "L3-15": {
+    "qid": "L3-15",
+    "arm": "without_edges",
+    "request_sha256": "af4f11d74eed8d8222d17ab87c9c0f5c8d64026eb3bdd8d6a6cfe7a6f2327806",
+    "content": "{\"steps\":[{\"node_id\":\"N000018\",\"action\":\"turn_on\"},{\"wait_for\":\"the picture appears\"},{\"node_id\":\"N000016\",\"action\":\"turn_off\"},{\"wait_for\":\"viewing is over\"},{\"node_id\":\"N000016\",\"action\":\"turn_on\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1758,
+      "completion_tokens": 772,
+      "total_tokens": 2530,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 709
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1630
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the television located at position [-0.041, 2.420, 1.242] m.\n2. Wait for the condition \"the picture appears\" to be met.\n3. Switch it off using the lamp located at position [-0.593, 0.843, 2.437] m.\n4. Wait for the condition \"viewing is over\" to be met.\n5. Switch it on using the lamp located at position [-0.593, 0.843, 2.437] m."
+  },
+  "L3-16": {
+    "qid": "L3-16",
+    "arm": "without_edges",
+    "request_sha256": "f7af8a557bd5e24ac4a7de0a02d42ad485320d42df8a9c0b80910645983f0ae4",
+    "content": "{\"steps\":[{\"node_id\":\"N000029\",\"action\":\"close_covering\"},{\"node_id\":\"N000042\",\"action\":\"turn_on\"},{\"wait_for\":\"glare has passed\"},{\"node_id\":\"N000029\",\"action\":\"open_covering\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2348,
+      "completion_tokens": 917,
+      "total_tokens": 3265,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 861
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2220
+    },
+    "attempt": 1,
+    "answer_text": "1. Cover the window using the blind located at position [0.292, 1.947, 2.048] m.\n2. Switch it on using the television located at position [-2.696, -0.127, 1.305] m.\n3. Wait for the condition \"glare has passed\" to be met.\n4. Uncover the window using the blind located at position [0.292, 1.947, 2.048] m."
+  },
+  "L3-17": {
+    "qid": "L3-17",
+    "arm": "without_edges",
+    "request_sha256": "13a271d7c082ae1660e529b428819a8892997d7b773361e2def5119625ef51d0",
+    "content": "{\"steps\":[{\"node_id\":\"N000047\",\"action\":\"turn_on\"},{\"node_id\":\"N000060\",\"action\":\"open\"},{\"wait_for\":\"after sunrise\"},{\"node_id\":\"N000029\",\"action\":\"open_covering\"},{\"node_id\":\"N000047\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2353,
+      "completion_tokens": 1279,
+      "total_tokens": 3632,
+      "prompt_tokens_details": {
+        "cached_tokens": 2176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1213
+      },
+      "prompt_cache_hit_tokens": 2176,
+      "prompt_cache_miss_tokens": 177
+    },
+    "attempt": 1,
+    "answer_text": "1. Switch it on using the lamp located at position [-0.847, -2.282, 2.186] m.\n2. Open it using the drawer located at position [-2.310, -0.643, 0.625] m.\n3. Wait for the condition \"after sunrise\" to be met.\n4. Uncover the window using the blind located at position [0.292, 1.947, 2.048] m.\n5. Switch it off using the lamp located at position [-0.847, -2.282, 2.186] m."
+  },
+  "L3-18": {
+    "qid": "L3-18",
+    "arm": "without_edges",
+    "request_sha256": "08bd08fc3bcc7586e6e0a930699b8df60d9b03983d8c41ed4aaf5b73f15d3e36",
+    "content": "{\"steps\":[{\"node_id\":\"N000004\",\"action\":\"open\"},{\"node_id\":\"N000055\",\"action\":\"open_covering\"},{\"wait_for\":\"enough daylight\"},{\"node_id\":\"N000010\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4373,
+      "completion_tokens": 338,
+      "total_tokens": 4711,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 285
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 4245
+    },
+    "attempt": 1,
+    "answer_text": "1. Open it using the door located at position [-0.864, -0.993, 1.428] m.\n2. Uncover the window using the blind located at position [-0.377, 2.006, 2.005] m.\n3. Wait for the condition \"enough daylight\" to be met.\n4. Switch it off using the light switch located at position [-0.229, -0.944, 1.289] m."
+  },
+  "L3-19": {
+    "qid": "L3-19",
+    "arm": "without_edges",
+    "request_sha256": "ab29e76bca2c119ebfec8f7a943f22768b6828bc8c56e2b39d8b3cbe868098a3",
+    "content": "{\"steps\":[{\"node_id\":\"N000011\",\"action\":\"close_covering\"},{\"node_id\":\"N000003\",\"action\":\"turn_on\"},{\"wait_for\":\"guest arrives\"},{\"node_id\":\"N000001\",\"action\":\"open\"},{\"wait_for\":\"we leave\"},{\"node_id\":\"N000003\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2218,
+      "completion_tokens": 558,
+      "total_tokens": 2776,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 485
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2090
+    },
+    "attempt": 1,
+    "answer_text": "1. Cover the window using the blind located at position [-2.461, 2.881, 2.400] m.\n2. Switch it on using the light switch located at position [-1.807, -1.688, 1.172] m.\n3. Wait for the condition \"guest arrives\" to be met.\n4. Open it using the door located at position [-2.401, -1.724, 1.014] m.\n5. Wait for the condition \"we leave\" to be met.\n6. Switch it off using the light switch located at position [-1.807, -1.688, 1.172] m."
+  },
+  "L3-20": {
+    "qid": "L3-20",
+    "arm": "without_edges",
+    "request_sha256": "dc680a59d866d6b107717a2330e830f714cafae8277b54bd45ff3aa7c60960f6",
+    "content": "{\"steps\":[{\"node_id\":\"N000036\",\"action\":\"start_water\"},{\"wait_for\":\"rinse something\"},{\"wait_for\":\"finish rinsing\"},{\"node_id\":\"N000036\",\"action\":\"stop_water\"},{\"node_id\":\"N000011\",\"action\":\"turn_off\"}]}",
+    "finish_reason": "stop",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 4267,
+      "completion_tokens": 940,
+      "total_tokens": 5207,
+      "prompt_tokens_details": {
+        "cached_tokens": 4096
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 875
+      },
+      "prompt_cache_hit_tokens": 4096,
+      "prompt_cache_miss_tokens": 171
+    },
+    "attempt": 1,
+    "answer_text": "1. Start the water flow using the faucet located at position [1.922, -0.209, 1.084] m.\n2. Wait for the condition \"rinse something\" to be met.\n3. Wait for the condition \"finish rinsing\" to be met.\n4. Stop the water flow using the faucet located at position [1.922, -0.209, 1.084] m.\n5. Switch it off using the light switch located at position [0.012, -1.992, 1.433] m."
+  }
+}

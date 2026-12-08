@@ -1,0 +1,15 @@
+{
+  "scene_type": "synthetic room",
+  "objects": [{"name": "cabinet", "aliases": ["cupboard"], "origin": "visual"}],
+  "parts": [{"name": "handle", "origin": "visual"}, {"name": "switch", "origin": "visual"}],
+  "ownership": [{"part": "handle", "host": "cabinet", "origin": "llm_hypothesis"}],
+  "local": [{
+    "part": "handle",
+    "host": "cabinet",
+    "predicate": "pull to open",
+    "aliases": ["open by pulling"],
+    "semantic": 0.95,
+    "origin": "llm_hypothesis"
+  }]
+}
+

@@ -1,0 +1,3274 @@
+{
+  "scope": "Reference answers for evaluation. Centers describe GT instances. Returned positions must be retrieved from the predicted graph.",
+  "note": "Wait conditions and precedence are task annotations. On/off and open/close reversal, where specified by a task, are annotated operation semantics alongside the cited original relation.",
+  "questions": [
+    {
+      "qid": "L1-01",
+      "level": 1,
+      "scene": "FloorPlan206_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 18,
+              "label": "LightSwitch",
+              "center_m": [
+                -1.41,
+                -1.642,
+                1.297
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            3
+          ],
+          "gt_functional_predicate": "switch on or off"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-02",
+      "level": 1,
+      "scene": "FloorPlan202_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 22,
+              "label": "Handle",
+              "center_m": [
+                -0.858,
+                -4.321,
+                1.048
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-03",
+      "level": 1,
+      "scene": "FloorPlan205_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "water_plant",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 4,
+              "label": "WateringCan",
+              "center_m": [
+                0.207,
+                -3.226,
+                0.096
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            36
+          ],
+          "gt_functional_predicate": "water and nourish"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-04",
+      "level": 1,
+      "scene": "FloorPlan205_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 8,
+              "label": "Curtains",
+              "center_m": [
+                0.049,
+                -1.72,
+                1.107
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-05",
+      "level": 1,
+      "scene": "FloorPlan206_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 31,
+              "label": "RemoteControl",
+              "center_m": [
+                -2.163,
+                1.855,
+                0.523
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9
+          ],
+          "gt_functional_predicate": "operate and control"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-06",
+      "level": 1,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 41,
+              "label": "Button",
+              "center_m": [
+                1.738,
+                0.188,
+                1.212
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            42
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-07",
+      "level": 1,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_toasting",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 14,
+              "label": "Lever",
+              "center_m": [
+                1.681,
+                -0.134,
+                1.017
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            15
+          ],
+          "gt_functional_predicate": "push down to start toasting"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-08",
+      "level": 1,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 65,
+              "label": "Handle",
+              "center_m": [
+                1.688,
+                -1.495,
+                0.642
+              ]
+            },
+            {
+              "gt_node_id": 66,
+              "label": "Handle",
+              "center_m": [
+                1.689,
+                -1.495,
+                1.554
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            67
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-09",
+      "level": 1,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 69,
+              "label": "Handle",
+              "center_m": [
+                0.257,
+                2.113,
+                0.782
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            71
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-10",
+      "level": 1,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 84,
+              "label": "Handle",
+              "center_m": [
+                0.23,
+                2.491,
+                1.839
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            85
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-11",
+      "level": 1,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "fill_with_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 40,
+              "label": "Faucet",
+              "center_m": [
+                2.105,
+                1.506,
+                1.07
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            96
+          ],
+          "gt_functional_predicate": "fill with water"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-12",
+      "level": 1,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "set_time_and_start",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 12,
+              "label": "Keypad",
+              "center_m": [
+                -1.646,
+                1.582,
+                1.103
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            13
+          ],
+          "gt_functional_predicate": "key in time and start"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-13",
+      "level": 1,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "slice",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 64,
+              "label": "Knife",
+              "center_m": [
+                -0.076,
+                -0.142,
+                0.907
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            54
+          ],
+          "gt_functional_predicate": "can slice or cut"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-14",
+      "level": 1,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "slice",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 64,
+              "label": "Knife",
+              "center_m": [
+                -0.076,
+                -0.142,
+                0.907
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            93
+          ],
+          "gt_functional_predicate": "can slice or cut"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-15",
+      "level": 1,
+      "scene": "FloorPlan311_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 3,
+              "label": "Handle",
+              "center_m": [
+                -2.304,
+                -0.626,
+                0.123
+              ]
+            },
+            {
+              "gt_node_id": 4,
+              "label": "Handle",
+              "center_m": [
+                -2.304,
+                -0.626,
+                0.486
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            5
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-16",
+      "level": 1,
+      "scene": "FloorPlan313_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                -0.011,
+                2.01,
+                2.029
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            12
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-17",
+      "level": 1,
+      "scene": "FloorPlan401_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 10,
+              "label": "Faucet",
+              "center_m": [
+                0.15,
+                -0.031,
+                0.597
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "run water into"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-18",
+      "level": 1,
+      "scene": "FloorPlan401_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "unclog",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 28,
+              "label": "Plunger",
+              "center_m": [
+                -0.351,
+                -2.468,
+                0.158
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "plunge to unclog"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-19",
+      "level": 1,
+      "scene": "FloorPlan422_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "flush",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 29,
+              "label": "FlushLever",
+              "center_m": [
+                0.651,
+                -2.588,
+                0.839
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            30
+          ],
+          "gt_functional_predicate": "push to flush toilet"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L1-20",
+      "level": 1,
+      "scene": "FloorPlan321_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 23,
+              "label": "Handle",
+              "center_m": [
+                -2.011,
+                -1.724,
+                0.892
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            24
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-01",
+      "level": 2,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 41,
+              "label": "Button",
+              "center_m": [
+                1.738,
+                0.188,
+                1.212
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            42
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        },
+        {
+          "step_id": 2,
+          "action": "start_toasting",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 14,
+              "label": "Lever",
+              "center_m": [
+                1.681,
+                -0.134,
+                1.017
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            15
+          ],
+          "gt_functional_predicate": "push down to start toasting"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-02",
+      "level": 2,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 65,
+              "label": "Handle",
+              "center_m": [
+                1.688,
+                -1.495,
+                0.642
+              ]
+            },
+            {
+              "gt_node_id": 66,
+              "label": "Handle",
+              "center_m": [
+                1.689,
+                -1.495,
+                1.554
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            67
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 69,
+              "label": "Handle",
+              "center_m": [
+                0.257,
+                2.113,
+                0.782
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            71
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-03",
+      "level": 2,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "fill_with_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 40,
+              "label": "Faucet",
+              "center_m": [
+                2.105,
+                1.506,
+                1.07
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            96
+          ],
+          "gt_functional_predicate": "fill with water"
+        },
+        {
+          "step_id": 2,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 41,
+              "label": "Button",
+              "center_m": [
+                1.738,
+                0.188,
+                1.212
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            42
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-04",
+      "level": 2,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 84,
+              "label": "Handle",
+              "center_m": [
+                0.23,
+                2.491,
+                1.839
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            85
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "start_toasting",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 14,
+              "label": "Lever",
+              "center_m": [
+                1.681,
+                -0.134,
+                1.017
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            15
+          ],
+          "gt_functional_predicate": "push down to start toasting"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-05",
+      "level": 2,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "slice",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 64,
+              "label": "Knife",
+              "center_m": [
+                -0.076,
+                -0.142,
+                0.907
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            93
+          ],
+          "gt_functional_predicate": "can slice or cut"
+        },
+        {
+          "step_id": 2,
+          "action": "set_time_and_start",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 12,
+              "label": "Keypad",
+              "center_m": [
+                -1.646,
+                1.582,
+                1.103
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            13
+          ],
+          "gt_functional_predicate": "key in time and start"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-06",
+      "level": 2,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 82,
+              "label": "Handle",
+              "center_m": [
+                -1.537,
+                0.881,
+                1.037
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            83
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 43,
+              "label": "Button",
+              "center_m": [
+                -0.501,
+                1.965,
+                1.291
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            44
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-07",
+      "level": 2,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "fill_with_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 36,
+              "label": "Faucet",
+              "center_m": [
+                0.114,
+                2.225,
+                1.04
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9
+          ],
+          "gt_functional_predicate": "fill with water"
+        },
+        {
+          "step_id": 2,
+          "action": "start_toasting",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 25,
+              "label": "Lever",
+              "center_m": [
+                -0.841,
+                1.895,
+                1.015
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            26
+          ],
+          "gt_functional_predicate": "push down to start toasting"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-08",
+      "level": 2,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 85,
+              "label": "LightSwitch",
+              "center_m": [
+                -0.405,
+                -1.988,
+                1.298
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            39,
+            50,
+            55,
+            56,
+            77
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "slice",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 64,
+              "label": "Knife",
+              "center_m": [
+                -0.076,
+                -0.142,
+                0.907
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            54
+          ],
+          "gt_functional_predicate": "can slice or cut"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-09",
+      "level": 2,
+      "scene": "FloorPlan202_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 6,
+              "label": "LightSwitch",
+              "center_m": [
+                0.127,
+                -4.339,
+                1.409
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            25
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 24,
+              "label": "RemoteControl",
+              "center_m": [
+                1.274,
+                -2.148,
+                0.455
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            4
+          ],
+          "gt_functional_predicate": "operate and control"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-10",
+      "level": 2,
+      "scene": "FloorPlan202_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 22,
+              "label": "Handle",
+              "center_m": [
+                -0.858,
+                -4.321,
+                1.048
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 24,
+              "label": "RemoteControl",
+              "center_m": [
+                1.274,
+                -2.148,
+                0.455
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            4
+          ],
+          "gt_functional_predicate": "operate and control"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-11",
+      "level": 2,
+      "scene": "FloorPlan205_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 8,
+              "label": "Curtains",
+              "center_m": [
+                0.049,
+                -1.72,
+                1.107
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 2,
+          "action": "water_plant",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 4,
+              "label": "WateringCan",
+              "center_m": [
+                0.207,
+                -3.226,
+                0.096
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            36
+          ],
+          "gt_functional_predicate": "water and nourish"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-12",
+      "level": 2,
+      "scene": "FloorPlan205_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 24,
+              "label": "Handle",
+              "center_m": [
+                3.825,
+                -0.045,
+                1.05
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            25
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 20,
+              "label": "LightSwitch",
+              "center_m": [
+                3.485,
+                -0.013,
+                1.471
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            16
+          ],
+          "gt_functional_predicate": "switch on or off"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-13",
+      "level": 2,
+      "scene": "FloorPlan206_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 20,
+              "label": "Handle",
+              "center_m": [
+                -1.611,
+                -1.682,
+                0.891
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            21
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 31,
+              "label": "RemoteControl",
+              "center_m": [
+                -2.163,
+                1.855,
+                0.523
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9
+          ],
+          "gt_functional_predicate": "operate and control"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-14",
+      "level": 2,
+      "scene": "FloorPlan311_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 3,
+              "label": "Handle",
+              "center_m": [
+                -2.304,
+                -0.626,
+                0.123
+              ]
+            },
+            {
+              "gt_node_id": 4,
+              "label": "Handle",
+              "center_m": [
+                -2.304,
+                -0.626,
+                0.486
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            5
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                0.497,
+                1.954,
+                2.051
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            0
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-15",
+      "level": 2,
+      "scene": "FloorPlan311_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 37,
+              "label": "LightSwitch",
+              "center_m": [
+                -0.811,
+                -5.248,
+                1.377
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9,
+            27,
+            35
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 16,
+              "label": "RemoteControl",
+              "center_m": [
+                -2.445,
+                -0.236,
+                0.853
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            17
+          ],
+          "gt_functional_predicate": "operate and control"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-16",
+      "level": 2,
+      "scene": "FloorPlan313_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                -0.011,
+                2.01,
+                2.029
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            12
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 2,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 16,
+              "label": "Handle",
+              "center_m": [
+                -0.46,
+                -0.992,
+                0.893
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            17
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-17",
+      "level": 2,
+      "scene": "FloorPlan321_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 15,
+              "label": "LightSwitch",
+              "center_m": [
+                -1.808,
+                -1.691,
+                1.17
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            27
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 10,
+              "label": "Blinds",
+              "center_m": [
+                -2.303,
+                2.888,
+                2.4
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            7
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-18",
+      "level": 2,
+      "scene": "FloorPlan401_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 25,
+              "label": "Faucet",
+              "center_m": [
+                3.309,
+                -1.531,
+                1.16
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            18
+          ],
+          "gt_functional_predicate": "run water into"
+        },
+        {
+          "step_id": 2,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 3,
+              "label": "ShowerCurtain",
+              "center_m": [
+                0.862,
+                0.008,
+                1.214
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "blocks water from leaving"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-19",
+      "level": 2,
+      "scene": "FloorPlan401_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 14,
+              "label": "LightSwitch",
+              "center_m": [
+                3.45,
+                -2.497,
+                1.435
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            27
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "start_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 10,
+              "label": "Faucet",
+              "center_m": [
+                0.15,
+                -0.031,
+                0.597
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "run water into"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L2-20",
+      "level": 2,
+      "scene": "FloorPlan422_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 32,
+              "label": "Handle",
+              "center_m": [
+                0.042,
+                -1.645,
+                1.044
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            33
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "flush",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 29,
+              "label": "FlushLever",
+              "center_m": [
+                0.651,
+                -2.588,
+                0.839
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            30
+          ],
+          "gt_functional_predicate": "push to flush toilet"
+        }
+      ],
+      "order_constraints": []
+    },
+    {
+      "qid": "L3-01",
+      "level": 3,
+      "scene": "FloorPlan401_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 3,
+              "label": "ShowerCurtain",
+              "center_m": [
+                0.862,
+                0.008,
+                1.214
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "blocks water from leaving"
+        },
+        {
+          "step_id": 2,
+          "action": "start_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 10,
+              "label": "Faucet",
+              "center_m": [
+                0.15,
+                -0.031,
+                0.597
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "run water into"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "water_reaches_marked_level"
+        },
+        {
+          "step_id": 4,
+          "action": "stop_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 10,
+              "label": "Faucet",
+              "center_m": [
+                0.15,
+                -0.031,
+                0.597
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            23
+          ],
+          "gt_functional_predicate": "run water into",
+          "same_operator_as_step": 2
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "qid": "L3-02",
+      "level": 3,
+      "scene": "FloorPlan401_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "unclog",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 28,
+              "label": "Plunger",
+              "center_m": [
+                -0.351,
+                -2.468,
+                0.158
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "plunge to unclog"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "bowl_returns_to_normal_level"
+        },
+        {
+          "step_id": 3,
+          "action": "flush",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 31,
+              "label": "FlushLever",
+              "center_m": [
+                -0.26,
+                -3.27,
+                0.942
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "push to flush toilet"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qid": "L3-03",
+      "level": 3,
+      "scene": "FloorPlan422_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 11,
+              "label": "LightSwitch",
+              "center_m": [
+                0.012,
+                -1.993,
+                1.43
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            37
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "unclog",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 18,
+              "label": "Plunger",
+              "center_m": [
+                0.738,
+                -2.728,
+                0.141
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            30
+          ],
+          "gt_functional_predicate": "plunge to unclog"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "bowl_returns_to_normal_level"
+        },
+        {
+          "step_id": 4,
+          "action": "flush",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 29,
+              "label": "FlushLever",
+              "center_m": [
+                0.651,
+                -2.588,
+                0.839
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            30
+          ],
+          "gt_functional_predicate": "push to flush toilet"
+        },
+        {
+          "step_id": 5,
+          "wait_for": "flush_finishes"
+        },
+        {
+          "step_id": 6,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 11,
+              "label": "LightSwitch",
+              "center_m": [
+                0.012,
+                -1.993,
+                1.43
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            37
+          ],
+          "gt_functional_predicate": "switch on or off",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "qid": "L3-04",
+      "level": 3,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_filling",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 40,
+              "label": "Faucet",
+              "center_m": [
+                2.105,
+                1.506,
+                1.07
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            96
+          ],
+          "gt_functional_predicate": "fill with water"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "kettle_reaches_marked_level"
+        },
+        {
+          "step_id": 3,
+          "action": "stop_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 40,
+              "label": "Faucet",
+              "center_m": [
+                2.105,
+                1.506,
+                1.07
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            96
+          ],
+          "gt_functional_predicate": "fill with water",
+          "same_operator_as_step": 1
+        },
+        {
+          "step_id": 4,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 41,
+              "label": "Button",
+              "center_m": [
+                1.738,
+                0.188,
+                1.212
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            42
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "qid": "L3-05",
+      "level": 3,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 41,
+              "label": "Button",
+              "center_m": [
+                1.738,
+                0.188,
+                1.212
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            42
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "coffee_finishes_brewing"
+        },
+        {
+          "step_id": 3,
+          "action": "start_toasting",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 14,
+              "label": "Lever",
+              "center_m": [
+                1.681,
+                -0.134,
+                1.017
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            15
+          ],
+          "gt_functional_predicate": "push down to start toasting"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qid": "L3-06",
+      "level": 3,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 60,
+              "label": "LightSwitch",
+              "center_m": [
+                -2.321,
+                0.16,
+                1.306
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            25,
+            38,
+            47,
+            48,
+            59,
+            98,
+            104,
+            114
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 69,
+              "label": "Handle",
+              "center_m": [
+                0.257,
+                2.113,
+                0.782
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            71
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "oven_inspection_finishes"
+        },
+        {
+          "step_id": 4,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 60,
+              "label": "LightSwitch",
+              "center_m": [
+                -2.321,
+                0.16,
+                1.306
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            25,
+            38,
+            47,
+            48,
+            59,
+            98,
+            104,
+            114
+          ],
+          "gt_functional_predicate": "switch on or off",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "qid": "L3-07",
+      "level": 3,
+      "scene": "FloorPlan1_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 65,
+              "label": "Handle",
+              "center_m": [
+                1.688,
+                -1.495,
+                0.642
+              ]
+            },
+            {
+              "gt_node_id": 66,
+              "label": "Handle",
+              "center_m": [
+                1.689,
+                -1.495,
+                1.554
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            67
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "container_is_removed_from_fridge"
+        },
+        {
+          "step_id": 3,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 84,
+              "label": "Handle",
+              "center_m": [
+                0.23,
+                2.491,
+                1.839
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            85
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qid": "L3-08",
+      "level": 3,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "slice",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 64,
+              "label": "Knife",
+              "center_m": [
+                -0.076,
+                -0.142,
+                0.907
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            54
+          ],
+          "gt_functional_predicate": "can slice or cut"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "bread_is_loaded_in_toaster"
+        },
+        {
+          "step_id": 3,
+          "action": "start_toasting",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 25,
+              "label": "Lever",
+              "center_m": [
+                -0.841,
+                1.895,
+                1.015
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            26
+          ],
+          "gt_functional_predicate": "push down to start toasting"
+        },
+        {
+          "step_id": 4,
+          "wait_for": "toast_pops_up"
+        },
+        {
+          "step_id": 5,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 43,
+              "label": "Button",
+              "center_m": [
+                -0.501,
+                1.965,
+                1.291
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            44
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-09",
+      "level": 3,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "set_time_and_start",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 12,
+              "label": "Keypad",
+              "center_m": [
+                -1.646,
+                1.582,
+                1.103
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            13
+          ],
+          "gt_functional_predicate": "key in time and start"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "microwave_timer_ends"
+        },
+        {
+          "step_id": 3,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 43,
+              "label": "Button",
+              "center_m": [
+                -0.501,
+                1.965,
+                1.291
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            44
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qid": "L3-10",
+      "level": 3,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_brewing",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 43,
+              "label": "Button",
+              "center_m": [
+                -0.501,
+                1.965,
+                1.291
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            44
+          ],
+          "gt_functional_predicate": "press to start brewing"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "coffee_finishes_brewing"
+        },
+        {
+          "step_id": 3,
+          "action": "set_time_and_start",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 12,
+              "label": "Keypad",
+              "center_m": [
+                -1.646,
+                1.582,
+                1.103
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            13
+          ],
+          "gt_functional_predicate": "key in time and start"
+        },
+        {
+          "step_id": 4,
+          "wait_for": "microwave_timer_ends"
+        },
+        {
+          "step_id": 5,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 85,
+              "label": "LightSwitch",
+              "center_m": [
+                -0.405,
+                -1.988,
+                1.298
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            39,
+            50,
+            55,
+            56,
+            77
+          ],
+          "gt_functional_predicate": "switch on or off"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-11",
+      "level": 3,
+      "scene": "FloorPlan5_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 36,
+              "label": "Faucet",
+              "center_m": [
+                0.114,
+                2.225,
+                1.04
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            7
+          ],
+          "gt_functional_predicate": "run water into"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "handwashing_finishes"
+        },
+        {
+          "step_id": 3,
+          "action": "stop_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 36,
+              "label": "Faucet",
+              "center_m": [
+                0.114,
+                2.225,
+                1.04
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            7
+          ],
+          "gt_functional_predicate": "run water into",
+          "same_operator_as_step": 1
+        },
+        {
+          "step_id": 4,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 82,
+              "label": "Handle",
+              "center_m": [
+                -1.537,
+                0.881,
+                1.037
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            83
+          ],
+          "gt_functional_predicate": "pull to open"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "qid": "L3-12",
+      "level": 3,
+      "scene": "FloorPlan202_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 6,
+              "label": "LightSwitch",
+              "center_m": [
+                0.127,
+                -4.339,
+                1.409
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            25
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 24,
+              "label": "RemoteControl",
+              "center_m": [
+                1.274,
+                -2.148,
+                0.455
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            4
+          ],
+          "gt_functional_predicate": "operate and control"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "program_ends"
+        },
+        {
+          "step_id": 4,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 24,
+              "label": "RemoteControl",
+              "center_m": [
+                1.274,
+                -2.148,
+                0.455
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            4
+          ],
+          "gt_functional_predicate": "operate and control",
+          "same_operator_as_step": 2
+        },
+        {
+          "step_id": 5,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 6,
+              "label": "LightSwitch",
+              "center_m": [
+                0.127,
+                -4.339,
+                1.409
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            25
+          ],
+          "gt_functional_predicate": "switch on or off",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-13",
+      "level": 3,
+      "scene": "FloorPlan205_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 8,
+              "label": "Curtains",
+              "center_m": [
+                0.049,
+                -1.72,
+                1.107
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 9,
+              "label": "RemoteControl",
+              "center_m": [
+                3.729,
+                -6.772,
+                0.704
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            21
+          ],
+          "gt_functional_predicate": "operate and control"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "episode_ends"
+        },
+        {
+          "step_id": 4,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 9,
+              "label": "RemoteControl",
+              "center_m": [
+                3.729,
+                -6.772,
+                0.704
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            21
+          ],
+          "gt_functional_predicate": "operate and control",
+          "same_operator_as_step": 2
+        },
+        {
+          "step_id": 5,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 8,
+              "label": "Curtains",
+              "center_m": [
+                0.049,
+                -1.72,
+                1.107
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "cover or uncover",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-14",
+      "level": 3,
+      "scene": "FloorPlan205_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 8,
+              "label": "Curtains",
+              "center_m": [
+                0.049,
+                -1.72,
+                1.107
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "plant_is_clearly_visible"
+        },
+        {
+          "step_id": 3,
+          "action": "water_plant",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 4,
+              "label": "WateringCan",
+              "center_m": [
+                0.207,
+                -3.226,
+                0.096
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            36
+          ],
+          "gt_functional_predicate": "water and nourish"
+        },
+        {
+          "step_id": 4,
+          "wait_for": "watering_finishes"
+        },
+        {
+          "step_id": 5,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 8,
+              "label": "Curtains",
+              "center_m": [
+                0.049,
+                -1.72,
+                1.107
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            32
+          ],
+          "gt_functional_predicate": "cover or uncover",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-15",
+      "level": 3,
+      "scene": "FloorPlan206_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 31,
+              "label": "RemoteControl",
+              "center_m": [
+                -2.163,
+                1.855,
+                0.523
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9
+          ],
+          "gt_functional_predicate": "operate and control"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "tv_picture_appears"
+        },
+        {
+          "step_id": 3,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 18,
+              "label": "LightSwitch",
+              "center_m": [
+                -1.41,
+                -1.642,
+                1.297
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            3
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 4,
+          "wait_for": "viewing_ends"
+        },
+        {
+          "step_id": 5,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 18,
+              "label": "LightSwitch",
+              "center_m": [
+                -1.41,
+                -1.642,
+                1.297
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            3
+          ],
+          "gt_functional_predicate": "switch on or off",
+          "same_operator_as_step": 3
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-16",
+      "level": 3,
+      "scene": "FloorPlan311_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                0.497,
+                1.954,
+                2.051
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            0
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 16,
+              "label": "RemoteControl",
+              "center_m": [
+                -2.445,
+                -0.236,
+                0.853
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            17
+          ],
+          "gt_functional_predicate": "operate and control"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "glare_has_passed"
+        },
+        {
+          "step_id": 4,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                0.497,
+                1.954,
+                2.051
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            0
+          ],
+          "gt_functional_predicate": "cover or uncover",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "qid": "L3-17",
+      "level": 3,
+      "scene": "FloorPlan311_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 37,
+              "label": "LightSwitch",
+              "center_m": [
+                -0.811,
+                -5.248,
+                1.377
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9,
+            27,
+            35
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 2,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 3,
+              "label": "Handle",
+              "center_m": [
+                -2.304,
+                -0.626,
+                0.123
+              ]
+            },
+            {
+              "gt_node_id": 4,
+              "label": "Handle",
+              "center_m": [
+                -2.304,
+                -0.626,
+                0.486
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            5
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "sunrise_after_clothes_are_collected"
+        },
+        {
+          "step_id": 4,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                0.497,
+                1.954,
+                2.051
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            0
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 5,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 37,
+              "label": "LightSwitch",
+              "center_m": [
+                -0.811,
+                -5.248,
+                1.377
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            9,
+            27,
+            35
+          ],
+          "gt_functional_predicate": "switch on or off",
+          "same_operator_as_step": 1
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "qid": "L3-18",
+      "level": 3,
+      "scene": "FloorPlan313_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 16,
+              "label": "Handle",
+              "center_m": [
+                -0.46,
+                -0.992,
+                0.893
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            17
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 2,
+          "action": "open_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 19,
+              "label": "Blinds",
+              "center_m": [
+                -0.011,
+                2.01,
+                2.029
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            12
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "daylight_is_sufficient"
+        },
+        {
+          "step_id": 4,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 30,
+              "label": "LightSwitch",
+              "center_m": [
+                -0.23,
+                -0.945,
+                1.287
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            6
+          ],
+          "gt_functional_predicate": "switch on or off"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "qid": "L3-19",
+      "level": 3,
+      "scene": "FloorPlan321_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "close_covering",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 10,
+              "label": "Blinds",
+              "center_m": [
+                -2.303,
+                2.888,
+                2.4
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            7
+          ],
+          "gt_functional_predicate": "cover or uncover"
+        },
+        {
+          "step_id": 2,
+          "action": "turn_on",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 15,
+              "label": "LightSwitch",
+              "center_m": [
+                -1.808,
+                -1.691,
+                1.17
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            27
+          ],
+          "gt_functional_predicate": "switch on or off"
+        },
+        {
+          "step_id": 3,
+          "wait_for": "guest_arrives"
+        },
+        {
+          "step_id": 4,
+          "action": "open",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 23,
+              "label": "Handle",
+              "center_m": [
+                -2.011,
+                -1.724,
+                0.892
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            24
+          ],
+          "gt_functional_predicate": "pull to open"
+        },
+        {
+          "step_id": 5,
+          "wait_for": "leaving_room"
+        },
+        {
+          "step_id": 6,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 15,
+              "label": "LightSwitch",
+              "center_m": [
+                -1.808,
+                -1.691,
+                1.17
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            27
+          ],
+          "gt_functional_predicate": "switch on or off",
+          "same_operator_as_step": 2
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "qid": "L3-20",
+      "level": 3,
+      "scene": "FloorPlan422_physics",
+      "required_steps": [
+        {
+          "step_id": 1,
+          "action": "start_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 20,
+              "label": "Faucet",
+              "center_m": [
+                1.925,
+                -0.223,
+                1.075
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            0
+          ],
+          "gt_functional_predicate": "run water into"
+        },
+        {
+          "step_id": 2,
+          "wait_for": "rinsing_finishes"
+        },
+        {
+          "step_id": 3,
+          "action": "stop_water",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 20,
+              "label": "Faucet",
+              "center_m": [
+                1.925,
+                -0.223,
+                1.075
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            0
+          ],
+          "gt_functional_predicate": "run water into",
+          "same_operator_as_step": 1
+        },
+        {
+          "step_id": 4,
+          "action": "turn_off",
+          "valid_operator_instances": [
+            {
+              "gt_node_id": 11,
+              "label": "LightSwitch",
+              "center_m": [
+                0.012,
+                -1.993,
+                1.43
+              ]
+            }
+          ],
+          "target_gt_ids": [
+            37
+          ],
+          "gt_functional_predicate": "switch on or off"
+        }
+      ],
+      "order_constraints": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  ]
+}

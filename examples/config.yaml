@@ -1,0 +1,40 @@
+data:
+  manifest: ./scene.json
+
+models:
+  device: cuda:0
+  sam3: ./models/sam3
+  clip: ./models/clip-vit-base-patch32
+  rampp_tokenizer: ./models/bert-base-uncased
+  rampp_checkpoint: ./models/ram_plus_swin_large_14m.pth
+  dino_repo: ./models/dinov2
+  dino_checkpoint: ./models/dinov2_vits14_reg4_pretrain.pth
+  dino_arch: dinov2_vits14_reg
+  local_files_only: true
+
+settings:
+  preview_count: 6
+  update_interval: 8
+  max_updates: 6
+  min_node_frames: 2
+  checkpoint_interval: 5
+
+provider:
+  cache_dir: ./.cache/semantics
+  vlm:
+    url: https://api.deepseek.com/chat/completions
+    model: deepseek-flash
+    key_env: DEEPSEEK_API_KEY
+    options:
+      reasoning_effort: low
+      response_format:
+        type: json_object
+  llm:
+    url: https://api.deepseek.com/chat/completions
+    model: deepseek-flash
+    key_env: DEEPSEEK_API_KEY
+    options:
+      reasoning_effort: low
+      response_format:
+        type: json_object
+

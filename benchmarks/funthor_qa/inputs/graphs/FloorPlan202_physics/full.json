@@ -1,0 +1,1258 @@
+{
+  "nodes": [
+    {
+      "id": "N000001",
+      "label": "television",
+      "xyz_m": [
+        2.099,
+        -4.074,
+        1.348
+      ]
+    },
+    {
+      "id": "N000003",
+      "label": "window",
+      "xyz_m": [
+        2.409,
+        -4.325,
+        1.669
+      ]
+    },
+    {
+      "id": "N000005",
+      "label": "window",
+      "xyz_m": [
+        2.407,
+        -4.325,
+        1.533
+      ]
+    },
+    {
+      "id": "N000006",
+      "label": "picture frame",
+      "xyz_m": [
+        2.353,
+        -4.325,
+        1.628
+      ]
+    },
+    {
+      "id": "N000011",
+      "label": "television",
+      "xyz_m": [
+        1.707,
+        -4.058,
+        1.122
+      ]
+    },
+    {
+      "id": "N000012",
+      "label": "trash can",
+      "xyz_m": [
+        0.338,
+        -3.974,
+        0.379
+      ]
+    },
+    {
+      "id": "N000013",
+      "label": "door",
+      "xyz_m": [
+        -0.507,
+        -4.353,
+        1.01
+      ]
+    },
+    {
+      "id": "N000014",
+      "label": "table",
+      "xyz_m": [
+        1.677,
+        -3.717,
+        0.61
+      ]
+    },
+    {
+      "id": "N000015",
+      "label": "drawer handle",
+      "xyz_m": [
+        1.223,
+        -3.475,
+        0.718
+      ]
+    },
+    {
+      "id": "N000016",
+      "label": "wall switch",
+      "xyz_m": [
+        0.126,
+        -4.336,
+        1.409
+      ]
+    },
+    {
+      "id": "N000017",
+      "label": "television stand",
+      "xyz_m": [
+        1.483,
+        -4.047,
+        0.721
+      ]
+    },
+    {
+      "id": "N000019",
+      "label": "pillow",
+      "xyz_m": [
+        0.513,
+        -0.548,
+        0.722
+      ]
+    },
+    {
+      "id": "N000020",
+      "label": "sofa",
+      "xyz_m": [
+        1.777,
+        -0.341,
+        0.703
+      ]
+    },
+    {
+      "id": "N000022",
+      "label": "handle",
+      "xyz_m": [
+        -0.844,
+        -4.305,
+        1.058
+      ]
+    },
+    {
+      "id": "N000023",
+      "label": "handle",
+      "xyz_m": [
+        -0.85,
+        -4.33,
+        1.062
+      ]
+    },
+    {
+      "id": "N000024",
+      "label": "coffee table",
+      "xyz_m": [
+        1.802,
+        -2.382,
+        0.45
+      ]
+    },
+    {
+      "id": "N000025",
+      "label": "curtain",
+      "xyz_m": [
+        3.878,
+        -0.69,
+        1.509
+      ]
+    },
+    {
+      "id": "N000026",
+      "label": "curtain",
+      "xyz_m": [
+        3.859,
+        -2.348,
+        1.194
+      ]
+    },
+    {
+      "id": "N000028",
+      "label": "curtain",
+      "xyz_m": [
+        3.934,
+        -1.473,
+        1.262
+      ]
+    },
+    {
+      "id": "N000029",
+      "label": "television",
+      "xyz_m": [
+        1.237,
+        -4.057,
+        1.214
+      ]
+    },
+    {
+      "id": "N000031",
+      "label": "potted plant",
+      "xyz_m": [
+        3.894,
+        -1.064,
+        0.47
+      ]
+    },
+    {
+      "id": "N000032",
+      "label": "chair",
+      "xyz_m": [
+        0.644,
+        -4.111,
+        0.497
+      ]
+    },
+    {
+      "id": "N000033",
+      "label": "book",
+      "xyz_m": [
+        1.937,
+        -3.596,
+        0.738
+      ]
+    },
+    {
+      "id": "N000037",
+      "label": "vase",
+      "xyz_m": [
+        2.002,
+        -2.358,
+        0.708
+      ]
+    },
+    {
+      "id": "N000038",
+      "label": "cushion",
+      "xyz_m": [
+        3.078,
+        -0.954,
+        0.592
+      ]
+    },
+    {
+      "id": "N000039",
+      "label": "sofa",
+      "xyz_m": [
+        1.485,
+        -0.692,
+        0.525
+      ]
+    },
+    {
+      "id": "N000040",
+      "label": "table",
+      "xyz_m": [
+        -0.714,
+        -0.524,
+        0.262
+      ]
+    },
+    {
+      "id": "N000041",
+      "label": "picture frame",
+      "xyz_m": [
+        1.042,
+        -0.031,
+        1.779
+      ]
+    },
+    {
+      "id": "N000042",
+      "label": "cushion",
+      "xyz_m": [
+        1.619,
+        -0.298,
+        0.865
+      ]
+    },
+    {
+      "id": "N000043",
+      "label": "cushion",
+      "xyz_m": [
+        0.738,
+        -0.859,
+        0.517
+      ]
+    },
+    {
+      "id": "N000044",
+      "label": "cushion",
+      "xyz_m": [
+        1.717,
+        -0.742,
+        0.518
+      ]
+    },
+    {
+      "id": "N000045",
+      "label": "carpet",
+      "xyz_m": [
+        -0.398,
+        -1.241,
+        0.003
+      ]
+    },
+    {
+      "id": "N000048",
+      "label": "cardboard box",
+      "xyz_m": [
+        -0.328,
+        -0.313,
+        0.893
+      ]
+    },
+    {
+      "id": "N000049",
+      "label": "figurine",
+      "xyz_m": [
+        -0.853,
+        -0.336,
+        0.922
+      ]
+    },
+    {
+      "id": "N000051",
+      "label": "picture frame",
+      "xyz_m": [
+        2.893,
+        -4.324,
+        1.54
+      ]
+    },
+    {
+      "id": "N000053",
+      "label": "painting",
+      "xyz_m": [
+        3.107,
+        -4.322,
+        1.683
+      ]
+    },
+    {
+      "id": "N000054",
+      "label": "plant",
+      "xyz_m": [
+        2.033,
+        -2.348,
+        1.019
+      ]
+    },
+    {
+      "id": "N000055",
+      "label": "floor lamp",
+      "xyz_m": [
+        3.658,
+        -3.996,
+        1.782
+      ]
+    },
+    {
+      "id": "N000056",
+      "label": "potted plant",
+      "xyz_m": [
+        2.017,
+        -2.342,
+        0.97
+      ]
+    },
+    {
+      "id": "N000058",
+      "label": "television stand",
+      "xyz_m": [
+        1.26,
+        -3.48,
+        0.533
+      ]
+    },
+    {
+      "id": "N000061",
+      "label": "laptop",
+      "xyz_m": [
+        3.251,
+        -0.508,
+        0.688
+      ]
+    },
+    {
+      "id": "N000062",
+      "label": "remote control",
+      "xyz_m": [
+        1.27,
+        -2.157,
+        0.465
+      ]
+    },
+    {
+      "id": "N000067",
+      "label": "cushion",
+      "xyz_m": [
+        0.707,
+        -0.271,
+        0.908
+      ]
+    },
+    {
+      "id": "N000069",
+      "label": "chair",
+      "xyz_m": [
+        2.695,
+        -0.379,
+        0.839
+      ]
+    },
+    {
+      "id": "N000070",
+      "label": "cushion",
+      "xyz_m": [
+        2.904,
+        -0.287,
+        1.027
+      ]
+    },
+    {
+      "id": "N000079",
+      "label": "cushion",
+      "xyz_m": [
+        0.887,
+        -0.758,
+        0.52
+      ]
+    },
+    {
+      "id": "N000081",
+      "label": "switch",
+      "xyz_m": [
+        0.138,
+        -4.336,
+        1.413
+      ]
+    },
+    {
+      "id": "N000084",
+      "label": "floor lamp",
+      "xyz_m": [
+        3.998,
+        -4.083,
+        0.881
+      ]
+    },
+    {
+      "id": "N000085",
+      "label": "lamp",
+      "xyz_m": [
+        3.998,
+        -4.083,
+        0.943
+      ]
+    },
+    {
+      "id": "N000086",
+      "label": "lamp",
+      "xyz_m": [
+        1.33,
+        -1.778,
+        2.641
+      ]
+    },
+    {
+      "id": "N000087",
+      "label": "potted plant",
+      "xyz_m": [
+        3.834,
+        -2.316,
+        0.652
+      ]
+    },
+    {
+      "id": "N000093",
+      "label": "plant",
+      "xyz_m": [
+        3.997,
+        -3.483,
+        0.389
+      ]
+    },
+    {
+      "id": "N000094",
+      "label": "sofa",
+      "xyz_m": [
+        2.123,
+        -0.951,
+        0.526
+      ]
+    },
+    {
+      "id": "N000095",
+      "label": "art",
+      "xyz_m": [
+        2.987,
+        -4.325,
+        1.668
+      ]
+    },
+    {
+      "id": "N000102",
+      "label": "table",
+      "xyz_m": [
+        1.948,
+        -3.424,
+        0.484
+      ]
+    },
+    {
+      "id": "N000103",
+      "label": "cushion",
+      "xyz_m": [
+        3.285,
+        -0.477,
+        0.795
+      ]
+    },
+    {
+      "id": "N000121",
+      "label": "wooden cabinet",
+      "xyz_m": [
+        2.002,
+        -3.594,
+        0.585
+      ]
+    },
+    {
+      "id": "N000122",
+      "label": "plant",
+      "xyz_m": [
+        3.879,
+        -1.747,
+        0.657
+      ]
+    },
+    {
+      "id": "N000128",
+      "label": "stool",
+      "xyz_m": [
+        2.002,
+        -2.376,
+        0.552
+      ]
+    },
+    {
+      "id": "N000129",
+      "label": "touchpad",
+      "xyz_m": [
+        3.175,
+        -0.652,
+        0.634
+      ]
+    }
+  ],
+  "ownership": [
+    [
+      "N000129",
+      "belongs to",
+      "N000061"
+    ],
+    [
+      "N000015",
+      "belongs to",
+      "N000058"
+    ],
+    [
+      "N000022",
+      "belongs to",
+      "N000013"
+    ],
+    [
+      "N000023",
+      "belongs to",
+      "N000013"
+    ]
+  ],
+  "functions": [
+    [
+      "N000015",
+      "pull to open or close the drawer",
+      "N000014"
+    ],
+    [
+      "N000129",
+      "slide and tap to control the cursor",
+      "N000061"
+    ],
+    [
+      "N000015",
+      "pull to open or close the drawer",
+      "N000058"
+    ],
+    [
+      "N000023",
+      "turn to unlatch and open or close the door",
+      "N000013"
+    ],
+    [
+      "N000022",
+      "turn to unlatch and open or close the door",
+      "N000013"
+    ],
+    [
+      "N000003",
+      "admit daylight for photosynthesis",
+      "N000031"
+    ],
+    [
+      "N000003",
+      "admit daylight for photosynthesis",
+      "N000054"
+    ],
+    [
+      "N000003",
+      "admit daylight for photosynthesis",
+      "N000056"
+    ],
+    [
+      "N000003",
+      "admit daylight for photosynthesis",
+      "N000087"
+    ],
+    [
+      "N000003",
+      "admit daylight for photosynthesis",
+      "N000093"
+    ],
+    [
+      "N000003",
+      "admit daylight for photosynthesis",
+      "N000122"
+    ],
+    [
+      "N000005",
+      "admit daylight for photosynthesis",
+      "N000031"
+    ],
+    [
+      "N000005",
+      "admit daylight for photosynthesis",
+      "N000054"
+    ],
+    [
+      "N000005",
+      "admit daylight for photosynthesis",
+      "N000056"
+    ],
+    [
+      "N000005",
+      "admit daylight for photosynthesis",
+      "N000087"
+    ],
+    [
+      "N000005",
+      "admit daylight for photosynthesis",
+      "N000093"
+    ],
+    [
+      "N000005",
+      "admit daylight for photosynthesis",
+      "N000122"
+    ],
+    [
+      "N000006",
+      "display and protect mounted painting",
+      "N000053"
+    ],
+    [
+      "N000006",
+      "display and protect mounted artwork",
+      "N000095"
+    ],
+    [
+      "N000012",
+      "receive discarded book for disposal",
+      "N000033"
+    ],
+    [
+      "N000012",
+      "receive discarded box for disposal",
+      "N000048"
+    ],
+    [
+      "N000012",
+      "receive discarded figurine for disposal",
+      "N000049"
+    ],
+    [
+      "N000012",
+      "receive discarded art for disposal",
+      "N000095"
+    ],
+    [
+      "N000014",
+      "provide stable surface for laptop operation",
+      "N000061"
+    ],
+    [
+      "N000015",
+      "pull handle to open or close drawer",
+      "N000102"
+    ],
+    [
+      "N000016",
+      "switch power to turn lamp on or off",
+      "N000085"
+    ],
+    [
+      "N000016",
+      "switch power to turn lamp on or off",
+      "N000086"
+    ],
+    [
+      "N000017",
+      "support and house television power connections",
+      "N000011"
+    ],
+    [
+      "N000019",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000020",
+      "receive cushion for seating comfort",
+      "N000042"
+    ],
+    [
+      "N000020",
+      "receive cushion for seating comfort",
+      "N000044"
+    ],
+    [
+      "N000024",
+      "provide stable surface for laptop operation",
+      "N000061"
+    ],
+    [
+      "N000025",
+      "block glare to improve screen visibility",
+      "N000001"
+    ],
+    [
+      "N000025",
+      "block glare to improve screen visibility",
+      "N000011"
+    ],
+    [
+      "N000025",
+      "block glare to improve screen visibility",
+      "N000029"
+    ],
+    [
+      "N000025",
+      "block or admit light affecting growth",
+      "N000031"
+    ],
+    [
+      "N000025",
+      "block or admit light affecting growth",
+      "N000054"
+    ],
+    [
+      "N000025",
+      "block or admit light affecting growth",
+      "N000056"
+    ],
+    [
+      "N000025",
+      "block glare to improve screen visibility",
+      "N000061"
+    ],
+    [
+      "N000025",
+      "block or admit light affecting growth",
+      "N000087"
+    ],
+    [
+      "N000025",
+      "block or admit light affecting growth",
+      "N000093"
+    ],
+    [
+      "N000025",
+      "block or admit light affecting growth",
+      "N000122"
+    ],
+    [
+      "N000026",
+      "block glare to improve screen visibility",
+      "N000001"
+    ],
+    [
+      "N000026",
+      "block glare to improve screen visibility",
+      "N000011"
+    ],
+    [
+      "N000026",
+      "block glare to improve screen visibility",
+      "N000029"
+    ],
+    [
+      "N000026",
+      "block or admit light affecting growth",
+      "N000031"
+    ],
+    [
+      "N000026",
+      "block or admit light affecting growth",
+      "N000054"
+    ],
+    [
+      "N000026",
+      "block or admit light affecting growth",
+      "N000056"
+    ],
+    [
+      "N000026",
+      "block glare to improve screen visibility",
+      "N000061"
+    ],
+    [
+      "N000026",
+      "block or admit light affecting growth",
+      "N000087"
+    ],
+    [
+      "N000026",
+      "block or admit light affecting growth",
+      "N000093"
+    ],
+    [
+      "N000026",
+      "block or admit light affecting growth",
+      "N000122"
+    ],
+    [
+      "N000028",
+      "block glare to improve screen visibility",
+      "N000001"
+    ],
+    [
+      "N000028",
+      "block glare to improve screen visibility",
+      "N000011"
+    ],
+    [
+      "N000028",
+      "block glare to improve screen visibility",
+      "N000029"
+    ],
+    [
+      "N000028",
+      "block or admit light affecting growth",
+      "N000031"
+    ],
+    [
+      "N000028",
+      "block or admit light affecting growth",
+      "N000054"
+    ],
+    [
+      "N000028",
+      "block or admit light affecting growth",
+      "N000056"
+    ],
+    [
+      "N000028",
+      "block glare to improve screen visibility",
+      "N000061"
+    ],
+    [
+      "N000028",
+      "block or admit light affecting growth",
+      "N000087"
+    ],
+    [
+      "N000028",
+      "block or admit light affecting growth",
+      "N000093"
+    ],
+    [
+      "N000028",
+      "block or admit light affecting growth",
+      "N000122"
+    ],
+    [
+      "N000031",
+      "cast moving shadows altering painting appearance",
+      "N000053"
+    ],
+    [
+      "N000031",
+      "cast moving shadows altering artwork appearance",
+      "N000095"
+    ],
+    [
+      "N000032",
+      "receive cushion for seating comfort",
+      "N000043"
+    ],
+    [
+      "N000032",
+      "receive cushion for seating comfort",
+      "N000079"
+    ],
+    [
+      "N000033",
+      "prop up laptop for elevated viewing",
+      "N000061"
+    ],
+    [
+      "N000037",
+      "hold water for plant uptake",
+      "N000031"
+    ],
+    [
+      "N000037",
+      "hold water for plant uptake",
+      "N000054"
+    ],
+    [
+      "N000037",
+      "hold water for plant uptake",
+      "N000056"
+    ],
+    [
+      "N000037",
+      "hold water for plant uptake",
+      "N000093"
+    ],
+    [
+      "N000038",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000039",
+      "receive cushion for seating comfort",
+      "N000042"
+    ],
+    [
+      "N000039",
+      "receive cushion for seating comfort",
+      "N000044"
+    ],
+    [
+      "N000040",
+      "provide stable surface for laptop operation",
+      "N000061"
+    ],
+    [
+      "N000041",
+      "display and protect mounted painting",
+      "N000053"
+    ],
+    [
+      "N000041",
+      "display and protect mounted artwork",
+      "N000095"
+    ],
+    [
+      "N000042",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000043",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000044",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000045",
+      "reduce floor wear beneath table",
+      "N000024"
+    ],
+    [
+      "N000045",
+      "reduce floor wear beneath chair",
+      "N000032"
+    ],
+    [
+      "N000045",
+      "reduce floor wear beneath chair",
+      "N000069"
+    ],
+    [
+      "N000048",
+      "contain and protect stored book",
+      "N000033"
+    ],
+    [
+      "N000048",
+      "contain and protect stored figurine",
+      "N000049"
+    ],
+    [
+      "N000051",
+      "display and protect mounted painting",
+      "N000053"
+    ],
+    [
+      "N000051",
+      "display and protect mounted artwork",
+      "N000095"
+    ],
+    [
+      "N000054",
+      "cast moving shadows altering painting appearance",
+      "N000053"
+    ],
+    [
+      "N000054",
+      "cast moving shadows altering artwork appearance",
+      "N000095"
+    ],
+    [
+      "N000055",
+      "emit light to support photosynthesis",
+      "N000031"
+    ],
+    [
+      "N000055",
+      "emit light to support photosynthesis",
+      "N000054"
+    ],
+    [
+      "N000055",
+      "emit light to support photosynthesis",
+      "N000056"
+    ],
+    [
+      "N000055",
+      "emit light to support photosynthesis",
+      "N000087"
+    ],
+    [
+      "N000055",
+      "emit light to support photosynthesis",
+      "N000093"
+    ],
+    [
+      "N000055",
+      "emit light to support photosynthesis",
+      "N000122"
+    ],
+    [
+      "N000056",
+      "cast moving shadows altering painting appearance",
+      "N000053"
+    ],
+    [
+      "N000056",
+      "cast moving shadows altering artwork appearance",
+      "N000095"
+    ],
+    [
+      "N000058",
+      "support and house television power connections",
+      "N000029"
+    ],
+    [
+      "N000062",
+      "send infrared commands to change TV state",
+      "N000001"
+    ],
+    [
+      "N000062",
+      "send infrared commands to change TV state",
+      "N000011"
+    ],
+    [
+      "N000062",
+      "send infrared commands to change TV state",
+      "N000029"
+    ],
+    [
+      "N000067",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000069",
+      "receive cushion for seating comfort",
+      "N000070"
+    ],
+    [
+      "N000069",
+      "receive cushion for seating comfort",
+      "N000103"
+    ],
+    [
+      "N000070",
+      "cushion laptop against impact",
+      "N000061"
+    ],
+    [
+      "N000081",
+      "switch power to turn lamp on or off",
+      "N000085"
+    ],
+    [
+      "N000081",
+      "switch power to turn lamp on or off",
+      "N000086"
+    ],
+    [
+      "N000084",
+      "emit light to support photosynthesis",
+      "N000031"
+    ],
+    [
+      "N000084",
+      "emit light to support photosynthesis",
+      "N000054"
+    ],
+    [
+      "N000084",
+      "emit light to support photosynthesis",
+      "N000056"
+    ],
+    [
+      "N000084",
+      "emit light to support photosynthesis",
+      "N000087"
+    ],
+    [
+      "N000084",
+      "emit light to support photosynthesis",
+      "N000093"
+    ],
+    [
+      "N000084",
+      "emit light to support photosynthesis",
+      "N000122"
+    ],
+    [
+      "N000085",
+      "emit light to support photosynthesis",
+      "N000031"
+    ],
+    [
+      "N000085",
+      "emit light to support photosynthesis",
+      "N000054"
+    ],
+    [
+      "N000085",
+      "emit light to support photosynthesis",
+      "N000056"
+    ],
+    [
+      "N000085",
+      "emit light to support photosynthesis",
+      "N000087"
+    ],
+    [
+      "N000085",
+      "emit light to support photosynthesis",
+      "N000093"
+    ],
+    [
+      "N000085",
+      "emit light to support photosynthesis",
+      "N000122"
+    ],
+    [
+      "N000086",
+      "emit light to support photosynthesis",
+      "N000031"
+    ],
+    [
+      "N000086",
+      "emit light to support photosynthesis",
+      "N000054"
+    ],
+    [
+      "N000086",
+      "emit light to support photosynthesis",
+      "N000056"
+    ],
+    [
+      "N000086",
+      "emit light to support photosynthesis",
+      "N000087"
+    ],
+    [
+      "N000086",
+      "emit light to support photosynthesis",
+      "N000093"
+    ],
+    [
+      "N000086",
+      "emit light to support photosynthesis",
+      "N000122"
+    ],
+    [
+      "N000087",
+      "cast moving shadows altering painting appearance",
+      "N000053"
+    ],
+    [
+      "N000087",
+      "cast moving shadows altering artwork appearance",
+      "N000095"
+    ],
+    [
+      "N000093",
+      "cast moving shadows altering painting appearance",
+      "N000053"
+    ],
+    [
+      "N000093",
+      "cast moving shadows altering artwork appearance",
+      "N000095"
+    ],
+    [
+      "N000094",
+      "receive cushion for seating comfort",
+      "N000042"
+    ],
+    [
+      "N000094",
+      "receive cushion for seating comfort",
+      "N000044"
+    ],
+    [
+      "N000102",
+      "provide stable surface for laptop operation",
+      "N000061"
+    ],
+    [
+      "N000121",
+      "store book in enclosed compartment",
+      "N000033"
+    ],
+    [
+      "N000121",
+      "store figurine in enclosed compartment",
+      "N000049"
+    ],
+    [
+      "N000121",
+      "store art in enclosed compartment",
+      "N000095"
+    ],
+    [
+      "N000122",
+      "cast moving shadows altering painting appearance",
+      "N000053"
+    ],
+    [
+      "N000122",
+      "cast moving shadows altering artwork appearance",
+      "N000095"
+    ],
+    [
+      "N000128",
+      "provide stable surface for laptop operation",
+      "N000061"
+    ]
+  ]
+}

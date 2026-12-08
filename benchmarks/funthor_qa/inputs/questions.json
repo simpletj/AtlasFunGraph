@@ -1,0 +1,362 @@
+[
+  {
+    "qid": "L1-01",
+    "level": 1,
+    "scene": "FloorPlan206_physics",
+    "question": "How can I turn on the ceiling light?"
+  },
+  {
+    "qid": "L1-02",
+    "level": 1,
+    "scene": "FloorPlan202_physics",
+    "question": "How can I open the room door?"
+  },
+  {
+    "qid": "L1-03",
+    "level": 1,
+    "scene": "FloorPlan205_physics",
+    "question": "How can I water the houseplant?"
+  },
+  {
+    "qid": "L1-04",
+    "level": 1,
+    "scene": "FloorPlan205_physics",
+    "question": "How can I cover the window for privacy?"
+  },
+  {
+    "qid": "L1-05",
+    "level": 1,
+    "scene": "FloorPlan206_physics",
+    "question": "How can I turn on the television?"
+  },
+  {
+    "qid": "L1-06",
+    "level": 1,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I start brewing coffee in the coffee machine?"
+  },
+  {
+    "qid": "L1-07",
+    "level": 1,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I start toasting the bread that is already loaded?"
+  },
+  {
+    "qid": "L1-08",
+    "level": 1,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I open the refrigerator to get something cold?"
+  },
+  {
+    "qid": "L1-09",
+    "level": 1,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I open the oven door?"
+  },
+  {
+    "qid": "L1-10",
+    "level": 1,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I open the microwave to put a bowl inside?"
+  },
+  {
+    "qid": "L1-11",
+    "level": 1,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I fill the kettle with water?"
+  },
+  {
+    "qid": "L1-12",
+    "level": 1,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I set a heating time and start the microwave?"
+  },
+  {
+    "qid": "L1-13",
+    "level": 1,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I slice the loaf of bread?"
+  },
+  {
+    "qid": "L1-14",
+    "level": 1,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I cut the tomato into slices?"
+  },
+  {
+    "qid": "L1-15",
+    "level": 1,
+    "scene": "FloorPlan311_physics",
+    "question": "How can I open the dresser to get clothes?"
+  },
+  {
+    "qid": "L1-16",
+    "level": 1,
+    "scene": "FloorPlan313_physics",
+    "question": "How can I uncover the window to let in daylight?"
+  },
+  {
+    "qid": "L1-17",
+    "level": 1,
+    "scene": "FloorPlan401_physics",
+    "question": "How can I start running water into the bathtub?"
+  },
+  {
+    "qid": "L1-18",
+    "level": 1,
+    "scene": "FloorPlan401_physics",
+    "question": "How can I clear the blockage in the toilet?"
+  },
+  {
+    "qid": "L1-19",
+    "level": 1,
+    "scene": "FloorPlan422_physics",
+    "question": "How can I flush the toilet?"
+  },
+  {
+    "qid": "L1-20",
+    "level": 1,
+    "scene": "FloorPlan321_physics",
+    "question": "How can I open the bedroom door?"
+  },
+  {
+    "qid": "L2-01",
+    "level": 2,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I start brewing coffee and toasting bread? The coffee machine and toaster are both ready."
+  },
+  {
+    "qid": "L2-02",
+    "level": 2,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I open both the refrigerator and the oven?"
+  },
+  {
+    "qid": "L2-03",
+    "level": 2,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I fill the kettle and start the prepared coffee machine?"
+  },
+  {
+    "qid": "L2-04",
+    "level": 2,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I open the microwave for a bowl and start toasting the bread already loaded in the toaster?"
+  },
+  {
+    "qid": "L2-05",
+    "level": 2,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I slice the tomato and start reheating the meal already in the microwave?"
+  },
+  {
+    "qid": "L2-06",
+    "level": 2,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I open the fridge and get the prepared coffee machine brewing?"
+  },
+  {
+    "qid": "L2-07",
+    "level": 2,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I fill the kettle and start the toaster with the bread already loaded?"
+  },
+  {
+    "qid": "L2-08",
+    "level": 2,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I turn on the kitchen lights and cut the loaf of bread?"
+  },
+  {
+    "qid": "L2-09",
+    "level": 2,
+    "scene": "FloorPlan202_physics",
+    "question": "How can I turn on both the room light and the television?"
+  },
+  {
+    "qid": "L2-10",
+    "level": 2,
+    "scene": "FloorPlan202_physics",
+    "question": "How can I open the room door and switch off the television?"
+  },
+  {
+    "qid": "L2-11",
+    "level": 2,
+    "scene": "FloorPlan205_physics",
+    "question": "How can I cover the window for privacy and water the houseplant?"
+  },
+  {
+    "qid": "L2-12",
+    "level": 2,
+    "scene": "FloorPlan205_physics",
+    "question": "How can I open the door and turn on the room light?"
+  },
+  {
+    "qid": "L2-13",
+    "level": 2,
+    "scene": "FloorPlan206_physics",
+    "question": "How can I open the living room door and switch on the television?"
+  },
+  {
+    "qid": "L2-14",
+    "level": 2,
+    "scene": "FloorPlan311_physics",
+    "question": "How can I open the dresser and uncover the window?"
+  },
+  {
+    "qid": "L2-15",
+    "level": 2,
+    "scene": "FloorPlan311_physics",
+    "question": "How can I switch off the bedroom lights and the television?"
+  },
+  {
+    "qid": "L2-16",
+    "level": 2,
+    "scene": "FloorPlan313_physics",
+    "question": "How can I let daylight in through the window and open the room door?"
+  },
+  {
+    "qid": "L2-17",
+    "level": 2,
+    "scene": "FloorPlan321_physics",
+    "question": "How can I turn on the bedroom light and cover the window for privacy?"
+  },
+  {
+    "qid": "L2-18",
+    "level": 2,
+    "scene": "FloorPlan401_physics",
+    "question": "How can I get water running into the sink and keep splashes inside the bathtub while showering?"
+  },
+  {
+    "qid": "L2-19",
+    "level": 2,
+    "scene": "FloorPlan401_physics",
+    "question": "How can I turn on the bathroom light and start the water running into the bathtub?"
+  },
+  {
+    "qid": "L2-20",
+    "level": 2,
+    "scene": "FloorPlan422_physics",
+    "question": "How can I open the bathroom door and flush the toilet?"
+  },
+  {
+    "qid": "L3-01",
+    "level": 3,
+    "scene": "FloorPlan401_physics",
+    "question": "How can I fill the bathtub without splashing water out and stop the flow at the marked level? The tub is uncovered and the water is off."
+  },
+  {
+    "qid": "L3-02",
+    "level": 3,
+    "scene": "FloorPlan401_physics",
+    "question": "How can I clear the toilet blockage and flush only after the bowl drains back to its normal level?"
+  },
+  {
+    "qid": "L3-03",
+    "level": 3,
+    "scene": "FloorPlan422_physics",
+    "question": "How can I turn on the bathroom light before clearing the blockage, flush once the bowl drains normally, and switch the light off after the flush finishes?"
+  },
+  {
+    "qid": "L3-04",
+    "level": 3,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I fill the kettle to its mark and start the prepared coffee machine only after I have stopped the water?"
+  },
+  {
+    "qid": "L3-05",
+    "level": 3,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I have the toast start only after the coffee finishes brewing? The bread is already loaded."
+  },
+  {
+    "qid": "L3-06",
+    "level": 3,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I turn on the kitchen lights for a check inside the cold oven and turn the lights back off when the inspection is finished?"
+  },
+  {
+    "qid": "L3-07",
+    "level": 3,
+    "scene": "FloorPlan1_physics",
+    "question": "How can I open the refrigerator for someone to take out a container, then open the microwave once the container is out?"
+  },
+  {
+    "qid": "L3-08",
+    "level": 3,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I make toast from a fresh slice and start the coffee when the toast pops up? Someone else will load the slice."
+  },
+  {
+    "qid": "L3-09",
+    "level": 3,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I reheat a prepared snack and start the coffee only after the microwave timer ends?"
+  },
+  {
+    "qid": "L3-10",
+    "level": 3,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I start brewing coffee, reheat a meal once the coffee is ready, and turn off the kitchen lights once reheating finishes?"
+  },
+  {
+    "qid": "L3-11",
+    "level": 3,
+    "scene": "FloorPlan5_physics",
+    "question": "How can I open the refrigerator only after washing my hands and stopping the sink water?"
+  },
+  {
+    "qid": "L3-12",
+    "level": 3,
+    "scene": "FloorPlan202_physics",
+    "question": "How can I turn on the living room light before starting the television, then switch both off when the program ends?"
+  },
+  {
+    "qid": "L3-13",
+    "level": 3,
+    "scene": "FloorPlan205_physics",
+    "question": "How can I cover the window before starting the television, then turn the television off and uncover the window once the episode finishes?"
+  },
+  {
+    "qid": "L3-14",
+    "level": 3,
+    "scene": "FloorPlan205_physics",
+    "question": "How can I uncover the window to check the houseplant, water it once it is clearly visible, and restore the curtains when I finish?"
+  },
+  {
+    "qid": "L3-15",
+    "level": 3,
+    "scene": "FloorPlan206_physics",
+    "question": "How can I start the television, darken the room after the picture appears, and turn the ceiling light back on when viewing is over?"
+  },
+  {
+    "qid": "L3-16",
+    "level": 3,
+    "scene": "FloorPlan311_physics",
+    "question": "How can I block window glare before turning on the television, then let daylight back in once the glare has passed so I can continue watching?"
+  },
+  {
+    "qid": "L3-17",
+    "level": 3,
+    "scene": "FloorPlan311_physics",
+    "question": "How can I turn on the bedroom lights to get clothes from the dresser, then uncover the window after sunrise and stop using the lights? It is still dark."
+  },
+  {
+    "qid": "L3-18",
+    "level": 3,
+    "scene": "FloorPlan313_physics",
+    "question": "How can I open the bedroom door first, uncover the window, and turn off the room light once there is enough daylight?"
+  },
+  {
+    "qid": "L3-19",
+    "level": 3,
+    "scene": "FloorPlan321_physics",
+    "question": "How can I keep the window covered and the light on while getting ready, open the door when my guest arrives, and switch the light off when we leave?"
+  },
+  {
+    "qid": "L3-20",
+    "level": 3,
+    "scene": "FloorPlan422_physics",
+    "question": "How can I keep the sink water running while I rinse something, stop the flow when I finish, and switch off the bathroom light before leaving?"
+  }
+]

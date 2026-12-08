@@ -1,0 +1,12 @@
+{
+  "remote": [{
+    "source": "switch",
+    "source_kind": "part",
+    "target": "light fixture",
+    "target_kind": "object",
+    "predicate": "turn on",
+    "semantic": 0.95,
+    "mode": "scene_control"
+  }]
+}
+

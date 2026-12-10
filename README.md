@@ -137,6 +137,7 @@ Run the FunThor functional QA scorer to reproduce the manuscript's downstream QA
 python benchmarks/funthor_qa/funthor_functional_qa.py score
 ```
 
+## Citation
 ```bibtex
 @article{tian_atlasfungraph,
   title  = {AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction},

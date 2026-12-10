@@ -137,4 +137,11 @@ Run the FunThor functional QA scorer to reproduce the manuscript's downstream QA
 python benchmarks/funthor_qa/funthor_functional_qa.py score
 ```
 
-
+```bibtex
+@article{tian_atlasfungraph,
+  title  = {AtlasFunGraph: Semantic Atlas-Guided Functional 3D Scene Graph Construction},
+  author={Jun Tian and Zhichao Liao and Yangqianyun Ou and Yuanhong Zhong},
+  journal = {arXiv preprint arXiv:2612.14580},
+  year    = {2026}
+}
+```
